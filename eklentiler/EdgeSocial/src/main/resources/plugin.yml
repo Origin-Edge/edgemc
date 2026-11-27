@@ -1,0 +1,19 @@
+name: EdgeSocial
+version: 1.0
+main: com.edge.social.EdgeSocial
+api-version: '1.20'
+commands:
+  settings:
+    description: Ayarlar menusu (istekler + chat rengi)
+    usage: /settings
+  arkadas:
+    description: Arkadaslik sistemi
+    usage: /arkadas <ekle|kabul|red|sil|list> [oyuncu]
+    aliases: [friend]
+permissions:
+  edge.social.seeplugins:
+    description: /pl ve /plugins komutlarini kullanabilir
+    default: op
+  edge.social.bypass:
+    description: Oyuncularin istek ayarlarini bypass eder
+    default: op

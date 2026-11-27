@@ -1,0 +1,8 @@
+# EdgeBank Config
+interest:
+  # Saatlik depozit faiz orani (0.01 = %1)
+  deposit: 0.01
+  # Kredi faiz orani (0.05 = %5)
+  credit: 0.05
+  # Yatirim getiri orani (0.02 = %2)
+  invest: 0.02

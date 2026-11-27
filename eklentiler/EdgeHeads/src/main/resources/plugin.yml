@@ -1,0 +1,6 @@
+name: EdgeHeads
+version: "1.0"
+main: com.edge.heads.EdgeHeads
+api-version: "1.21"
+description: Olulerde %10 ihtimalle oyuncu kafasi dusurur (mezar sistemi yok)
+authors: [EdgeSMP]

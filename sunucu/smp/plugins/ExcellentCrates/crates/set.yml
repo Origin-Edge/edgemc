@@ -1,0 +1,358 @@
+Name: <gold><b>Set Kasa</b></gold>
+Description:
+- <gray>Origin Edge'in en güçlü set kasasıdır.</gray>
+- <gray>Açmak için <gold>Set Kasa Anahtarı</gold> gerekir.</gray>
+ItemProvider:
+  Provider: vanilla
+  Data:
+    DataVersion: 4556
+    Value: '{id:"minecraft:purple_shulker_box",Count:1b}'
+ItemStackable: true
+Permission_Required: false
+Preview:
+  Enabled: true
+  Id: default
+Animation:
+  Enabled: true
+  Id: simple_roll
+OpeningCooldown:
+  Enabled: false
+  Value: 0
+OpeningLimits:
+  Amount: -1
+CostOptions: {}
+Block:
+  Positions:
+  - -4,201,0,minecraft:kasalar
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: false
+    Template: default
+  Effect:
+    Enabled: true
+    Model: SIMPLE
+Post-Open:
+  Commands: []
+Rewards:
+  List:
+    set_netherite_helmet:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:netherite_helmet",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:netherite_helmet",Count:1b}'
+    set_netherite_chestplate:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:netherite_chestplate",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:netherite_chestplate",Count:1b}'
+    set_netherite_leggings:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:netherite_leggings",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:netherite_leggings",Count:1b}'
+    set_netherite_boots:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:netherite_boots",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:netherite_boots",Count:1b}'
+    set_netherite_sword:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:netherite_sword",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:netherite_sword",Count:1b}'
+    set_totems:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:totem_of_undying",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:totem_of_undying",Count:8b}'
+    set_enchanted_apples:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:enchanted_golden_apple",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:enchanted_golden_apple",Count:16b}'
+    set_netherite_ingots:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:netherite_ingot",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:netherite_ingot",Count:6b}'
+    set_crystals:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:end_crystal",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:end_crystal",Count:32b}'
+    set_anchors:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:respawn_anchor",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:respawn_anchor",Count:32b}'
+    set_money:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:gold_block",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      Commands:
+      - eco give %player% 25000
+    set_points:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:nether_star",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      Commands:
+      - p give %player% 1000
+Milestones:
+  Repeatable: true
+  List: {}
+_dataver: 600

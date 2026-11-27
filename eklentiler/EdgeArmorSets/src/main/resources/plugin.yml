@@ -1,0 +1,14 @@
+name: EdgeArmorSets
+version: 1.0
+main: com.edge.armor.EdgeArmorSets
+api-version: '1.21'
+description: Custom armor sets with set bonuses and shulker delivery
+commands:
+  zirhver:
+    description: Give a full armor set
+    usage: /zirhver <desert|abyssal|void|miner> [player]
+    permission: edgeshop.zirhver
+permissions:
+  edgeshop.zirhver:
+    description: Give armor sets
+    default: op

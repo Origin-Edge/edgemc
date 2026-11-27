@@ -1,0 +1,14 @@
+# Chatten gizlenecek sistem mesajlari
+silence-join: true
+silence-quit: true
+silence-death: true
+
+# Gruba göre sohbet rengi (oyuncu mesaji)
+# Anahtar: LuckPerms primary group adi
+# Deger: Minecraft renk kodu (&9=mavi, &c=kirmizi, &e=sari, &6=altin, &7=gri, vb.)
+group-colors:
+  kurucu: '&c'
+  tester: '&e'
+  edgevip: '&9'
+  vip: '&6'
+  default: '&7'

@@ -1,0 +1,5 @@
+name: EdgeMerge
+version: 2.0
+main: com.edge.merge.EdgeMerge
+api-version: '1.20'
+depend: [DGspawners]

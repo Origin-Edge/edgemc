@@ -1,0 +1,372 @@
+# ============================================================
+#  EdgeCrates - Kasa Konfigürasyonu
+#  Anahtar verme: /edgecrates givekey <oyuncu> <kasa> <adet>
+#  Kasa id'leri: daily, common, rare, legendary
+#  (ayrıca daily_key, common_key, rare_key, legendary_key da çalışır)
+# ============================================================
+
+crates:
+  daily:
+    display-name: "&6&lGünlük Kasa"
+    block:
+      world: kasalar
+      x: -2
+      y: 201
+      z: -2
+    key:
+      material: TRIAL_KEY
+      name: "&6&lGünlük Kasa Anahtarı"
+      lore:
+        - "&7&oRarity: &6GÜNLÜK"
+        - "&7Günlük Kasayı açmak için kullanılır."
+        - "&7Anahtarı &e/rewards&7 menüsünden alabilirsin."
+    rewards:
+      common_iron:
+        material: IRON_INGOT
+        amount: 16
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f16 Demir Külçesi"
+      common_bread:
+        material: BREAD
+        amount: 32
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f32 Ekmek"
+      common_logs:
+        material: OAK_LOG
+        amount: 32
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f32 Meşe Kütüğü"
+      common_arrows:
+        material: ARROW
+        amount: 16
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f16 Ok"
+      common_coal:
+        material: COAL
+        amount: 16
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f16 Kömür"
+      common_food:
+        material: COOKED_BEEF
+        amount: 8
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f8 Pişmiş Biftek"
+      common_carrots:
+        material: GOLDEN_CARROT
+        amount: 8
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f8 Altın Havuç"
+      rare_diamond:
+        material: DIAMOND
+        amount: 4
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b4 Elmas"
+      rare_gapple:
+        material: GOLDEN_APPLE
+        amount: 1
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b1 Altın Elma"
+      rare_emerald:
+        material: EMERALD
+        amount: 8
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b8 Zümrüt"
+      cash_500:
+        material: PAPER
+        amount: 1
+        weight: 2.0
+        rarity: rare
+        broadcast: false
+        name: "&6&lNakit: 500 TL"
+        lore:
+        - "&7Miktar: &e500 TL"
+        - ""
+        - "&7Kullanmak icin sag tikla."
+        - "&7Kasa odulu."
+      rare_xp:
+        material: EXPERIENCE_BOTTLE
+        amount: 16
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b16 Deneyim Şişesi"
+      rare_pickaxe:
+        material: DIAMOND_PICKAXE
+        amount: 1
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&bElmas Kazma"
+      rare_ironblock:
+        material: IRON_BLOCK
+        amount: 8
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b8 Demir Bloğu"
+      mythic_netherite:
+        material: NETHERITE_SCRAP
+        amount: 2
+        weight: 1.0
+        rarity: mythic
+        broadcast: true
+        name: "&d2 Netherit Hurdası"
+      mythic_egapple:
+        material: ENCHANTED_GOLDEN_APPLE
+        amount: 1
+        weight: 1.0
+        rarity: mythic
+        broadcast: true
+        name: "&dBüyülü Altın Elma"
+      mythic_diamonds:
+        material: DIAMOND
+        amount: 8
+        weight: 1.0
+        rarity: mythic
+        broadcast: true
+        name: "&d8 Elmas"
+      mythic_xp:
+        material: EXPERIENCE_BOTTLE
+        amount: 32
+        weight: 1.0
+        rarity: mythic
+        broadcast: true
+        name: "&d32 Deneyim Şişesi"
+
+  common:
+    display-name: "&a&lOrtak Kasa"
+    block:
+      world: kasalar
+      x: 2
+      y: 201
+      z: -2
+    key:
+      material: GOLD_NUGGET
+      name: "&a&lOrtak Kasa Anahtarı"
+      lore:
+        - "&7&oRarity: &aORTAK"
+        - "&7Ortak Kasayı açmak için kullanılır."
+    rewards:
+      common_iron:
+        material: IRON_INGOT
+        amount: 16
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f16 Demir Külçesi"
+      common_coal:
+        material: COAL
+        amount: 32
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f32 Kömür"
+      common_food:
+        material: COOKED_BEEF
+        amount: 16
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f16 Pişmiş Biftek"
+      common_gold:
+        material: GOLD_INGOT
+        amount: 4
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f4 Altın Külçesi"
+      common_arrow:
+        material: ARROW
+        amount: 32
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f32 Ok"
+      common_lapis:
+        material: LAPIS_LAZULI
+        amount: 16
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f16 Lapis"
+      common_bread:
+        material: BREAD
+        amount: 32
+        weight: 1.0
+        rarity: common
+        broadcast: false
+        name: "&f32 Ekmek"
+      rare_diamond:
+        material: DIAMOND
+        amount: 1
+        weight: 1.0
+        rarity: rare
+        broadcast: true
+        name: "&b1 Elmas"
+
+  rare:
+    display-name: "&b&lNadir Kasa"
+    block:
+      world: kasalar
+      x: -2
+      y: 201
+      z: 2
+    key:
+      material: EMERALD
+      name: "&b&lNadir Kasa Anahtarı"
+      lore:
+        - "&7&oRarity: &bNADİR"
+        - "&7Nadir Kasayı açmak için kullanılır."
+    rewards:
+      rare_diamond:
+        material: DIAMOND
+        amount: 4
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b4 Elmas"
+      rare_iron:
+        material: IRON_INGOT
+        amount: 32
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b32 Demir Külçesi"
+      rare_gold:
+        material: GOLD_INGOT
+        amount: 16
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b16 Altın Külçesi"
+      rare_lapis:
+        material: LAPIS_LAZULI
+        amount: 32
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b32 Lapis"
+      rare_emerald:
+        material: EMERALD
+        amount: 8
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b8 Zümrüt"
+      cash_500:
+        material: PAPER
+        amount: 1
+        weight: 2.0
+        rarity: rare
+        broadcast: false
+        name: "&6&lNakit: 500 TL"
+        lore:
+        - "&7Miktar: &e500 TL"
+        - ""
+        - "&7Kullanmak icin sag tikla."
+        - "&7Kasa odulu."
+      rare_xp:
+        material: EXPERIENCE_BOTTLE
+        amount: 16
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b16 Deneyim Şişesi"
+      rare_apple:
+        material: GOLDEN_APPLE
+        amount: 8
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b8 Altın Elma"
+      mythic_diamondblock:
+        material: DIAMOND_BLOCK
+        amount: 1
+        weight: 1.0
+        rarity: mythic
+        broadcast: true
+        name: "&dElmas Bloğu"
+
+  legendary:
+    display-name: "&d&lEfsanevi Kasa"
+    block:
+      world: kasalar
+      x: 2
+      y: 201
+      z: 2
+    key:
+      material: NETHER_STAR
+      name: "&d&lEfsanevi Kasa Anahtarı"
+      lore:
+        - "&7&oRarity: &dEFSANEVİ"
+        - "&7Efsanevi Kasayı açmak için kullanılır."
+    rewards:
+      legend_netherite:
+        material: NETHERITE_INGOT
+        amount: 1
+        weight: 1.0
+        rarity: mythic
+        broadcast: true
+        name: "&dNetherit Külçesi"
+      legend_diamond:
+        material: DIAMOND
+        amount: 8
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b8 Elmas"
+      legend_xp:
+        material: EXPERIENCE_BOTTLE
+        amount: 32
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b32 Deneyim Şişesi"
+      legend_apple:
+        material: ENCHANTED_GOLDEN_APPLE
+        amount: 2
+        weight: 1.0
+        rarity: mythic
+        broadcast: true
+        name: "&dBüyülü Altın Elma x2"
+      legend_beacon:
+        material: BEACON
+        amount: 1
+        weight: 1.0
+        rarity: mythic
+        broadcast: true
+        name: "&dİşaret Kulesi"
+      legend_emerald:
+        material: EMERALD
+        amount: 32
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b32 Zümrüt"
+      legend_netherite_scrap:
+        material: NETHERITE_SCRAP
+        amount: 4
+        weight: 1.0
+        rarity: rare
+        broadcast: false
+        name: "&b4 Netherit Hurdası"

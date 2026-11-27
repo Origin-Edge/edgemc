@@ -1,0 +1,23 @@
+name: EdgeShop
+version: 4.0
+main: com.edge.shop.EdgeShop
+api-version: '1.21'
+depend: [Vault]
+softdepend: [PlayerPoints, Essentials]
+commands:
+  magaza:
+    description: Edge magazasini ac
+  shop:
+    description: Edge magazasini ac
+  claimaleti:
+    description: Claim aleti al (1 saat bekleme)
+  sat:
+    description: Envanterdeki itemlari sat (shulker ici dahil)
+  edgebal:
+    description: Bakiye goster (EdgePara format)
+    aliases: [edgebalance]
+  edgebaltop:
+    description: En zengin oyuncular (EdgePara format)
+    aliases: [edgebalancetop]
+  edgepay:
+    description: Para gonder (EdgePara format)

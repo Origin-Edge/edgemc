@@ -1,0 +1,469 @@
+# ═══════════════════════════════════════════════════════
+#              DGspawners ✦ GUI Text
+# ═══════════════════════════════════════════════════════
+# Every title, button name, and lore line. Supports classic
+# color codes (&a...) AND hex colors (&#RRGGBB).
+# Button names use per-letter hex gradients. Lore avoids dark
+# grays so everything stays readable on the tooltip background.
+# Reload live with /sadmin reload.
+# ═══════════════════════════════════════════════════════
+
+# ---------- GUI Titles (rendered on the light header - dark text reads best) ----------
+titles:
+  shop: "&#41E8B0✦ &8&lꜱᴘᴀᴡɴᴇʀ ꜱʜᴏᴘ &#41E8B0✦"
+  upgrade: "&#41E8B0✦ &8&lꜱᴘᴀᴡɴᴇʀ ᴜᴘɢʀᴀᴅᴇꜱ &#41E8B0✦"
+  storage: "&#FFC44D◆ &8&lᴠɪʀᴛᴜᴀʟ ꜱᴛᴏʀᴀɢᴇ &#FFC44D◆"
+  xp-storage: "&#80FF20✧ &8&lxᴘ ꜱᴛᴏʀᴀɢᴇ &#80FF20✧"
+  trust: "&#5EC7FF✦ &8&lᴛʀᴜꜱᴛᴇᴅ ᴘʟᴀʏᴇʀꜱ &#5EC7FF✦"
+  convert: "&#B57CFF✦ &8&lᴄᴏɴᴠᴇʀᴛ ꜱᴘᴀᴡɴᴇʀ &#B57CFF✦"
+
+# ---------- Shared Navigation ----------
+nav:
+  prev-page:
+    name: "&#FFD75E« &#FFD75E&lᴘ&#FFD964&lʀ&#FFDB6A&lᴇ&#FFDE70&lᴠ&#FFE076&lɪ&#FFE27C&lᴏ&#FFE482&lᴜ&#FFE688&lꜱ &#FFE88E&lᴘ&#FFEB94&lᴀ&#FFED9A&lɢ&#FFEFA0&lᴇ"
+    lore:
+      - "&7Jump to page &f{page}&7."
+  next-page:
+    name: "&#FFD75E&lɴ&#FFDA67&lᴇ&#FFDE71&lx&#FFE17A&lᴛ &#FFE584&lᴘ&#FFE88D&lᴀ&#FFEC97&lɢ&#FFEFA0&lᴇ &#FFEFA0»"
+    lore:
+      - "&7Jump to page &f{page}&7."
+  close:
+    name: "&#FF6C6C✘ &#FF6C6C&lᴄ&#FF7878&lʟ&#FF8585&lᴏ&#FF9292&lꜱ&#FF9E9E&lᴇ"
+    lore:
+      - "&7Close this menu."
+
+# ═══════════════════════════════════════════
+#                 SHOP GUI
+# ═══════════════════════════════════════════
+items:
+  shop-info:
+    name: "&#41E8B0✦ &#41E8B0&lꜱ&#40E5B4&lʜ&#3FE3B9&lᴏ&#3EE0BD&lᴘ &#3DDDC1&lᴏ&#3CDAC5&lᴠ&#3AD8CA&lᴇ&#39D5CE&lʀ&#38D2D2&lᴠ&#37CFD6&lɪ&#36CDDB&lᴇ&#35CADF&lᴡ"
+    lore:
+      - "&#2E9E7E&m                            "
+      - " &#41E8B0┃ &7Balance &f» &#FFD75E{balance}"
+      - " &#41E8B0┃ &7Spawner types &f» &f{count}"
+      - "&#2E9E7E&m                            "
+      - " &7Page &f{page}&7/&f{total}"
+
+  shop-entry-can-buy: "&#58FF9B▸ &fClick to purchase"
+  shop-entry-no-perm: "&#FF6C6C✘ &#FFB0B0No permission"
+  shop-entry-no-perm-req: "&7Requires &f{permission}"
+  shop-entry-no-money: "&#FF6C6C✘ &#FFB0B0Not enough money"
+  shop-entry-no-money-need: "&7Missing &#FFD75E{amount}"
+
+# ═══════════════════════════════════════════
+#                CONVERT GUI
+# ═══════════════════════════════════════════
+  convert-info:
+    name: "&#B57CFF✦ &#B57CFF&lᴄ&#BA82FF&lᴏ&#BF87FF&lɴ&#C38DFF&lᴠ&#C893FF&lᴇ&#CD98FF&lʀ&#D29EFF&lꜱ&#D6A4FF&lɪ&#DBA9FF&lᴏ&#E0AFFF&lɴ"
+    lore:
+      - "&#7E58B0&m                            "
+      - " &#B57CFF┃ &7Balance &f» &#FFD75E{balance}"
+      - " &#B57CFF┃ &7Discount &f» &#58FF9B{discount}% off"
+      - "&#7E58B0&m                            "
+      - " &7Page &f{page}&7/&f{total}"
+
+  convert-entry-header:
+    lore:
+      - "&#C9D6D2Turn your empty spawner"
+      - "&#C9D6D2into a &f{type} Spawner&#C9D6D2."
+      - ""
+      - " &#B57CFF┃ &7Shop price &f» &#FF8A8A&m{full_price}"
+      - " &#B57CFF┃ &7Your price &f» &#58FF9B{convert_price}"
+      - ""
+  convert-entry-can-buy: "&#B57CFF▸ &fClick to convert"
+  convert-entry-no-perm: "&#FF6C6C✘ &#FFB0B0No permission"
+  convert-entry-no-perm-req: "&7Requires &f{permission}"
+  convert-entry-no-money: "&#FF6C6C✘ &#FFB0B0Not enough money"
+  convert-entry-no-money-need: "&7Missing &#FFD75E{amount}"
+
+# ---------- Empty Spawner Item ----------
+  empty-spawner-item:
+    name: "&#B57CFF✦ &#B57CFF&lᴇ&#B981FF&lᴍ&#BD85FF&lᴘ&#C18AFF&lᴛ&#C58FFF&lʏ &#C993FF&lꜱ&#CC98FF&lᴘ&#D09CFF&lᴀ&#D4A1FF&lᴡ&#D8A6FF&lɴ&#DCAAFF&lᴇ&#E0AFFF&lʀ &#E0AFFF✦"
+    lore:
+      - "&#7E58B0&m                            "
+      - " &#C9D6D2A blank spawner with no"
+      - " &#C9D6D2mob type assigned yet."
+      - "&#7E58B0&m                            "
+      - " &#B57CFF▸ &7Place it, then &fright-click"
+      - " &7to pick any mob at a &#58FF9Bdiscount&7."
+
+# ═══════════════════════════════════════════
+#                 TRUST GUI
+# ═══════════════════════════════════════════
+  trust-head:
+    name: "&#5EC7FF✦ &f{name}"
+    lore:
+      - "&#4A8BB5&m                            "
+      - " &#C9D6D2Can open this spawner's"
+      - " &#C9D6D2menus and storage."
+      - "&#4A8BB5&m                            "
+      - " &#FF6C6C▸ &7Click to &fremove trust"
+  trust-info:
+    name: "&#5EC7FF✦ &#5EC7FF&lᴛ&#63C9FF&lʀ&#68CAFF&lᴜ&#6DCCFF&lꜱ&#72CEFF&lᴛ &#77D0FF&lᴏ&#7CD2FF&lᴠ&#82D3FF&lᴇ&#87D5FF&lʀ&#8CD7FF&lᴠ&#91D8FF&lɪ&#96DAFF&lᴇ&#9BDCFF&lᴡ"
+    lore:
+      - "&#4A8BB5&m                            "
+      - " &#5EC7FF┃ &7Trusted players &f» &f{count}"
+      - "&#4A8BB5&m                            "
+      - " &#C9D6D2Trusted players can view"
+      - " &#C9D6D2upgrades and use storage."
+      - ""
+      - " &7Only the owner can upgrade"
+      - " &7and manage trust."
+  trust-add:
+    name: "&#58FF9B✚ &#58FF9B&lᴀ&#64FFA2&lᴅ&#70FFA9&lᴅ &#7CFFB0&lᴘ&#88FFB8&lʟ&#93FFBF&lᴀ&#9FFFC6&lʏ&#ABFFCD&lᴇ&#B7FFD4&lʀ"
+    lore:
+      - "&7Click, then type the player's"
+      - "&7name in chat."
+  trust-back:
+    name: "&#FFD75E« &#FFD75E&lʙ&#FFDF74&lᴀ&#FFE78A&lᴄ&#FFEFA0&lᴋ"
+    lore:
+      - "&7Return to the upgrade menu."
+
+# ═══════════════════════════════════════════
+#                UPGRADE GUI
+# ═══════════════════════════════════════════
+  upgrade-info:
+    name: "&#41E8B0✦ &f&l{type} &#41E8B0&lꜱᴘᴀᴡɴᴇʀ &#41E8B0✦"
+    lore:
+      - "&#2E9E7E&m                            "
+      - " &#41E8B0┃ &7Owner &f» &f{owner}"
+      - " &#41E8B0┃ &7Type &f» &f{type}"
+      - "{stack_line}"
+      - "&#2E9E7E&m                            "
+      - " &#7CFC5E⬆ &7Mob Count &f» &f{mobcount_lvl}&7/&f{maxlevel}"
+      - " &#D67CFF⬆ &7Range &f» &f{range_lvl}&7/&f{maxrange}"
+      - " &#FFE94D⬆ &7Speed &f» &f{speed_lvl}&7/&f{maxspeed}"
+      - " &#FFE94D⚡ &7Auto-Collect &f» {ac_status}"
+      - " &#80FF20✧ &7XP Storage &f» {xp_status}"
+      - "{xp_stored_line}"
+      - "&#2E9E7E&m                            "
+      - " &#41E8B0┃ &7Mobs / cycle &f» &f{mobs_per_spawn}"
+      - " &#41E8B0┃ &7Range &f» &f{range_blocks} blocks"
+      - " &#41E8B0┃ &7Delay &f» &f{delay_seconds}s"
+      - " &#41E8B0┃ &#C9D6D2☠ &7Total kills &f» &f{total_kills}"
+  upgrade-info-stack: " &#41E8B0┃ &7Stack &f» &f{stack}"
+  upgrade-info-xp-stored: " &#80FF20✧ &7XP stored &f» &#80FF20{xp_stored}"
+  status-locked: "&7● ʟᴏᴄᴋᴇᴅ"
+  status-on: "&#58FF9B● ᴏɴ"
+  status-off: "&#FF6C6C● ᴏꜰꜰ"
+
+  # ---- Upgrade buttons ----
+  upgrade-mobcount:
+    name: "&#7CFC5E⬆ &#7CFC5E&lᴍ&#86FC69&lᴏ&#91FD73&lʙ &#9BFD7E&lᴄ&#A5FE88&lᴏ&#AFFE93&lᴜ&#BAFF9D&lɴ&#C4FFA8&lᴛ"
+    desc:
+      - "&#C9D6D2More mobs spawned"
+      - "&#C9D6D2every single cycle."
+  upgrade-range:
+    name: "&#D67CFF⬆ &#D67CFF&lꜱ&#D984FF&lᴘ&#DC8CFF&lᴀ&#E094FF&lᴡ&#E39CFF&lɴ &#E6A4FF&lʀ&#E9ACFF&lᴀ&#EDB4FF&lɴ&#F0BCFF&lɢ&#F3C4FF&lᴇ"
+    desc:
+      - "&#C9D6D2A wider area for mobs"
+      - "&#C9D6D2to appear in."
+  upgrade-speed:
+    name: "&#FFE94D⬆ &#FFE94D&lꜱ&#FFEB58&lᴘ&#FFEC63&lᴀ&#FFEE6E&lᴡ&#FFEF79&lɴ &#FFF184&lꜱ&#FFF28F&lᴘ&#FFF49A&lᴇ&#FFF5A5&lᴇ&#FFF7B0&lᴅ"
+    desc:
+      - "&#C9D6D2A shorter delay between"
+      - "&#C9D6D2spawn cycles."
+  upgrade-button-body:
+    lore:
+      - "{desc}"
+      - ""
+      - " &7Level &f» &f{level}&7/&f{maxlevel}"
+      - " {progress}"
+  upgrade-button-cost: " &7Cost &f» &#FFD75E{cost}"
+  upgrade-button-click: "&#58FF9B▸ &fClick to upgrade"
+  upgrade-button-maxed: "&#FFD75E★ ᴍᴀx ʟᴇᴠᴇʟ ʀᴇᴀᴄʜᴇᴅ"
+  upgrade-button-nomoney: "&#FF6C6C✘ &#FFB0B0Not enough money"
+  upgrade-owner-only:
+    lore:
+      - " &7Level &f» &f{level}&7/&f{maxlevel}"
+      - ""
+      - "&#FF6C6C✘ &7Owner only"
+
+  # ---- Auto-Collect (slot 37) ----
+  ac-locked:
+    name: "&#FFE94D⚡ &#FFE94D&lᴀ&#FFE446&lᴜ&#FFDF3F&lᴛ&#FFDA39&lᴏ&#FFD532&l-&#FFD02B&lᴄ&#FFCC24&lᴏ&#FFC71D&lʟ&#FFC216&lʟ&#FFBD10&lᴇ&#FFB809&lᴄ&#FFB302&lᴛ &7● ʟᴏᴄᴋᴇᴅ"
+    lore:
+      - "&#C9D6D2Kills mobs the instant they"
+      - "&#C9D6D2spawn and stores their loot"
+      - "&#C9D6D2virtually. &fZero lag&#C9D6D2, zero mess."
+      - ""
+      - " &7Unlock &f» &#FFD75E{cost}"
+      - ""
+  ac-locked-canbuy: "&#58FF9B▸ &fClick to unlock"
+  ac-locked-nomoney: "&#FF6C6C✘ &#FFB0B0Not enough money"
+  ac-on:
+    name: "&#FFE94D⚡ &#FFE94D&lᴀ&#FFE446&lᴜ&#FFDF3F&lᴛ&#FFDA39&lᴏ&#FFD532&l-&#FFD02B&lᴄ&#FFCC24&lᴏ&#FFC71D&lʟ&#FFC216&lʟ&#FFBD10&lᴇ&#FFB809&lᴄ&#FFB302&lᴛ &#58FF9B● ᴏɴ"
+    lore:
+      - "&#C9D6D2Mobs are killed instantly."
+      - "&#C9D6D2Loot flows into storage."
+      - ""
+      - "&#FFE94D▸ &fClick to turn ᴏꜰꜰ"
+  ac-off:
+    name: "&#FFE94D⚡ &#FFE94D&lᴀ&#FFE446&lᴜ&#FFDF3F&lᴛ&#FFDA39&lᴏ&#FFD532&l-&#FFD02B&lᴄ&#FFCC24&lᴏ&#FFC71D&lʟ&#FFC216&lʟ&#FFBD10&lᴇ&#FFB809&lᴄ&#FFB302&lᴛ &#FF6C6C● ᴏꜰꜰ"
+    lore:
+      - "&#C9D6D2Auto-collect is paused."
+      - "&#C9D6D2Mobs spawn normally."
+      - ""
+      - "&#58FF9B▸ &fClick to turn ᴏɴ"
+  ac-not-owner:
+    name: "&7⚡ ᴀᴜᴛᴏ-ᴄᴏʟʟᴇᴄᴛ {status}"
+    lore:
+      - ""
+      - "&#FF6C6C✘ &7Owner only"
+
+  # ---- Virtual Storage (slot 39) ----
+  storage-button:
+    name: "&#FFC44D◆ &#FFC44D&lᴠ&#FFC653&lɪ&#FFC959&lʀ&#FFCB60&lᴛ&#FFCE66&lᴜ&#FFD06C&lᴀ&#FFD272&lʟ &#FFD579&lꜱ&#FFD77F&lᴛ&#FFD985&lᴏ&#FFDC8B&lʀ&#FFDE92&lᴀ&#FFE198&lɢ&#FFE39E&lᴇ"
+    lore:
+      - "&#B08036&m                            "
+      - " &#FFC44D┃ &7Items &f» &f{items}"
+      - " &#FFC44D┃ &7Slots &f» &f{used}&7/&f{total}"
+      - " {progress}"
+      - " &#FFC44D┃ &7Level &f» &f{level}&7/&f{maxlevel}"
+      - "&#B08036&m                            "
+      - "&#FFC44D▸ &fClick to open"
+  storage-noloot:
+    name: "&7◆ ɴᴏ ɪᴛᴇᴍ ᴅʀᴏᴘꜱ"
+    lore:
+      - " &f{type} &#C9D6D2doesn't drop"
+      - " &#C9D6D2any items."
+      - ""
+      - " &7Auto-Collect still kills"
+      - " &7instantly. Use &#80FF20XP Storage&7!"
+
+  # ---- Trust (slot 41) ----
+  trust-button-owner:
+    name: "&#5EC7FF✦ &#5EC7FF&lᴛ&#63C9FF&lʀ&#67CAFF&lᴜ&#6CCCFF&lꜱ&#71CDFF&lᴛ&#75CFFF&lᴇ&#7AD1FF&lᴅ &#7FD2FF&lᴘ&#84D4FF&lʟ&#88D6FF&lᴀ&#8DD7FF&lʏ&#92D9FF&lᴇ&#96DAFF&lʀ&#9BDCFF&lꜱ"
+    lore:
+      - "&#4A8BB5&m                            "
+      - " &#C9D6D2Manage who can access"
+      - " &#C9D6D2this spawner."
+      - "&#4A8BB5&m                            "
+      - " &#5EC7FF┃ &7Trusted &f» &f{count}"
+      - ""
+      - "&#5EC7FF▸ &fClick to manage"
+  trust-button-member:
+    name: "&#5EC7FF✦ &#5EC7FF&lᴛ&#63C9FF&lʀ&#67CAFF&lᴜ&#6CCCFF&lꜱ&#71CDFF&lᴛ&#75CFFF&lᴇ&#7AD1FF&lᴅ &#7FD2FF&lᴘ&#84D4FF&lʟ&#88D6FF&lᴀ&#8DD7FF&lʏ&#92D9FF&lᴇ&#96DAFF&lʀ&#9BDCFF&lꜱ"
+    lore:
+      - " &#5EC7FF┃ &7Trusted &f» &f{count}"
+      - " &#5EC7FF┃ &7You &f» &#58FF9B✔ Trusted"
+
+  # ---- XP Storage (slot 43) ----
+  xp-button-locked:
+    name: "&7✧ xᴘ ꜱᴛᴏʀᴀɢᴇ &7● ʟᴏᴄᴋᴇᴅ"
+    lore:
+      - "&#C9D6D2Stores mob XP into a"
+      - "&#C9D6D2virtual tank."
+      - ""
+      - "&#FF6C6C⚠ &7Requires &fAuto-Collect"
+      - "&7to be active."
+  xp-button-notbought:
+    name: "&#80FF20✧ &#80FF20&lx&#8AFF2E&lᴘ &#94FF3C&lꜱ&#9FFF4A&lᴛ&#A9FF58&lᴏ&#B3FF65&lʀ&#BEFF73&lᴀ&#C8FF81&lɢ&#D2FF8F&lᴇ &7● ɴᴏᴛ ᴜɴʟᴏᴄᴋᴇᴅ"
+    lore:
+      - "&#C9D6D2Stores mob XP into a"
+      - "&#C9D6D2virtual tank."
+      - ""
+      - "&#80FF20▸ &fClick to open"
+  xp-button-unlocked:
+    name: "&#80FF20✧ &#80FF20&lx&#8AFF2E&lᴘ &#94FF3C&lꜱ&#9FFF4A&lᴛ&#A9FF58&lᴏ&#B3FF65&lʀ&#BEFF73&lᴀ&#C8FF81&lɢ&#D2FF8F&lᴇ"
+    lore:
+      - "&#5CB018&m                            "
+      - " &#80FF20┃ &7XP &f» &#80FF20{xp} &7/ &f{capacity}"
+      - " {progress}"
+      - " &#80FF20┃ &7Collection &f» {status}"
+      - " &#80FF20┃ &7Level &f» &f{level}"
+      - "&#5CB018&m                            "
+      - "&#80FF20▸ &fClick to open"
+
+  # ---- Hologram toggle (slot 50) ----
+  hologram-on:
+    name: "&#35CADF✦ &#35CADF&lʜ&#42CEE2&lᴏ&#4FD2E5&lʟ&#5CD6E8&lᴏ&#68D9EC&lɢ&#75DDEF&lʀ&#82E1F2&lᴀ&#8FE5F5&lᴍ &#58FF9B● ᴏɴ"
+    lore:
+      - "&#C9D6D2Floating info text above"
+      - "&#C9D6D2this spawner."
+      - ""
+      - " &7Status &f» &#58FF9B✔ Visible"
+      - ""
+      - "&#35CADF▸ &fClick to hide"
+  hologram-off:
+    name: "&#35CADF✦ &#35CADF&lʜ&#42CEE2&lᴏ&#4FD2E5&lʟ&#5CD6E8&lᴏ&#68D9EC&lɢ&#75DDEF&lʀ&#82E1F2&lᴀ&#8FE5F5&lᴍ &#FF6C6C● ᴏꜰꜰ"
+    lore:
+      - "&#C9D6D2Floating info text above"
+      - "&#C9D6D2this spawner."
+      - ""
+      - " &7Status &f» &#FF6C6C✘ Hidden"
+      - ""
+      - "&#35CADF▸ &fClick to show"
+
+  # ---- Pickup (slot 48) ----
+  pickup-button:
+    name: "&#FFB302⛏ &#FFB302&lᴘ&#FFB60C&lɪ&#FFBA15&lᴄ&#FFBE1F&lᴋ &#FFC128&lᴜ&#FFC432&lᴘ &#FFC83C&lꜱ&#FFCC45&lᴘ&#FFCF4F&lᴀ&#FFD258&lᴡ&#FFD662&lɴ&#FFDA6B&lᴇ&#FFDD75&lʀ"
+    lore:
+      - "&#C9D6D2Collect this spawner into"
+      - "&#C9D6D2your inventory. All upgrades"
+      - "&#C9D6D2are saved on the item."
+
+# ═══════════════════════════════════════════
+#                STORAGE GUI
+# ═══════════════════════════════════════════
+  storage-item:
+    name: "&#FFC44D◆ &f{material}"
+    lore:
+      - " &7Stored &f» &#FFC44D{total}"
+      - ""
+      - "&#58FF9B▸ &fLeft-click &7» withdraw stack"
+      - "&#58FF9B▸ &fRight-click &7» withdraw all {material}"
+  storage-info:
+    name: "&#FFC44D◆ &#FFC44D&lꜱ&#FFC653&lᴛ&#FFC859&lᴏ&#FFCB5E&lʀ&#FFCD64&lᴀ&#FFCF6A&lɢ&#FFD170&lᴇ &#FFD476&lᴏ&#FFD67B&lᴠ&#FFD881&lᴇ&#FFDA87&lʀ&#FFDC8D&lᴠ&#FFDF92&lɪ&#FFE198&lᴇ&#FFE39E&lᴡ"
+    lore:
+      - "&#B08036&m                            "
+      - " &#FFC44D┃ &7Items &f» &f{items}"
+      - " &#FFC44D┃ &7Slots &f» &f{used}&7/&f{max}"
+      - " {progress}"
+      - " &#FFC44D┃ &7Level &f» &f{level}"
+      - " &#FFC44D┃ &#C9D6D2☠ &7Kills &f» &f{kills}"
+      - "&#B08036&m                            "
+      - " &7Page &f{page}&7/&f{total}"
+  storage-withdraw-all:
+    name: "&#58FF9B▼ &#58FF9B&lᴡ&#62FFA1&lɪ&#6BFFA6&lᴛ&#74FFAC&lʜ&#7EFFB2&lᴅ&#88FFB8&lʀ&#91FFBD&lᴀ&#9AFFC3&lᴡ &#A4FFC9&lᴀ&#AEFFCE&lʟ&#B7FFD4&lʟ"
+    lore:
+      - "&7Move everything into"
+      - "&7your inventory."
+  storage-upgrade-max:
+    name: "&#FFC44D◆ ꜱᴛᴏʀᴀɢᴇ &7ʟᴠ.&f{level}"
+    lore:
+      - " &7Slots &f» &f{slots}"
+      - " {progress}"
+      - ""
+      - "&#FFD75E★ ᴍᴀx ʟᴇᴠᴇʟ ʀᴇᴀᴄʜᴇᴅ"
+  storage-upgrade:
+    name: "&#FFC44D⬆ &#FFC44D&lᴜ&#FFC653&lᴘ&#FFC959&lɢ&#FFCB60&lʀ&#FFCE66&lᴀ&#FFD06C&lᴅ&#FFD272&lᴇ &#FFD579&lꜱ&#FFD77F&lᴛ&#FFD985&lᴏ&#FFDC8B&lʀ&#FFDE92&lᴀ&#FFE198&lɢ&#FFE39E&lᴇ"
+    lore:
+      - "&#B08036&m                            "
+      - " &#FFC44D┃ &7Current &f» &f{current} slots"
+      - " &#FFC44D┃ &7Next &f» &#58FF9B{next} slots"
+      - " &#FFC44D┃ &7Level &f» &f{level}&7/&f{maxlevel}"
+      - " {progress}"
+      - " &#FFC44D┃ &7Cost &f» &#FFD75E{cost}"
+      - "&#B08036&m                            "
+  storage-upgrade-click: "&#58FF9B▸ &fClick to upgrade"
+  storage-upgrade-nomoney: "&#FF6C6C✘ &#FFB0B0Not enough money"
+  storage-upgrade-nonowner:
+    name: "&#FFC44D◆ ꜱᴛᴏʀᴀɢᴇ &7ʟᴠ.&f{level}"
+    lore:
+      - " &7Slots &f» &f{slots}"
+      - ""
+      - "&#FF6C6C✘ &7Owner only"
+  storage-back:
+    name: "&#FFD75E« &#FFD75E&lʙ&#FFDF74&lᴀ&#FFE78A&lᴄ&#FFEFA0&lᴋ"
+    lore:
+      - "&7Return to the upgrade menu."
+
+# ═══════════════════════════════════════════
+#               XP STORAGE GUI
+# ═══════════════════════════════════════════
+  xp-status-locked: "&7● ʟᴏᴄᴋᴇᴅ"
+  xp-status-collecting: "&#58FF9B● ᴄᴏʟʟᴇᴄᴛɪɴɢ"
+  xp-status-paused: "&#FF6C6C● ᴘᴀᴜꜱᴇᴅ"
+  xp-tank-info:
+    name: "&#80FF20✧ &#80FF20&lx&#90FF36&lᴘ &#A1FF4C&lᴛ&#B1FF63&lᴀ&#C2FF79&lɴ&#D2FF8F&lᴋ"
+    lore:
+      - "&#5CB018&m                              "
+      - " &#80FF20┃ &7XP &f» &#80FF20{xp} &7/ &f{capacity}"
+      - " {progress}"
+      - "&#5CB018&m                              "
+      - " &#80FF20┃ &7Status &f» {status}"
+      - " &#80FF20┃ &7Tank level &f» &f{level}&7/&f{maxlevel}"
+      - " &#80FF20┃ &7XP / mob &f» &f~{xp_per_mob}"
+  xp-unlock:
+    name: "&#80FF20✧ &#80FF20&lᴜ&#86FF28&lɴ&#8CFF30&lʟ&#92FF38&lᴏ&#97FF40&lᴄ&#9DFF48&lᴋ &#A3FF50&lx&#A9FF58&lᴘ &#AFFF5F&lꜱ&#B5FF67&lᴛ&#BBFF6F&lᴏ&#C0FF77&lʀ&#C6FF7F&lᴀ&#CCFF87&lɢ&#D2FF8F&lᴇ"
+    lore:
+      - "&#C9D6D2Captures XP from every kill"
+      - "&#C9D6D2into a virtual tank."
+      - "&#C9D6D2Withdraw whenever you want."
+      - ""
+      - " &7Unlock &f» &#FFD75E{cost}"
+      - ""
+  xp-unlock-click: "&#58FF9B▸ &fClick to unlock"
+  xp-unlock-nomoney: "&#FF6C6C✘ &#FFB0B0Not enough money"
+  xp-toggle-on:
+    name: "&#80FF20✧ &#80FF20&lᴄ&#89FF2C&lᴏ&#92FF39&lʟ&#9BFF45&lʟ&#A4FF51&lᴇ&#AEFF5E&lᴄ&#B7FF6A&lᴛ&#C0FF76&lɪ&#C9FF83&lᴏ&#D2FF8F&lɴ &#58FF9B● ᴏɴ"
+    lore:
+      - "&#C9D6D2XP is flowing into the tank"
+      - "&#C9D6D2with every kill."
+      - ""
+      - "&#FFE94D▸ &fClick to pause"
+  xp-toggle-off:
+    name: "&#80FF20✧ &#80FF20&lᴄ&#89FF2C&lᴏ&#92FF39&lʟ&#9BFF45&lʟ&#A4FF51&lᴇ&#AEFF5E&lᴄ&#B7FF6A&lᴛ&#C0FF76&lɪ&#C9FF83&lᴏ&#D2FF8F&lɴ &#FF6C6C● ᴏꜰꜰ"
+    lore:
+      - "&#C9D6D2Collection is paused."
+      - "&#C9D6D2No XP is being stored."
+      - ""
+      - "&#58FF9B▸ &fClick to resume"
+  xp-toggle-nonowner:
+    name: "&7✧ ᴄᴏʟʟᴇᴄᴛɪᴏɴ {status}"
+    lore:
+      - ""
+      - "&#FF6C6C✘ &7Owner only"
+  xp-withdraw:
+    name: "&#80FF20✧ &#80FF20&lᴡ&#89FF2C&lɪ&#92FF39&lᴛ&#9BFF45&lʜ&#A4FF51&lᴅ&#AEFF5E&lʀ&#B7FF6A&lᴀ&#C0FF76&lᴡ &#C9FF83&lx&#D2FF8F&lᴘ"
+    lore:
+      - " &7Stored &f» &#80FF20{xp} XP"
+  xp-withdraw-has:
+    lore:
+      - ""
+      - "&#58FF9B▸ &fLeft-click &7» withdraw ᴀʟʟ"
+      - "&#58FF9B▸ &fRight-click &7» ~30 levels"
+  xp-withdraw-empty:
+    lore:
+      - ""
+      - "&7Nothing to withdraw yet."
+  xp-capacity-max:
+    name: "&#80FF20✧ ᴄᴀᴘᴀᴄɪᴛʏ &7ʟᴠ.&f{level}"
+    lore:
+      - " &7Capacity &f» &f{capacity} XP"
+      - " {progress}"
+      - ""
+      - "&#FFD75E★ ᴍᴀx ʟᴇᴠᴇʟ ʀᴇᴀᴄʜᴇᴅ"
+  xp-capacity-upgrade:
+    name: "&#80FF20⬆ &#80FF20&lᴜ&#86FF28&lᴘ&#8CFF30&lɢ&#92FF38&lʀ&#97FF40&lᴀ&#9DFF48&lᴅ&#A3FF50&lᴇ &#A9FF58&lᴄ&#AFFF5F&lᴀ&#B5FF67&lᴘ&#BBFF6F&lᴀ&#C0FF77&lᴄ&#C6FF7F&lɪ&#CCFF87&lᴛ&#D2FF8F&lʏ"
+    lore:
+      - "&#5CB018&m                              "
+      - " &#80FF20┃ &7Current &f» &f{current} XP"
+      - " &#80FF20┃ &7Next &f» &#58FF9B{next} XP"
+      - " &#80FF20┃ &7Level &f» &f{level}&7/&f{maxlevel}"
+      - " {progress}"
+      - " &#80FF20┃ &7Cost &f» &#FFD75E{cost}"
+      - "&#5CB018&m                              "
+  xp-capacity-click: "&#58FF9B▸ &fClick to upgrade"
+  xp-capacity-nomoney: "&#FF6C6C✘ &#FFB0B0Not enough money"
+  xp-capacity-locked:
+    name: "&7⬆ xᴘ ᴄᴀᴘᴀᴄɪᴛʏ"
+    lore:
+      - "&7Unlock XP Storage first."
+  xp-capacity-nonowner:
+    name: "&#80FF20✧ ᴄᴀᴘᴀᴄɪᴛʏ &7ʟᴠ.&f{level}"
+    lore:
+      - " &7Capacity &f» &f{capacity} XP"
+      - ""
+      - "&#FF6C6C✘ &7Owner only"
+  xp-back:
+    name: "&#FFD75E« &#FFD75E&lʙ&#FFDF74&lᴀ&#FFE78A&lᴄ&#FFEFA0&lᴋ"
+    lore:
+      - "&7Return to the upgrade menu."
+
+# ═══════════════════════════════════════════
+#             HOLOGRAM (above spawners)
+# ═══════════════════════════════════════════
+hologram:
+  title: "&#41E8B0✦ &f&l{type} &#41E8B0&lꜱᴘᴀᴡɴᴇʀ &#41E8B0✦"
+  owner: "&7⛏ &#C9D6D2{owner}"
+  levels: "&#7CFC5E⬆&f{mob} &7┃ &#D67CFF⬆&f{range} &7┃ &#FFE94D⬆&f{speed}"
+  ac-on: "&#FFE94D⚡ ᴀᴜᴛᴏ-ᴄᴏʟʟᴇᴄᴛ &#58FF9B● ᴏɴ"
+  ac-off: "&#FFE94D⚡ ᴀᴜᴛᴏ-ᴄᴏʟʟᴇᴄᴛ &#FF6C6C● ᴏꜰꜰ"
+  items: "&#FFC44D◆ &f{items} &7items"
+  xp: "&#80FF20✧ &f{xp} &7xp"
+  empty-title: "&#B57CFF✦ &f&lEmpty Spawner &#B57CFF✦"
+  empty-owner: "&7⛏ &#C9D6D2{owner}"
+  empty-hint: "&#FFD75E▸ &fRight-click to convert"

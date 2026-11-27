@@ -1,0 +1,9 @@
+name: rank
+groups:
+- default
+- vip
+- ultravip
+- edgevip
+- tester
+- yonetici
+- kurucu

@@ -1,0 +1,29 @@
+# ============================================================
+#  EdgeCore - Sunucu cekirdek ayarlari
+# ============================================================
+motd:
+  line1: "&6&lEdge SMP"
+  line2: "&7Premium &8| &71.21.11 &8| &eSunucuya hos geldiniz!"
+
+join-message: "&8[&a+&8] &e%player% &7sunucuya katildi!"
+
+welcome:
+  title: "&6Edge SMP"
+  subtitle: "&7Hosgeldin, &e%player%&7!"
+  first-join: "&6&lEdge SMP'ye hos geldin, &e%player%&6!"
+  lines:
+  - "&7Sunucu kurallarini okumayi unutma!"
+  - "&e/magaza &7ile esya satin alabilirsin."
+  - "&e/sat &7ile itemlarini satabilirsin."
+  - "&e/order &7ile siparis olusturabilirsin."
+  - "&e/akilliorder &7ile hizli satin alma yapabilirsin."
+  - "&e/kasa &7ile kasalari acabilirsin."
+
+skin-restore:
+  enabled: true
+
+# Premium/crack modu korumasi:
+# - online-mode=true ise Mojang UUID'leri kullanilir (premium)
+# - online-mode=false ise offline UUID'ler kullanilir (crack)
+# - EdgeCore her iki modda da calisir, UUID'lere karismaz
+# - SkinsRestorer offline modda skin'leri otomatik geri yukler

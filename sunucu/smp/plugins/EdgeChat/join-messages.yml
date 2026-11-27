@@ -1,0 +1,4 @@
+# Oyuna giris/cikis mesajlari
+# {player} = oyuncu adi
+messages:
+  default: "&a[+] &f{player}"

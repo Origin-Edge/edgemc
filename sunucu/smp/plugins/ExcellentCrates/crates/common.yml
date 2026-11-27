@@ -1,0 +1,258 @@
+Name: <gold><b>Ortak Kasa</b></gold>
+Description:
+- <gray>Lobi'deki ortak kasadır.
+- <gray>Açmak için <gold>anahtar</gold> gerekir.</gray>
+ItemProvider:
+  Provider: vanilla
+  Data:
+    DataVersion: 4556
+    Value: '{id:"minecraft:barrel",Count:1b}'
+ItemStackable: true
+Permission_Required: false
+Preview:
+  Enabled: true
+  Id: default
+Animation:
+  Enabled: true
+  Id: simple_roll
+OpeningCooldown:
+  Enabled: false
+  Value: 0
+OpeningLimits:
+  Amount: -1
+CostOptions: {}
+Block:
+  Positions:
+  - 3,201,-3,minecraft:kasalar
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: false
+    Template: default
+  Effect:
+    Enabled: true
+    Model: SIMPLE
+Post-Open:
+  Commands: []
+Rewards:
+  List:
+    common_iron:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:iron_ingot",Count:1b}'
+      Weight: 1.0
+      Rarity: common
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:iron_ingot",Count:16b}'
+    common_coal:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:coal",Count:1b}'
+      Weight: 1.0
+      Rarity: common
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:coal",Count:32b}'
+    common_food:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:cooked_beef",Count:1b}'
+      Weight: 1.0
+      Rarity: common
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:cooked_beef",Count:16b}'
+    common_gold:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:gold_ingot",Count:1b}'
+      Weight: 1.0
+      Rarity: common
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:gold_ingot",Count:4b}'
+    common_arrow:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:arrow",Count:1b}'
+      Weight: 1.0
+      Rarity: common
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:arrow",Count:32b}'
+    common_lapis:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:lapis_lazuli",Count:1b}'
+      Weight: 1.0
+      Rarity: common
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:lapis_lazuli",Count:16b}'
+    common_bread:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:bread",Count:1b}'
+      Weight: 1.0
+      Rarity: common
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:bread",Count:32b}'
+    rare_diamond:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:diamond",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:diamond",Count:1b}'
+Milestones:
+  Repeatable: true
+  List: {}
+_dataver: 600

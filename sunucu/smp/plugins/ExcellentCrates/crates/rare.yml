@@ -1,0 +1,258 @@
+Name: <gold><b>Nadir Kasa</b></gold>
+Description:
+- <gray>Lobi'deki nadir kasadır.
+- <gray>Açmak için <gold>anahtar</gold> gerekir.</gray>
+ItemProvider:
+  Provider: vanilla
+  Data:
+    DataVersion: 4556
+    Value: '{id:"minecraft:ender_chest",Count:1b}'
+ItemStackable: true
+Permission_Required: false
+Preview:
+  Enabled: true
+  Id: default
+Animation:
+  Enabled: true
+  Id: simple_roll
+OpeningCooldown:
+  Enabled: false
+  Value: 0
+OpeningLimits:
+  Amount: -1
+CostOptions: {}
+Block:
+  Positions:
+  - -3,201,3,minecraft:kasalar
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: false
+    Template: default
+  Effect:
+    Enabled: true
+    Model: SIMPLE
+Post-Open:
+  Commands: []
+Rewards:
+  List:
+    rare_diamond:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:diamond",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:diamond",Count:4b}'
+    rare_iron:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:iron_ingot",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:iron_ingot",Count:32b}'
+    rare_gold:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:gold_ingot",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:gold_ingot",Count:16b}'
+    rare_lapis:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:lapis_lazuli",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:lapis_lazuli",Count:32b}'
+    rare_emerald:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:emerald",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:emerald",Count:8b}'
+    rare_xp:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:experience_bottle",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:experience_bottle",Count:16b}'
+    rare_apple:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:golden_apple",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:golden_apple",Count:8b}'
+    mythic_diamondblock:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:diamond_block",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:diamond_block",Count:1b}'
+Milestones:
+  Repeatable: true
+  List: {}
+_dataver: 600

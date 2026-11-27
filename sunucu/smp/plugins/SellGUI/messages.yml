@@ -1,0 +1,179 @@
+# ╔══════════════════════════════════════════════════════════════════════════════╗
+# ║                       SellGUI - Türkçe Mesaj Yapılandırması                  ║
+# ╚══════════════════════════════════════════════════════════════════════════════╝
+
+general:
+  prefix: "&6[&eSatış&6] "
+  no_permission: "&cBu komutu kullanmak için yetkin yok!"
+  player_only: "&cBu komut sadece oyuncular tarafından kullanılabilir!"
+  invalid_usage: "&cGeçersiz kullanım! Kullanım: &e%usage%"
+  plugin_reloaded: "&aEklenti başarıyla yeniden yüklendi!"
+  not_a_command: "&cGeçerli bir komut değil!"
+
+  placeholder_not_found: "&c[%placeholder% yer tutucusu bulunamadı]"
+  placeholder_fallback: "&7[yok]"
+  placeholderapi_not_found: "&ePlaceholderAPI bulunamadı - yerleşik yer tutucular kullanılıyor"
+
+sell:
+  no_items: "&cSatılacak eşya yok!"
+  sold_success: "&aEşyalar &e%total% &akarşılığında satıldı!"
+  sold_summary: "&7📦 %count% eşya satıldı"
+  transaction_failed: "&cİşlem başarısız! Lütfen tekrar dene."
+  evaluation_required: "&cBu eşya satılmadan önce değerlendirme gerektirir! Kullanım: &f/sellgui değerlendir"
+  lore_worth: "&7Değer: &a%price%"
+
+sellall:
+  section_confirm: "&fTümünü sat onayı"
+  confirm_message: "&eTüm eşyaları satarsan &a%total% &ekazanacaksın."
+  no_items: "&cEnvanterinde satılacak eşya yok!"
+  sold_message: "&a✔ %count% eşya &e%total% &akarşılığında satıldı!"
+  preview_header: "&f⛏ Satılacak eşya:"
+  confirm_footer: "&a&l✔ &f/sellall onayla &7- Satışa devam et"
+  cancel_footer: "&c&l✗ &7Başka bir işlem - İptal"
+  evaluation_required: "&e%count% eşya satılmadan önce değerlendirme gerektirir. Kullanım: &f/sellgui değerlendir"
+  preview_more: "&8... daha fazla"
+  separator: "&f "
+  confirm_proceed: "&a&l✔ &f/sellall onayla &7- Tümünü satmayı onayla"
+  confirm_cancel: "&c&l❌ &7Bu mesajı geç - İptal etmek için"
+  item_to_be_sold: "&f⛏ Satılacak eşya:"
+  sell_all_format: "&8- &f%item_name% &7x%item_amount% &f→ &a%price%"
+
+price_evaluation:
+  no_item: "&c❌ Önce orta bölmeye bir eşya koy!"
+  no_price_set: "&c❌ Önce bir fiyat aralığı belirle!"
+  evaluation_started: "&a⚡ Fiyat değerlendirmesi başladı!"
+  evaluation_complete: "&a✅ Değerlendirme tamamlandı!"
+  evaluation_complete_chat: "&a✅ Fiyat değerlendirmesi tamamlandı! Son fiyat: &e%price%"
+
+  rolling: "&e🎲 Fiyat hesaplanıyor... %price%"
+  current_price: "&7Güncel: &e%price%"
+  final_price: "&a✅ Son fiyat: &e%price%"
+
+  jackpot: "&6&lBüyük ikramiye! Maksimum fiyat!"
+  good_luck: "&eİyi şanslar!"
+  price_set: "&aFiyat belirlendi!"
+
+  invalid_range: "&c❌ Geçersiz fiyat aralığı!"
+  price_too_low: "&c❌ Fiyat çok düşük! Minimum: %min%"
+  price_too_high: "&c❌ Fiyat çok yüksek! Maksimum: %max%"
+
+  no_item_in_slot: "&c❌ Lütfen orta bölmeye bir eşya koy!"
+  no_price_configured: "&c❌ Önce bir fiyat belirle! Sabit veya rastgele fiyat butonlarını kullan."
+  evaluation_in_progress: "&c❌ Değerlendirme zaten devam ediyor!"
+  stack_evaluation_disabled: "&c❌ Yığılmış eşyaları değerlendiremezsin."
+
+  max_price_achieved: "&6🎉 Büyük ikramiye! Maksimum fiyatı aldın!"
+  animation_running: "&e⚡ Fiyat değerlendirmesi devam ediyor..."
+  animation_complete: "&a✅ Animasyon tamamlandı!"
+  cannot_remove_item: "&c❌ Değerlendirme sırasında eşya kaldırılamaz!"
+  gui_locked: "&c🔒 GUI değerlendirme sırasında kilitlendi!"
+
+autosell:
+  enabled: "&a✅ %item_name% için otomatik satış &eetkinleştirildi&a!"
+  disabled: "&c❌ %item_name% için otomatik satış &ekapatıldı&c!"
+  enable_autosell: "&a✅ Fiyatı belirlenen tüm eşyalar için otomatik satış &eetkinleştirildi&a!"
+  disable_autosell: "&c❌ Fiyatı belirlenen tüm eşyalar için otomatik satış &ekapatıldı&c!"
+  no_items_set: "&cHenüz hiçbir eşya için fiyat belirlemedin!"
+  sold: "Otomatik satış: +%amount%%bonus%"
+  search_prompt: "&aAramak için sohbete eşya adını yaz. Sıfırlamak için 'temizle' yaz."
+
+commands:
+  sellgui:
+    help:
+      - "&6&l=== SELLGUI KOMUTLARI ==="
+      - "&e/sellgui &7- Satış menüsünü açar"
+      - "&e/sellgui <oyuncu> &7- Başka bir oyuncu için satış menüsünü açar"
+      - "&e/sellgui reload &7- Eklentiyi yeniden yükler"
+      - "&e/sellgui setprice <fiyat> &7- Elde tutulan eşya için fiyat belirler"
+      - "&e/sellgui değerlendir &7- Envanter fiyatlarını değerlendirir"
+      - "&e/sellgui autosell &7- Otomatik satış ayarları menüsünü açar"
+      - "&6&l======================="
+
+    opened_for_player: "&a%player% için satış menüsü açıldı"
+    player_not_found: "&c'%player%' oyuncusu bulunamadı!"
+
+  price_setter:
+    usage: "&cKullanım: /sellguiprice <fiyat> veya /sellguiprice"
+    no_item: "&cFiyat belirlemek için elinde bir eşya tutmalısın!"
+    invalid_price: "&cGeçersiz fiyat! Lütfen geçerli bir sayı gir."
+    negative_price: "&cFiyat negatif olamaz!"
+    price_set: "&a%item% için fiyat &e%price% &aolarak belirlendi"
+    price_removed: "&a%item% için fiyat başarıyla kaldırıldı"
+    price_updated: "&a%item% için fiyat &e%price% &aolarak güncellendi"
+
+  sell_all:
+    usage: "&cKullanım: /sellall"
+    no_items: "&cEnvanterinde satılacak eşya yok!"
+    sold_items: "&a%count% eşya &e%amount% &akarşılığında satıldı"
+    sold_summary: "&7Satılan: %items%"
+
+price_setting:
+  chat_input:
+    start: "&aBu eşya için fiyatı sohbete yaz:"
+    prompt: "&7Bir sayı yaz veya iptal etmek için 'iptal' yaz"
+    cancelled: "&cFiyat belirleme iptal edildi."
+    timeout: "&cFiyat belirleme zaman aşımına uğradı. Lütfen tekrar dene."
+    invalid_format: "&cGeçersiz fiyat formatı! Lütfen geçerli bir sayı gir."
+    success: "&a%item% (%type%) için fiyat &e%price% &aolarak belirlendi"
+    removed: "&a%item% (%type%) için fiyat başarıyla kaldırıldı"
+    failed: "&cFiyat belirlenemedi! Ayrıntılar için konsolu kontrol et."
+
+transactions:
+  sell:
+    success: "&a%count% eşya &e%amount% &akarşılığında satıldı"
+    individual: "&7- %item% x%count% = &e%price%"
+    total: "&aToplam kazanç: &e%total%"
+
+errors:
+  general:
+    unknown_error: "&cBilinmeyen bir hata oluştu! Lütfen bir yetkiliye bildir."
+    database_error: "&cVeritabanı hatası! Lütfen daha sonra tekrar dene."
+    config_error: "&cYapılandırma hatası! Ayrıntılar için konsolu kontrol et."
+
+  items:
+    invalid_item: "&cGeçersiz eşya!"
+    no_price: "&cBu eşya için fiyat belirlenmemiş!"
+    price_calculation_failed: "&cEşya fiyatı hesaplanamadı!"
+
+  permissions:
+    no_access: "&cBu özelliğe erişimin yok!"
+    admin_only: "&cBu komut sadece yetkililere yöneliktir!"
+
+  economy:
+    not_available: "&cEkonomi sistemi kullanılamıyor!"
+    transaction_failed: "&cİşlem başarısız! Lütfen tekrar dene."
+
+success:
+  config:
+    reloaded: "&aYapılandırma başarıyla yeniden yüklendi!"
+    saved: "&aYapılandırma başarıyla kaydedildi!"
+
+  database:
+    connected: "&aVeritabanına başarıyla bağlanıldı!"
+    updated: "&aVeritabanı başarıyla güncellendi!"
+
+debug:
+  messages:
+    price_calculation: "&7[Debug] %item% için fiyat hesaplanıyor: %price%"
+    gui_update: "&7[Debug] %player% için GUI güncelleniyor"
+    database_query: "&7[Debug] Veritabanı sorgusu: %query%"
+    config_load: "&7[Debug] Yapılandırma yükleniyor: %config%"
+
+placeholders:
+  player: "%player%"
+  player_balance: "%balance%"
+  player_name: "%player_name%"
+
+  item_name: "%item%"
+  item_type: "%type%"
+  item_count: "%count%"
+  item_price: "%price%"
+  item_total: "%total%"
+
+  gui_title: "%title%"
+  page_current: "%current%"
+  page_total: "%total%"
+
+formats:
+  currency: "%.2f₺"
+  number: "%.2f"

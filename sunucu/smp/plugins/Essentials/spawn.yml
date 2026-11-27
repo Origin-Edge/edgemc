@@ -1,0 +1,8 @@
+spawns:
+  default:
+    pitch: 0
+    world: lobby
+    x: 621.5
+    y: 107.0
+    z: 850.5
+    yaw: 0.0

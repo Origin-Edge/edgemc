@@ -1,0 +1,62 @@
+_DEFAULT_:
+  tabprefix: "&6&lHOŞ GELDİN &e"
+  tagprefix: "&7"
+  customtabname: "&e%player%"
+  tabsuffix: ""
+  tagsuffix: ""
+
+default:
+  tabprefix: "&6&lHOŞ GELDİN &e"
+  tagprefix: "&7"
+  customtabname: "&e%player%"
+  tabsuffix: ""
+  tagsuffix: ""
+
+kurucu:
+  tabprefix: "&4&l[Kurucu] &6&lHOŞ GELDİN &c"
+  tagprefix: "&4&l[Kurucu] &c"
+  customtabname: "&c%player%"
+  tabsuffix: ""
+  tagsuffix: ""
+
+yonetici:
+  tabprefix: "&c&l[Yönetici] &6&lHOŞ GELDİN &c"
+  tagprefix: "&c&l[Yönetici] &c"
+  customtabname: "&c%player%"
+  tabsuffix: ""
+  tagsuffix: ""
+
+admin:
+  tabprefix: "&c[Admin] &6&lHOŞ GELDİN &e"
+  tagprefix: "&c[Admin] &e"
+  customtabname: "&e%player%"
+  tabsuffix: ""
+  tagsuffix: ""
+
+tester:
+  tabprefix: "&b[Tester] &6&lHOŞ GELDİN &f"
+  tagprefix: "&b[Tester] &f"
+  customtabname: "&f%player%"
+  tabsuffix: ""
+  tagsuffix: ""
+
+vip:
+  tabprefix: "&a[VIP] &6&lHOŞ GELDİN &a"
+  tagprefix: "&a[VIP] &a"
+  customtabname: "&a%player%"
+  tabsuffix: ""
+  tagsuffix: ""
+
+ultravip:
+  tabprefix: "&b[UltraVIP] &6&lHOŞ GELDİN &b"
+  tagprefix: "&b[UltraVIP] &b"
+  customtabname: "&b%player%"
+  tabsuffix: ""
+  tagsuffix: ""
+
+edgevip:
+  tabprefix: "&6&l[EdgeVIP] &6&lHOŞ GELDİN &6"
+  tagprefix: "&6&l[EdgeVIP] &6"
+  customtabname: "&6%player%"
+  tabsuffix: ""
+  tagsuffix: ""

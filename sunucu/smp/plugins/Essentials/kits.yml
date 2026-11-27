@@ -1,0 +1,103 @@
+kits:
+  oyuncu:
+    delay: 86400
+    items:
+      - stone_sword 1
+      - stone_pickaxe 1
+      - stone_axe 1
+      - stone_shovel 1
+      - chainmail_helmet 1
+      - chainmail_chestplate 1
+      - chainmail_leggings 1
+      - chainmail_boots 1
+      - bread 16
+      - torch 16
+  vip:
+    delay: 259200
+    items:
+      - golden_sword 1 enchantments:efficiency:2 enchantments:unbreaking:2
+      - golden_pickaxe 1 enchantments:efficiency:2 enchantments:unbreaking:2
+      - golden_axe 1 enchantments:efficiency:2 enchantments:unbreaking:2
+      - golden_shovel 1 enchantments:efficiency:2 enchantments:unbreaking:2
+      - golden_helmet 1 enchantments:protection:2 enchantments:unbreaking:2
+      - golden_chestplate 1 enchantments:protection:2 enchantments:unbreaking:2
+      - golden_leggings 1 enchantments:protection:2 enchantments:unbreaking:2
+      - golden_boots 1 enchantments:protection:2 enchantments:unbreaking:2
+      - cooked_beef 32
+      - golden_apple 2
+      - gold_ingot 4
+  uvip:
+    delay: 432000
+    items:
+      - iron_sword 1 enchantments:efficiency:2 enchantments:unbreaking:1
+      - iron_pickaxe 1 enchantments:efficiency:2 enchantments:unbreaking:1
+      - iron_axe 1 enchantments:efficiency:2 enchantments:unbreaking:1
+      - iron_shovel 1 enchantments:efficiency:2 enchantments:unbreaking:1
+      - iron_helmet 1 enchantments:protection:2
+      - iron_chestplate 1 enchantments:protection:2
+      - iron_leggings 1 enchantments:protection:2
+      - iron_boots 1 enchantments:protection:2
+      - cooked_beef 64
+      - golden_apple 4
+      - iron_block 4
+  edge:
+    delay: 604800
+    items:
+      - diamond_sword 1 enchantments:efficiency:3 enchantments:unbreaking:2
+      - diamond_pickaxe 1 enchantments:efficiency:3 enchantments:unbreaking:2
+      - diamond_axe 1 enchantments:efficiency:3 enchantments:unbreaking:2
+      - diamond_shovel 1 enchantments:efficiency:3 enchantments:unbreaking:2
+      - diamond_helmet 1 enchantments:protection:3 enchantments:unbreaking:2
+      - diamond_chestplate 1 enchantments:protection:3 enchantments:unbreaking:2
+      - diamond_leggings 1 enchantments:protection:3 enchantments:unbreaking:2
+      - diamond_boots 1 enchantments:protection:3 enchantments:unbreaking:2
+      - cooked_porkchop 64
+      - golden_apple 8
+      - enchanted_golden_apple 1
+      - diamond_block 2
+  tester:
+    delay: 43200
+    items:
+      - diamond_sword 1 enchantments:efficiency:2
+      - diamond_pickaxe 1 enchantments:efficiency:2
+      - diamond_axe 1 enchantments:efficiency:2
+      - diamond_shovel 1 enchantments:efficiency:2
+      - iron_helmet 1 enchantments:protection:2
+      - iron_chestplate 1 enchantments:protection:2
+      - iron_leggings 1 enchantments:protection:2
+      - iron_boots 1 enchantments:protection:2
+      - cooked_beef 32
+      - book 1 name:&eHata_Bildirim_Kitabi lore:&7Hatalari_buraya_not_al
+      - potion 3
+  admin:
+    delay: 43200
+    items:
+      - netherite_sword 1 enchantments:sharpness:5 enchantments:unbreaking:3 enchantments:mending:1 enchantments:sweeping_edge:3 enchantments:fire_aspect:2 enchantments:looting:3
+      - netherite_pickaxe 1 enchantments:efficiency:5 enchantments:unbreaking:3 enchantments:mending:1 enchantments:fortune:3
+      - netherite_axe 1 enchantments:efficiency:5 enchantments:unbreaking:3 enchantments:mending:1 enchantments:sharpness:5
+      - netherite_shovel 1 enchantments:efficiency:5 enchantments:unbreaking:3 enchantments:mending:1 enchantments:silk_touch:1
+      - netherite_helmet 1 enchantments:protection:4 enchantments:unbreaking:3 enchantments:mending:1
+      - netherite_chestplate 1 enchantments:protection:4 enchantments:unbreaking:3 enchantments:mending:1
+      - netherite_leggings 1 enchantments:protection:4 enchantments:unbreaking:3 enchantments:mending:1
+      - netherite_boots 1 enchantments:protection:4 enchantments:unbreaking:3 enchantments:mending:1
+      - enchanted_golden_apple 16
+      - stick 1 name:&cDenetim_Cubugu lore:&7Oyunculari_kontrol_et
+      - compass 1 name:&bDenetim_Pusulasi
+  kurucu:
+    delay: 0
+    items:
+      - netherite_helmet 1 name:&4&lKurucu_Migfer enchantments:protection:4 enchantments:unbreaking:3 enchantments:mending:1 enchantments:respiration:3 enchantments:aqua_affinity:1 enchantments:thorns:3
+      - netherite_chestplate 1 name:&4&lKurucu_Zirh enchantments:protection:4 enchantments:unbreaking:3 enchantments:mending:1 enchantments:thorns:3
+      - netherite_leggings 1 name:&4&lKurucu_Pantolon enchantments:protection:4 enchantments:unbreaking:3 enchantments:mending:1 enchantments:thorns:3
+      - netherite_boots 1 name:&4&lKurucu_Bot enchantments:protection:4 enchantments:unbreaking:3 enchantments:mending:1 enchantments:feather_falling:4 enchantments:depth_strider:3 enchantments:thorns:3
+      - netherite_sword 1 name:&4&lKurucu_Kilic enchantments:sharpness:5 enchantments:fire_aspect:2 enchantments:looting:3 enchantments:unbreaking:3 enchantments:mending:1 enchantments:sweeping_edge:3 enchantments:knockback:2
+      - netherite_pickaxe 1 name:&b&lKurucu_Kazma enchantments:efficiency:5 enchantments:fortune:3 enchantments:unbreaking:3 enchantments:mending:1
+      - netherite_axe 1 name:&e&lKurucu_Balta enchantments:sharpness:5 enchantments:efficiency:5 enchantments:unbreaking:3 enchantments:mending:1
+      - netherite_shovel 1 name:&a&lKurucu_Kurek enchantments:efficiency:5 enchantments:silk_touch:1 enchantments:unbreaking:3 enchantments:mending:1
+      - bow 1 name:&6&lKurucu_Yay enchantments:power:5 enchantments:flame:1 enchantments:infinity:1 enchantments:unbreaking:3 enchantments:mending:1 enchantments:punch:2
+      - shield 1 enchantments:unbreaking:3 enchantments:mending:1
+      - elytra 1 enchantments:unbreaking:3 enchantments:mending:1
+      - totem_of_undying 3
+      - enchanted_golden_apple 64
+      - golden_apple 64
+      - ender_pearl 64

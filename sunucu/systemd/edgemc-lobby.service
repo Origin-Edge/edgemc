@@ -1,0 +1,59 @@
+# =============================================================================
+#  EdgeMC Network - Paper backend servisi (lobby / smp / kitpvp)
+#
+#  Ornek: edgemc-lobby.service
+#  Diger backend'ler icin: edgemc-smp.service, edgemc-kitpvp.service
+#  Fark yalnizca: WorkingDirectory, -Xms/-Xmx ve [Install] bölümü adı.
+# =============================================================================
+
+[Unit]
+Description=EdgeMC Network - Lobi (Hub)
+Documentation=https://github.com/Origin-Edge/edgemc
+After=network-online.target edgemc-velocity.service
+Wants=network-online.target
+# Velocity ayaga kalkmadan backend'i baslatmak anlamsiz
+Requires=edgemc-velocity.service
+# Yeniden baslatma rate limiting: 5 dakikada en fazla 4 deneme.
+StartLimitIntervalSec=300
+StartLimitBurst=4
+
+[Service]
+Type=simple
+User=minecraft
+Group=minecraft
+WorkingDirectory=/opt/edgemc/lobby
+
+# JVM ayarlari baslat.sh ile ayni (G1GC tuning dahil)
+Environment="JAVA_OPTS=-Xms1024M -Xmx2048M -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1"
+
+ExecStart=/usr/bin/java $JAVA_OPTS -jar paper.jar --nogui
+
+Restart=on-failure
+RestartSec=15
+
+# KRITIK: Paper graceful shutdown. TimeoutStopSec yetersizse
+# "Main process exited, code=killed, status=9/KILL" gorursunuz ve
+# oyuncu verisi (envanter, blok, claim) bozulur.
+KillSignal=SIGTERM
+KillMode=mixed
+TimeoutStopSec=90
+
+# Sunucu konsolundan komut girebilmek icin (conduktor, mcrcon)
+# ReadWritePaths sadece gerekli dizinlere izin verir
+ReadWritePaths=/opt/edgemc/lobby
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+StandardOutput=append:/opt/edgemc/lobby/logs/latest.log
+StandardError=append:/opt/edgemc/lobby/logs/latest.log
+
+[Install]
+WantedBy=multi-user.target

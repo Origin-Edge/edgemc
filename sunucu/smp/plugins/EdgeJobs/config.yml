@@ -1,0 +1,39 @@
+# EdgeJobs Config
+# Is sistemi ayarlari
+
+# Is secme ucreti
+job-join-cost: 100.0
+
+# Is degistirme bekleme suresi (dakika)
+job-switch-cooldown: 5
+
+# Job odulleri
+jobs:
+  MINER:
+    money-base: 5.0
+    money-multiplier: 1.1
+    xp-base: 10
+  FARMER:
+    money-base: 4.0
+    money-multiplier: 1.1
+    xp-base: 8
+  FISHER:
+    money-base: 6.0
+    money-multiplier: 1.1
+    xp-base: 12
+  HUNTER:
+    money-base: 8.0
+    money-multiplier: 1.1
+    xp-base: 15
+  WOODCUTTER:
+    money-base: 3.0
+    money-multiplier: 1.1
+    xp-base: 8
+  BUILDER:
+    money-base: 3.5
+    money-multiplier: 1.1
+    xp-base: 7
+  DIGGER:
+    money-base: 2.5
+    money-multiplier: 1.1
+    xp-base: 6

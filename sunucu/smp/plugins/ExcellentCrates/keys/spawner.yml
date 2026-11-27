@@ -1,0 +1,8 @@
+Name: <gradient:#ec4899:#a855f7><b>Spawner Kasa Anahtarı</b></gradient>
+Virtual: false
+ItemData:
+  Provider: vanilla
+  Data:
+    Value: '{id:"minecraft:heavy_core",count:1}'
+    DataVersion: -1
+ItemStackable: true

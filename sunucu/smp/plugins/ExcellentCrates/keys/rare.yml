@@ -1,0 +1,8 @@
+Name: <gold><b>Nadir Kasa Anahtarı</b></gold>
+Virtual: false
+ItemData:
+  Provider: vanilla
+  Data:
+    Value: '{id:"minecraft:emerald",count:1}'
+    DataVersion: -1
+ItemStackable: true

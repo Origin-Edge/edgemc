@@ -1,0 +1,21 @@
+# Chatten gizlenecek sistem mesajlari
+silence-join: true
+silence-quit: true
+silence-death: true
+
+# Sohbet formati - TAB ile ayni renk ailesi (kalin)
+format: "%luckperms_prefix%%edgeteams_name%&7: %edgeteams_rank_color%%message%"
+
+# Gruba gore sohbet rengi (oyuncu mesaji)
+group-colors:
+  kurucu: "&4&l"
+  yonetici: "&5&l"
+  yönetici: "&5&l"
+  admin: "&b&l"
+  gelistirici: "&a"
+  geliştirici: "&a"
+  tester: "&e&l"
+  edgevip: "&9&l"
+  ultravip: "&d&l"
+  vip: "&6&l"
+  default: "&f"

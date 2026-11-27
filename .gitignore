@@ -1,0 +1,11 @@
+eklentiler/_cikti/
+*.jar
+world*/
+logs/
+cache/
+libraries/
+versions/
+ram.conf
+*.log
+*.db
+usercache.json

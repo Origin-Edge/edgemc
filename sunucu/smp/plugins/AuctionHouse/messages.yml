@@ -1,0 +1,371 @@
+inventory-titles:
+  admin-confirm-gui: İşlemi Onayla
+  admin-menu: Yönetici Menüsü
+  auction-house: İhale Evi
+  cancel-auction: İhaleyi İptal Et
+  collect-expired: Süresi Dolan Eşyayı Al
+  collect-sold: Satılan Eşyayı Al
+  my-auctions: İhalelerim
+  anvil-search: Eşya Ara
+  anvil-admin-search: Yönetici Eşya Arama
+  anvil-admin-expire-message: Eşya Bitirme Nedeni
+  anvil-admin-delete-message: Eşya Silme Nedeni
+  anvil-set-amount: Miktarı Belirle
+  anvil-set-bid: Teklif Belirle
+  confirm-bid: Teklifi Onayla
+  my-bids: Tekliflerin
+  auction-view: İhale Görünümü
+world:
+  npc: §6İhale Ustası
+  displays:
+    line-0: '%price-trim%'
+    line-1: §e%time%
+    line-2: ''
+    line-3: §d[TIKLA]
+    by-player: 'satıcı: %player%'
+    break-instruction: §cGörüntüyü kaldırmak için yaratıcı moda geç ve gizlenerek
+      + zemin bloğunu kır.
+commands:
+  ah: ah
+  aliases:
+  - auctionhouse
+  sell: sell
+  bid: bid
+  announce: announce
+  admin: admin
+  ban: ban
+  pardon: pardon
+  reload: reload
+  summon: summon
+  blacklist: blacklist
+  add: add
+  undo: undo
+  npc: npc
+  display: display
+  highest_price: highest-price
+  ending_soon: ending-soon
+  facing: facing
+  north: north
+  east: east
+  south: south
+  west: west
+  exact: exact
+  material: material
+  name_contains: name_contains
+  contains_lore: contains_lore
+  item_model: item_model
+  custom_model_data: custom_model_data
+  all: all
+  test: test
+  save-item-to-layout-file: saveitemtolayout.yml
+  about: about
+  help: help
+  search: search
+  search-cancel: cancel
+command-feedback:
+  usage: '§eKullanım: /ah sell <fiyat> <adet>'
+  bid-usage: '§eEşya satmak için: /ah bid <fiyat> <adet>'
+  search-usage: '§eKullanım: /ah search <eşya>&n§eKullanım: /ah search cancel'
+  reached-max-auctions: §eAynı anda yalnızca %limit% ihale açabilirsin
+  no-item-in-hand: §eEşya satmak için elinde bir eşya tutmalısın
+  invalid-number: Bu geçerli bir sayı değil
+  invalid-number2: Bu geçerli bir fiyat değil
+  invalid-number3: §eBu geçerli bir gün sayısı değil
+  invalid-number4: §eBu geçerli bir süre değil
+  invalid-number5: Eşya sıra numarası 0dan büyük olmalı
+  invalid-number6: Geçersiz eşya sıra numarası. Lütfen geçerli bir sayı gir
+  invalid-number7: Bu geçerli bir miktar değil
+  auction: §e%price% fiyatına bir ihale açtın
+  announcements-enabled: §aİhale duyuruları açıldı! §7Artık oyuncuların eşya ihalesi
+    açtığını göreceksin.
+  announcements-disabled: §cİhale duyuruları kapatıldı! §7Artık oyuncuların eşya ihalesi
+    açtığını görmeyeceksin.
+  ban-usage: '§eKullanım: /ah ban <oyuncu> <gün> <sebep>'
+  pardon-usage: '§eKullanım: /ah pardon <oyuncu>'
+  player-not-found: §eBu oyuncu çevrimiçi değil
+  ban: '§b------------------------------------------------- &n§e%player% ihaleden
+    %duration% gün süreyle yasaklandı. &n§rSebep: %reason% &n§b-------------------------------------------------'
+  pardon: §b------------------------------------------------- &n§f%player% ihale evinden
+    yasağı kaldırıldı &n§b-------------------------------------------------
+  no-banned-players: §eYasaklı oyuncu yok
+  not-banned: Bu oyuncu ihale evinden yasaklanmamış
+  reload: §eİhale evi eklentisi yeniden yüklendi.
+  summon-usage: /ah summon <varlık>
+  npc-usage: /ah summon npc facing <yön>
+  display-usage: /ah summon display <sıralama> <eşya sırası>
+  no-space-for-display: §eBurada zaten bir görüntü var. Lütfen önce onu kaldır.
+  no-air-space-for-display: §eGörüntüyü oluşturmak için yeterli alan yok. Lütfen önce
+    etraftaki blokları kır.
+  blacklist-usage: '§eKullanım: /ah blacklist add <tip> <metin>&n§r<exact> ve <material>
+    için <metin> gerekmez, ancak elinde bir eşya tutmalısın'
+  blacklist-undo: Son kural başarıyla kaldırıldı
+  blacklist-undo-error: Kural yok
+  blacklist-no-item-in-hand: §eÖzelliklerini kara listeye eklemek için elinde bir
+    eşya tutmalısın
+  blacklist-no-model: §eModeli kara listeye eklemek için elinde özel bir "item_model"
+    içeren eşya tutmalısın
+  blacklist-success: '%item%§r özellikleri kara listeye başarıyla eklendi'
+  blacklist-name-success: '"%name%" kara listeye başarıyla eklendi'
+  blacklist-all: TÜM eşyalar kara listeye başarıyla eklendi
+  item-blacklisted: §cBu eşyayı ihale edemezsin!
+  item-saved-to-layout-file: Ana eldeki eşya layout.yml dosyasında "test" altında
+    kaydedildi
+  min-bid: Başlangıç teklifin en az %price% olmalı!
+  min-bin: Eşya fiyatı en az %price% olmalı!
+  max-bid: Başlangıç teklifin en fazla %price% olabilir!
+  max-bin: Eşya fiyatı en fazla %price% olabilir!
+  help-prefix: §7§l--------------[ §dİhale Evi Yardım§7§l ]--------------
+  help:
+    about: §6/ah about:§f Yazar hakkında bilgi gösterir
+    sell: §6/ah sell:§f Ana elindeki eşya ile anında satış (BIN) ihaleyi açarsın
+    bid: §6/ah bid:§f Ana elindeki eşya ile teklifli ihale açarsın
+    announce: §6/ah announce:§f Oyuncunun ihale duyurularını açar/kapatır
+    admin: §6/ah admin:§f İhaleleri iptal etmek veya silmek için kullanılır
+    ban: §6/ah ban:§f Birini yasak listesine ekler, ihale evini açamaz ve kullanamaz
+    pardon: §6/ah pardon:§f Bir oyuncuyu yasak listesinden çıkarır
+    blacklist: §6/ah blacklist:§f İhale edilemeyecek eşyaları kara listeye ekler
+    reload: §6/ah reload:§f Dosyalarda yapılan değişiklikleri günceller
+    summon: §6/ah summon:§f İhale ustası npc'sini veya eşya görüntülerini çağırır.
+      Kaldırmak için yaratıcı modda op iken yumrukla
+    test: §6/ah test:§f Ana elindeki eşyayı dosyalara kaydetmek için kullanılır
+    help: §6/ah help:§f Yardım menüsünü gösterir
+    search: §6/ah search:§f İhale evinde bir eşya arar
+placeholders:
+  number: §6%input%§r
+  price: '%number%%currency-symbol%'
+  price-trim: '%price%'
+  currency-symbol: §6₺
+  format-numbers: '#,###.##'
+  format-time-characters: dhms
+  player: '%player_name%'
+  seller: '%player_name%'
+  buyer: '%player_name%'
+chat:
+  already-sold: §cHATA! Bu eşya zaten satıldı!
+  already-sold2: §cBu eşya zaten satıldı!
+  already-sold3: §cBaşka bir oyuncu zaten teklif verdi!
+  non-existent: §cHATA! Bu eşya kaldırıldı!
+  non-existent2: §cBu eşya kaldırıldı!
+  not-enough-money: §cBu eşyayı satın almak için yeterli paran yok!
+  expired: §cBu eşya artık ihaleye açık değil!
+  inventory-full: §cEnvanterin dolu! &nEşyayı almak için bir bölmeyi boşalt!
+  admin-expire-auction: '§b------------------------------------------------- &n§aİhaleyi
+    başarıyla bitirdin &n§rSebep: %reason% &n§b-------------------------------------------------'
+  admin-delete-auction: '§b------------------------------------------------- &n§aİhaleyi
+    başarıyla sildin &n§rSebep: %reason% &n§b-------------------------------------------------'
+  expired-auction-by-admin: '§4------------------------------------------------- &n§cİhalen
+    bir moderatör tarafından bitirildi &n§7Sebep: %reason% &n§4-------------------------------------------------'
+  deleted-auction-by-admin: '§4------------------------------------------------- &n§cİhalen
+    bir moderatör tarafından silindi &n§7Sebep: %reason% &n§4-------------------------------------------------'
+  own-auction: Bu senin kendi ihalen! Satın alamazsın.
+  auction-canceled: §b------------------------------------------------- &n§eİhalen
+    iptal edildi! &n§b-------------------------------------------------
+  collect-sold-auction: §b------------------------------------------------- &n§e%price%
+    tutarında bir ihale topladın! &n§b-------------------------------------------------
+  auction-announcement: §6[İhale] §7%player%§e, §r%item%§e x%amount% eşyayı %price%
+    karşılığında satıyor
+  bid-announcement: §6[İhale] §7%player%§e, §r%item%§e x%amount% eşyayı %price% karşılığında
+    ihale ediyor
+  invalid-amount: §cBu geçerli bir miktar değil!
+  placed-bid: §r%item%§e için %price%§e teklif verildi!
+  outbid:
+    prefix: §6[İhale] §7%player%§e, §r%item%§e için %price%§e daha yüksek teklif verdi
+    interaction: §f§l[TIKLA]
+  already-top-bid: §aBu ihalede zaten en yüksek teklife sahipsin!
+  collect-coins: §b------------------------------------------------- &n§eBir ihaleden
+    %price%§e paranı geri topladın &n§b-------------------------------------------------
+  input-listener: '§e%request%. Lütfen yanıtını sohbete yaz:'
+  purchase-auction: §b------------------------------------------------- &n§e§r%item%§e
+    eşyasını §7%seller%§e kişisinin ihalesinden satın aldın &n§b-------------------------------------------------
+  claim-auction: §b------------------------------------------------- &n§e§r%item%§e
+    eşyasını §7%seller%§e kişisinin ihalesinden aldın &n§b-------------------------------------------------
+  sold-message:
+    interaction: §f§l[TIKLA]
+    prefix: §6[İhale] §7%buyer%§e, §r%item%§e eşyasını %price% karşılığında satın
+      aldı
+    auto-collect: §6[İhale] §7%buyer%§e, §r%item%§e eşyasını satın aldı! §6+%price%
+items:
+  next-page:
+    name: §aSonraki Sayfa
+    lore: §7%page%/%pages% &n &n§eSağ-Tıkla atla! &n§aSayfayı çevirmek için tıkla!
+  previous-page:
+    name: §aÖnceki Sayfa
+    lore: §7%page%/%pages% &n &n§eSağ-Tıkla atla! &n§aSayfayı çevirmek için tıkla!
+  search:
+    name: §aAra
+    lore: '§7Ad, tür veya büyü ile eşya bul &n &n§7Filtre: %filter% &n &n§eSağ-Tıkla
+      temizle! &n§aFiltre belirlemek için tıkla!'
+  locked-slot:
+    name: §cKilitli Bölme
+  refresh:
+    name: §aYenile
+    lore: §7Menüyü yenilemek için tıkla
+  back-main-menu:
+    name: §aAna Menü
+    lore: §7Geri dönmek için tıkla!
+  back-my-auctions:
+    name: §aİhalelerim
+    lore: §7Geri dönmek için tıkla!
+  info:
+    name: §aBilgi
+    lore: '§7Yeni ihale açmak için &n§7/ah sell 1000 &n§7yazarken elinde satılacak
+      eşyayı tut. &n§7Sayı eşyanın fiyatı olur. &n§7Güncel vergi: %tax%§7. &n§8 -
+      ihale evi yapımcısı: ElaineQheart'
+  my-auctions:
+    name: §aİhalelerim
+    lore: §7İhalelerini görmek için tıkla!
+  sort-highest-price:
+    name: §aSırala
+    lore: ' &n§b► En Yüksek Fiyat &n§7 En Düşük Fiyat &n§7 Yakında Bitiyor &n§7 Alfabetik
+      &n &n§eSağ-Tıkla geri git! &n§aSıralamayı değiştirmek için tıkla!'
+  sort-lowest-price:
+    name: §aSırala
+    lore: ' &n§7 En Yüksek Fiyat &n§b► En Düşük Fiyat &n§7 Yakında Bitiyor &n§7 Alfabetik
+      &n &n§eSağ-Tıkla geri git! &n§aSıralamayı değiştirmek için tıkla!'
+  sort-ending-soon:
+    name: §aSırala
+    lore: ' &n§7 En Yüksek Fiyat &n§7 En Düşük Fiyat &n§b► Yakında Bitiyor &n§7 Alfabetik
+      &n &n§eSağ-Tıkla geri git! &n§aSıralamayı değiştirmek için tıkla!'
+  sort-alphabetical:
+    name: §aSırala
+    lore: ' &n§7 En Yüksek Fiyat &n§7 En Düşük Fiyat &n§7 Yakında Bitiyor &n§b► Alfabetik
+      &n &n§eSağ-Tıkla geri git! &n§aSıralamayı değiştirmek için tıkla!'
+  bin-filter-all:
+    name: §aSatış Filtresi
+    lore: ' &n§b► Tümünü Göster &n§7 Sadece Satış &n§7 Sadece İhaleler &n &n§eSağ-Tıkla
+      geri git! &n§aFiltreyi değiştirmek için tıkla!'
+  bin-filter-bin:
+    name: §aSatış Filtresi
+    lore: ' &n§7 Tümünü Göster &n§b► Sadece Satış &n§7 Sadece İhaleler &n &n§eSağ-Tıkla
+      geri git! &n§aFiltreyi değiştirmek için tıkla!'
+  bin-filter-auctions:
+    name: §aSatış Filtresi
+    lore: ' &n§7 Tümünü Göster &n§7 Sadece Satış &n§b► Sadece İhaleler &n &n§eSağ-Tıkla
+      geri git! &n§aFiltreyi değiştirmek için tıkla!'
+  my-sort-all:
+    name: §aSırala
+    lore: ' &n§b► Tüm İhaleler &n§7 Satılan Eşyalar &n§7 Süresi Dolan Eşyalar &n§7
+      Aktif İhaleler &n &n§eSağ-Tıkla geri git! &n§aSıralamayı değiştirmek için tıkla!'
+  my-sort-sold:
+    name: §aSırala
+    lore: ' &n§7 Tüm İhaleler &n§b► Satılan Eşyalar &n§7 Süresi Dolan Eşyalar &n§7
+      Aktif İhaleler &n &n§eSağ-Tıkla geri git! &n§aSıralamayı değiştirmek için tıkla!'
+  my-sort-expired:
+    name: §aSırala
+    lore: ' &n§7 Tüm İhaleler &n§7 Satılan Eşyalar &n§b► Süresi Dolan Eşyalar &n§7
+      Aktif İhaleler &n &n§eSağ-Tıkla geri git! &n§aSıralamayı değiştirmek için tıkla!'
+  my-sort-active:
+    name: §aSırala
+    lore: ' &n§7 Tüm İhaleler &n§7 Satılan Eşyalar &n§7 Süresi Dolan Eşyalar &n§b►
+      Aktif İhaleler &n &n§eSağ-Tıkla geri git! &n§aSıralamayı değiştirmek için tıkla!'
+  cancel:
+    name: §cİptal
+  collect-expired:
+    name: §cSüresi Dolan Eşyayı Al
+    lore: ' &n§eToplamak için tıkla!'
+  cancel-auction:
+    name: §cİhale Eşyasını İptal Et
+    lore: ' &n§eToplamak için tıkla!'
+  cancel-bid-auction:
+    name: §cİhaleyi İptal Et
+    lore: ' &n§7İhaleleri§c 0§7 teklif olduğu sürece &n§7iptal edebilirsin! &n &n§eİhaleyi
+      iptal etmek için tıkla!'
+  admin-info:
+    name: §aBilgi
+    lore: §7İhaleyi bitirmek veya silmek için bir eşyaya tıkla &n§7Bitirilen eşyalar
+      oyuncu tarafından tekrar alınabilir &n§7Silinen eşyalar ihale evinden kaldırılır
+      &n§7ve envanterine geçer
+  admin-cancel-auction:
+    name: §cİhale Eşyasını İptal Et
+    lore: ' &n§eOyuncu eşyayı geri alamaz! Sen toplayacaksın!'
+  admin-expire-auction:
+    name: §eİhale Eşyasını Bitir
+    lore: ' &n§eBitirmek için tıkla!'
+  confirm:
+    name: §aOnayla
+  deleted:
+    name: §cİptal Edilen Eşya
+  buy-item:
+    name: §6Eşyayı şimdi satın al!
+    lore: ' &n§7Fiyat: %price% &n &n§eSatın almak için tıkla!'
+  not-enough-money:
+    name: §6Eşyayı şimdi satın al!
+    lore: ' &n§7Bu eşyayı satın almak için %price%§7 gerekiyor! &n &n§cYeterli para
+      yok!'
+  confirm-buy:
+    name: §aOnayla
+    lore: '§7Maliyet: %price%'
+  collect-sold:
+    name: §aSatılan Eşyayı Al
+    lore: ' &n§7Vergiler dahil değer: %price% &n &n§eToplamak için tıkla!'
+  choose-item-buy-amount:
+    name: §fSatın alınacak miktarı seç!
+    lore: §7Sadece birkaç eşya satın almayı seçebilirsin &n§7fiyat buna göre azalır
+      &n &n§eBelirlemek için tıkla!
+  loading:
+    name: yükleniyor...
+  bid-history:
+    name: §fTeklif Geçmişi
+    lore: '§7Toplam teklif: §a%amountOfBids% teklif'
+    bid: '§8------------------ &n§7Teklif: %price% &n§7Verildi: %player% &n§b%time%
+      önce'
+    more: §8------------------ &n§7...%amount% daha fazla
+  bid-explanation:
+    name: '§fTeklif Tutarı: %price%'
+    lore: §7Bu ihalede en yüksek teklifi &n§7korumak için en az %price%§7 teklif vermelisin.
+      &n &n§7İhale bittiğinde§e en yüksek teklif &n§7eşyayı kazanır. &n &n§7Kazanmazsan
+      teklif &n§7paranı geri alabilirsin. &n &n§eTutarı düzenlemek için tıkla!
+  submit-bid:
+    name: §6Teklif Ver
+    lore: ' &n§7Yeni teklif: %price% &n &n§eTeklif vermek için tıkla!'
+  submit-another-bid:
+    name: §6Teklif Ver
+    lore: ' &n§7Yeni teklif: %price% &n§7Önceki teklifin: %price2% &n &n§7Ödeyeceksin:
+      %price3% &n &n§eTeklif vermek için tıkla!'
+  cannot-afford-bid:
+    name: §6Teklif Ver
+    lore: ' &n§7Yeni teklif: %price% &n &n§cTeklif vermeye paran yetmiyor!'
+  top-bid:
+    name: §6En Yüksek Teklif
+    lore: ' &n§7Teklifin: %price% &n§7Yeni teklif: %price2% &n &n§aZaten en yüksek
+      teklif!'
+  my-bids:
+    name: §aTeklifleri Yönet
+    lore: §7Tekliflerini görüntüle ve yönet &n &n§eGörüntülemek için tıkla!
+  collect-auction:
+    name: §6İhaleyi Topla
+    lore: ' &n§7%price% için en yüksek teklifi verdin &n§7Eşyayı toplayabilirsin.
+      &n &n§eEşyayı toplamak için tıkla!'
+  collect-coins:
+    name: §6Parayı Topla
+    lore: ' &n§7Bu ihalenin en yüksek teklifini vermedin. &n§7Teklif paranı geri alabilirsin.
+      &n &n§7En yüksek teklif: %price%§7, veren: %player% &n§7Teklifin: %price2% &n
+      &n§eParayı toplamak için tıkla!'
+  own-bid:
+    name: §6Teklif Ver
+    lore: ' &n§7Yeni teklif: %price% &n &n§aBu senin kendi ihalen!'
+  auction:
+    lore:
+      own-auction: '§aBu senin kendi eşyan! &n '
+      admin-deleted: §cBir moderatör tarafından silindi!
+      admin-expired: §cBir moderatör tarafından bitirildi!
+      admin-message: '§7Sebep: %reason%'
+      expired: §cSüresi doldu!
+      ended: §7Durum:§a Bitti!
+      sold: '§6Satıldı! &n§7Alıcı: %buyer%'
+      partially-sold: '§6Satıldı: §e%sold%/%total% &n§7Alıcı: %buyer%&n '
+      waiting-list: 'İhale başlıyor: %time%'
+      active: 'Bitiş: %time%'
+      buying-item: §8------------------ &n§e§nEŞYA SATIN ALINIYOR!
+      shulker-preview: §f§oSağ-Tıkla önizle!
+      default: '§8------------------ &n§7Satıcı: %seller% &n§7Şimdi al: %price% &n '
+      default-starting-bid: '§8------------------ &n§7Satıcı: %seller% &n§7Başlangıç
+        Teklifi: %price% &n '
+      default-bid: '§8------------------ &n§7Satıcı: %seller% &n§7Teklifler: §a%amountOfBids%
+        teklif &n &n§7En yüksek teklif: %price% &n§7Teklif veren: %buyer% &n '
+  admin-expire-item:
+    lore: '§8------------------ &n§7Satıcı: %seller% &n§7Fiyat: %price% &n &n§cBir
+      moderatör tarafından bitirildi! &n§7Sebep: %reason%'
+  admin-delete-item:
+    lore: '§8------------------ &n§7Satıcı: %seller% &n§7Fiyat: %price% &n &n§cBir
+      moderatör tarafından silindi! &n§7Sebep: %reason%'

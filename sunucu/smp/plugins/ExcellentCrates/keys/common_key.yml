@@ -1,0 +1,8 @@
+Name: <gold><b>Ortak Kasa Anahtarı</b></gold>
+Virtual: false
+ItemData:
+  Provider: vanilla
+  Data:
+    Value: '{id:"minecraft:gold_nugget",count:1}'
+    DataVersion: -1
+ItemStackable: true

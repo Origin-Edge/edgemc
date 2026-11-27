@@ -1,0 +1,20 @@
+name: EdgeKitPvP
+main: xyz.edgemc.kitpvp.EdgeKitPvP
+version: 1.0
+api-version: '1.21'
+description: EdgeMC KitPvP Plugin
+commands:
+  kit:
+    description: Kit seç
+  kits:
+    description: Kit listesi
+  spawn:
+    description: Spawn noktasına ışınlan
+  lobi:
+    description: Lobiye dön
+  hub:
+    description: Lobiye dön
+  smp:
+    description: SMP sunucusuna geç
+  stats:
+    description: İstatistiklerini gör

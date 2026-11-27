@@ -1,0 +1,17 @@
+# EdgeMC ayarları — kendi sunucuna göre düzenle
+site: "https://ornek.com"            # oyunculara gösterilen web sitesi
+sunucu-adresi: "oyna.ornek.com"      # oyunculara gösterilen sunucu adresi
+profil-adres: "https://ornek.com/p/" # oyuncu profil sayfası öneki
+profil-kisa-adres: "https://ornek.com/p/"
+# Kurucu yetkisi verilecek oyuncu adları (yalnız EdgeMenu kullanır). Boş bırakılırsa kimse adından dolayı yetki almaz.
+kurucular: []
+# KitPvP bakım modunda girebilecek oyuncu adları (yalnız EdgeKitPvP kullanır)
+beyaz-liste: []
+# Kaynak (doku) paketleri: boş bırakılırsa gönderilmez. sha1 isteğe bağlı.
+kaynak-paketi:
+  koyu-url: ""
+  koyu-sha1: ""
+  acik-url: ""
+  acik-sha1: ""
+  pvp-url: ""
+  pvp-sha1: ""

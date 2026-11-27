@@ -1,0 +1,27 @@
+# AFK dunyasi
+world: afk
+
+# Hareketsizlik suresi (saniye) - 60 = 1 dakika
+afk-timeout-seconds: 60
+
+# Puan odul araligi (saniye)
+interval-seconds: 30
+
+# Her odulde verilen puan
+points: 10
+
+# Puan komutu (%player% = oyuncu adi, %amount% = miktar)
+points-command: "points give %player% 10 -s"
+points-give-command: "points give %player% %amount%"
+points-check-command: "points balance %player%"
+
+# Mesajlar
+message-afk-teleport: "&aAFK dunyasina isinlandin! Burada durarak her 30 saniyede 10 puan kazaniyorsun."
+message-auto-afk: "&e1 dakika hareketsiz kaldin! AFK bolgesine isinlandin."
+message-earn: "&a+%pts% puan! (AFK bolgesi)"
+
+# AFK platform koordinatlari
+platform:
+  x: 0
+  y: 92
+  z: 0

@@ -1,0 +1,36 @@
+command:
+  cannot_be_used_by_console: Bu komut konsol tarafından kullanılamaz.
+  cannot_edit_owner: '&4Korumanın sahibini değiştiremezsiniz. Bunun yerine tabelayı kırın.'
+  line_number_out_of_bounds: '&4Lütfen 2 ile 4 arasında bir satır numarası girin.'
+  no_permission: '&4Bu komutu çalıştırmak için yetkiniz yok.'
+  no_sign_selected: '&4Önce korunan bloktaki tabelaya sağ tıklayarak seçmelisiniz.'
+  player_name_too_long: '&4Oyuncu adı tabelaya sığmıyor.'
+  plugin_reloaded: '&a✔ BlockLocker yapılandırması yeniden yüklendi!'
+  sign_no_longer_part_of_protection: '&4Seçilen tabela artık korunan bir bloğa ait değil.'
+  updated_sign: '&a✔ Tabela güncellendi!'
+protection:
+  add_more_users_sign_instead: '&4Bir korumada yalnızca bir [Özel] tabelası olabilir. Ekstra kullanıcı için [Ekstra] tabelası koyun.'
+  bypassed: '&6{0} adlı korumayı atlattınız.'
+  cannot_change_sign: '&4Korunan bloğun yanındaki tabelayı değiştiremezsiniz.'
+  chest_hint: '&6Bu bloğun üzerine [Özel] tabelası koyarak kilitleyebilirsiniz.'
+  claimed_container: '&a✔ Bu bloğu kilitlediniz. Yalnızca siz ve izin verdikleriniz erişebilir.'
+  claimed_manually: '&a✔ Kilit oluşturuldu. Sadece tabelada yazan kişiler açabilir.'
+  expired: '&6Bu bloğun kilit süresi doldu.'
+  in_wilderness: '&4Burada kilit oluşturamazsınız.'
+  is_claimed_by: '&6Bu blok {0} tarafından kilitlenmiştir.'
+  no_access: '&c✖ Bu kapıyı/bloğu açamazsınız, &e{0} &ctarafından kilitlenmiştir!'
+  no_permission_for_claim: '&4Kilit koyma yetkiniz yok.'
+  not_nearby: '&4Yakında kilitlenebilir bir blok bulunamadı.'
+tag:
+  everyone: Herkes
+  more_users: '[Ekstra]'
+  private: '[Özel]'
+  redstone: Kızıltaş
+  golem:
+  - Golem
+  - Golemler
+  timer: Zamanlayıcı
+updater:
+  more_information: '&6Daha fazla bilgi: {0}'
+  unsupported_server: '&4BlockLocker sürümü desteklenmiyor.'
+  update_available: '&6BlockLocker güncellemesi mevcut.'

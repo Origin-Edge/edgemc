@@ -1,0 +1,143 @@
+# ═══════════════════════════════════════════════════════
+#            DGspawners ✦ Chat Messages
+# ═══════════════════════════════════════════════════════
+# Supports classic color codes (&a, &b...) AND hex colors (&#RRGGBB).
+# Placeholders like {type}, {price}, {level} are replaced automatically.
+# The prefix is prepended to most messages.
+# ═══════════════════════════════════════════════════════
+
+prefix: "&#41E8B0&lDG&#3BD9C8&lSpawn&#35CADF&lers &8» &7"
+
+# ---------- General ----------
+no-permission: "&#FF6C6C✘ &7You don't have permission to do this."
+player-only: "&#FF6C6C✘ &7This command can only be used by players."
+economy-missing: "&#FF6C6C✘ &7Economy not found. Install &fVault &7and an economy plugin."
+config-reloaded: "&#58FF9B✔ &7Configuration reloaded successfully."
+unknown-subcommand: "&#FF6C6C✘ &7Unknown sub-command. Use &f/sadmin &7for help."
+
+# ---------- Shop / Purchase ----------
+purchased: "&#58FF9B✔ &7Purchased &f{type} Spawner &7for &#FFD75E{price}&7."
+not-enough-money: "&#FF6C6C✘ &7Not enough money. You need &#FFD75E{price}&7."
+no-spawner-permission: "&#FF6C6C✘ &7You don't have access to this spawner type."
+
+# ---------- Placement / Breaking ----------
+spawner-placed: "&#58FF9B✔ &7Spawner placed. &8Right-click it to upgrade."
+empty-spawner-placed: "&#B57CFF✦ &7Empty spawner placed. &fRight-click &7to choose a mob."
+spawner-broken: "&#FFC44D⛏ &7Picked up your &f{type} Spawner&7."
+not-owner-break: "&#FF6C6C✘ &7Only the owner can break this spawner."
+limit-reached: "&#FF6C6C✘ &7Spawner limit reached &8(&f{current}&8/&f{limit}&8)"
+storage-warning: "&#FF6C6C⚠ &7Cleared from storage: &f{items}&7."
+
+# ---------- Upgrades ----------
+upgrade-success: "&#58FF9B⬆ &f{upgrade} &7is now level &#58FF9B{level} &8(&#FFD75E-{price}&8)"
+max-level: "&#FFD75E★ &7This upgrade is already at &fmax level&7."
+not-trusted: "&#FF6C6C✘ &7You are not trusted on this spawner."
+
+# ---------- Auto-Collect ----------
+autocollect-unlocked: "&#FFE94D⚡ &fAuto-Collect &#58FF9Bunlocked&7. Toggle it anytime for free."
+autocollect-enabled: "&#FFE94D⚡ &fAuto-Collect &8» &#58FF9B● ᴏɴ"
+autocollect-disabled: "&#FFE94D⚡ &fAuto-Collect &8» &#FF6C6C● ᴏꜰꜰ"
+
+# ---------- Storage ----------
+storage-added: "&#FFC44D◆ &7Added &f{amount} &7items to storage."
+storage-updated: "&#FFC44D◆ &7Storage capacity &8» &f{amount} slots"
+withdrew-items: "&#FFC44D◆ &7Withdrew &f{amount} &7items."
+
+# ---------- XP Storage ----------
+xp-storage-locked-need-autocollect: "&#FF6C6C✘ &7Enable &fAuto-Collect &7first to use XP Storage."
+xp-storage-unlocked: "&#80FF20✧ &fXP Storage &#58FF9Bunlocked&7. Toggle it anytime."
+xp-collection-enabled: "&#80FF20✧ &fXP Collection &8» &#58FF9B● ᴏɴ"
+xp-collection-disabled: "&#80FF20✧ &fXP Collection &8» &#FF6C6C● ᴏꜰꜰ"
+xp-storage-not-unlocked: "&#FF6C6C✘ &7Unlock &fXP Storage &7first."
+xp-none-stored: "&#FF6C6C✘ &7No XP stored yet."
+xp-withdrew: "&#80FF20✧ &7Withdrew &f{amount} &7XP."
+xp-capacity-updated: "&#80FF20✧ &7XP capacity &8» &f{amount}"
+
+# ---------- Conversion (empty spawner) ----------
+converted: "&#B57CFF✦ &7Converted to &f{type} Spawner &7for &#FFD75E{price}&7."
+convert-unavailable: "&#FF6C6C✘ &7That spawner is no longer available."
+
+# ---------- Silk Touch (vanilla spawners) ----------
+silk-need-pickaxe: "&#FF6C6C✘ &7You need a &fSilk Touch pickaxe &7to mine spawners."
+silk-no-permission: "&#FF6C6C✘ &7You can't mine vanilla spawners."
+silk-failed: "&#FF6C6C✘ &7The spawner crumbled... &8({chance}% chance failed)"
+silk-success: "&#58FF9B✔ &7Silk Touch success! You got an &fEmpty Spawner &8({chance}%)"
+silk-success-hint: "&#B57CFF✦ &7Place it and &fright-click &7to choose a mob type."
+
+# ---------- Hologram ----------
+hologram-enabled: "&#35CADF✦ &fHologram &8» &#58FF9B● ᴠɪꜱɪʙʟᴇ"
+hologram-disabled: "&#35CADF✦ &fHologram &8» &#FF6C6C● ʜɪᴅᴅᴇɴ"
+
+# ---------- Trust ----------
+trust-prompt-line1: "&#5EC7FF✎ &7Type the player's name in chat to trust them."
+trust-prompt-line2: "&8Type &fcancel &8to abort."
+trust-cancelled: "&8✘ Trust addition cancelled."
+trust-invalid-name: "&#FF6C6C✘ &7Invalid username: &f{name}"
+trust-player-not-found: "&#FF6C6C✘ &7Player not found: &f{name}"
+trust-self: "&#FF6C6C✘ &7You can't trust yourself."
+trust-already: "&#FF6C6C✘ &7That player is already trusted."
+trust-added: "&#5EC7FF✚ &f{name} &7is now trusted on this spawner."
+trust-removed: "&#FF6C6C✚ &f{name} &7is no longer trusted."
+
+# ---------- Teleport ----------
+tp-usage: "&#FF6C6C✘ &7Usage: &f/spawners tp <id>"
+tp-invalid-id: "&#FF6C6C✘ &7Invalid ID. Check &f/spawners list&7."
+tp-no-spawners: "&8You don't own any spawners."
+tp-out-of-range: "&#FF6C6C✘ &7ID out of range &8(you have &f{count}&8)"
+tp-world-not-loaded: "&#FF6C6C✘ &7That spawner's world is not loaded."
+tp-success: "&#35CADF➤ &7Teleported to your &f{type} Spawner&7."
+
+# ---------- List ----------
+list-empty: "&8You don't own any spawners yet."
+list-header: "&#41E8B0✦ &fʏᴏᴜʀ ꜱᴘᴀᴡɴᴇʀꜱ &8({count})"
+list-entry: " &8#{id} &f{type} &8┃ &7{world} &8({x}, {y}, {z})"
+list-footer: "&8Use &f/spawners tp <#> &8to teleport."
+
+# ---------- Info ----------
+info-header: "&#41E8B0✦ &fʏᴏᴜʀ ꜱᴘᴀᴡɴᴇʀ ɪɴꜰᴏ"
+info-placed: " &8┃ &7Placed &8» &f{count}&8/&f{limit}"
+info-remaining: " &8┃ &7Free slots &8» &#58FF9B{remaining}"
+info-balance: " &8┃ &7Balance &8» &#FFD75E{balance}"
+
+# ---------- Give ----------
+give-usage: "&#FF6C6C✘ &7Usage: &f/spawners give <player> <type> [amount]"
+give-usage-admin: "&#FF6C6C✘ &7Usage: &f/sadmin give <player> <type> [amount]"
+give-invalid-amount: "&#FF6C6C✘ &7Invalid amount."
+give-invalid-type: "&#FF6C6C✘ &7Invalid entity type: &f{type}"
+give-player-not-found: "&#FF6C6C✘ &7Player not found: &f{name}"
+give-success: "&#58FF9B✔ &7Gave &f{amount}x {type} Spawner &7to &f{player}&7."
+give-received: "&#41E8B0✦ &7You received &f{amount}x {type} Spawner&7!"
+
+# ---------- Admin: remove ----------
+remove-usage: "&#FF6C6C✘ &7Usage: &f/sadmin remove <player>"
+remove-invalid-name: "&#FF6C6C✘ &7Invalid username: &f{name}"
+remove-player-not-found: "&#FF6C6C✘ &7Player not found: &f{name}"
+remove-none: "&8No spawners found for &f{name}&8."
+remove-success: "&#58FF9B✔ &7Removed &f{count} &7spawner(s) owned by &f{name}&7."
+
+# ---------- Admin: top ----------
+top-empty: "&8No spawners placed yet."
+top-header: "&#41E8B0✦ &fꜱᴘᴀᴡɴᴇʀ ʟᴇᴀᴅᴇʀʙᴏᴀʀᴅ"
+top-entry: " {medal} &8#{rank} &f{name} &8┃ &#41E8B0{count} spawners"
+
+# ---------- Admin: info ----------
+admin-info-usage: "&#FF6C6C✘ &7Specify a player: &f/sadmin info <player>"
+admin-info-header: "&#41E8B0✦ &fꜱᴘᴀᴡɴᴇʀ ɪɴꜰᴏ &8» &f{name}"
+
+# ---------- Help ----------
+help-header: "&#41E8B0✦ &fᴅɢꜱᴘᴀᴡɴᴇʀꜱ ʜᴇʟᴘ"
+help-shop: " &8┃ &f/spawners &8» &7Open the spawner shop"
+help-info: " &8┃ &f/spawners info &8» &7Your spawner count & limit"
+help-list: " &8┃ &f/spawners list &8» &7List your spawners"
+help-tp: " &8┃ &f/spawners tp <id> &8» &7Teleport to a spawner"
+help-give: " &8┃ &f/spawners give &8» &7Give a spawner &8(admin)"
+help-help: " &8┃ &f/spawners help &8» &7Show this help"
+help-footer: "&8Right-click a placed spawner to upgrade it."
+
+# ---------- Admin Help ----------
+admin-help-header: "&#41E8B0✦ &fᴀᴅᴍɪɴ ᴄᴏᴍᴍᴀɴᴅꜱ"
+admin-help-reload: " &8┃ &f/sadmin reload &8» &7Reload config, loot & messages"
+admin-help-give: " &8┃ &f/sadmin give <player> <type> [amount] &8» &7Give spawners"
+admin-help-info: " &8┃ &f/sadmin info [player] &8» &7Spawner count / limit"
+admin-help-remove: " &8┃ &f/sadmin remove <player> &8» &7Wipe a player's spawners"
+admin-help-top: " &8┃ &f/sadmin top &8» &7Spawner leaderboard"

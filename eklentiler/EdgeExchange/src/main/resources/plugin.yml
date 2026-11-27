@@ -1,0 +1,35 @@
+name: EdgeExchange
+version: 2.0.0
+main: com.edge.exchange.EdgeExchange
+api-version: '1.21'
+description: EdgeMC Puan Sistemi - Cek, Ver, Alis, Satis, Takas, Gunluk, Leaderboard
+commands:
+  edgepuan:
+    description: Puan komutlari
+    usage: /edgepuan <bak|cek|ver|alis|satis>
+    permission: edgeexchange.use
+  gunluk:
+    description: Gunluk puan odulu
+    usage: /gunluk
+    permission: edgeexchange.daily
+  puanliste:
+    description: Puan liderlik tablosu
+    usage: /puanliste
+    permission: edgeexchange.leaderboard
+  takas:
+    description: Oyuncular arasi takas
+    usage: /takas <oyuncu|kabul|iptal>
+    permission: edgeexchange.trade
+permissions:
+  edgeexchange.use:
+    description: Puan komutlari
+    default: true
+  edgeexchange.daily:
+    description: Gunluk odul
+    default: true
+  edgeexchange.leaderboard:
+    description: Liderlik tablosu
+    default: true
+  edgeexchange.trade:
+    description: Takas sistemi
+    default: true

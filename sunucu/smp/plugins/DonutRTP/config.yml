@@ -1,0 +1,102 @@
+warmup-seconds: 0
+cooldown-seconds: 3
+max-attempts: 30
+
+instant-teleport: true
+
+update-check:
+  enabled: false
+  notify-ops-on-join: false
+  join-message: '&e[DonutRTP] &7Update available: &f{0} &7— &b{1}'
+
+worlds:
+  overworld:
+    world-name: world
+    radius: 2500
+    min-y: 62
+  nether:
+    world-name: world_nether
+    radius: 1500
+    min-y: 40
+  end:
+    world-name: world_the_end
+    radius: 1500
+    min-y: 50
+
+gui:
+  fill-empty-slots: true
+  items:
+    overworld:
+      slot: 11
+      name: '&a&l🌿 Dünyaya Rastgele Işınlan'
+      lore:
+      - '&7Vahşi doğada rastgele güvenli'
+      - '&7bir konuma ışınlanırsınız.'
+      - ''
+      - '&7● Yarıçap: &a2.500 Blok'
+      - '&7● Güvenlik: &aAktif (Anında Işınlanma)'
+      - ''
+      - '&e▶ TIKLA: &fVahşi Doğaya Işınlan'
+      material: GRASS_BLOCK
+    nether:
+      slot: 13
+      name: '&c&l🔥 Nether''a Rastgele Işınlan'
+      lore:
+      - '&7Nether boyutunda rastgele'
+      - '&7güvenli bir konuma ışınlanırsınız.'
+      - ''
+      - '&7● Yarıçap: &c1.500 Blok'
+      - ''
+      - '&e▶ TIKLA: &fNether''a Işınlan'
+      material: NETHERRACK
+    end:
+      slot: 15
+      name: '&d&l🔮 End''e Rastgele Işınlan'
+      lore:
+      - '&7End boyutunda rastgele adalara'
+      - '&7ve elytra/şehirlere ışınlanırsınız.'
+      - ''
+      - '&7● Yarıçap: &d1.500 Blok'
+      - ''
+      - '&e▶ TIKLA: &fEnd''e Işınlan'
+      material: END_STONE
+
+actionbar-cooldown:
+  enabled: false
+  sound: BLOCK_NOTE_BLOCK_HAT
+  volume: 1.0
+  pitch: 1.0
+
+teleport-sound:
+  enabled: true
+  sound: ENTITY_ENDERMAN_TELEPORT
+  volume: 1.0
+  pitch: 1.0
+
+rtp-zone:
+  enabled: false
+  destination-world-type: OVERWORLD
+  worldguard:
+    enabled: true
+    region: ''
+    world: world
+  trigger:
+    mode: ENTER
+    require-player-movement: true
+  cooldown:
+    seconds: 3
+    message: '&cTekrar rastgele ışınlanmak için &e{time} &cbeklemelisiniz.'
+    bypass-enabled: true
+    bypass-permission: donutrtp.cooldown.bypass
+  countdown:
+    enabled: false
+    seconds: 0
+    cancel-on-move: false
+  messages:
+    entering-zone: '&eRastgele ışınlanma başlıyor...'
+    searching: '&eGüvenli konum aranıyor...'
+    teleported: '&aVahşi doğaya başarıyla ışınlandınız!'
+    no-safe-location: '&cGüvenli konum bulunamadı, lütfen tekrar deneyin.'
+    countdown-cancelled: '&cIşınlanma iptal edildi.'
+rtp-zones:
+  enabled: false

@@ -1,0 +1,231 @@
+Name: <gold><b>Efsanevi Kasa</b></gold>
+Description:
+- <gray>Lobi'deki efsanevi kasadır.
+- <gray>Açmak için <gold>anahtar</gold> gerekir.</gray>
+ItemProvider:
+  Provider: vanilla
+  Data:
+    DataVersion: 4556
+    Value: '{id:"minecraft:beacon",Count:1b}'
+ItemStackable: true
+Permission_Required: false
+Preview:
+  Enabled: true
+  Id: default
+Animation:
+  Enabled: true
+  Id: simple_roll
+OpeningCooldown:
+  Enabled: false
+  Value: 0
+OpeningLimits:
+  Amount: -1
+CostOptions: {}
+Block:
+  Positions:
+  - 3,201,3,minecraft:kasalar
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: false
+    Template: default
+  Effect:
+    Enabled: true
+    Model: SIMPLE
+Post-Open:
+  Commands: []
+Rewards:
+  List:
+    legend_netherite:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:netherite_ingot",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:netherite_ingot",Count:1b}'
+    legend_diamond:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:diamond",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:diamond",Count:8b}'
+    legend_xp:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:experience_bottle",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:experience_bottle",Count:32b}'
+    legend_apple:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:enchanted_golden_apple",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:enchanted_golden_apple",Count:2b}'
+    legend_beacon:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:beacon",Count:1b}'
+      Weight: 1.0
+      Rarity: mythic
+      Broadcast: true
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:beacon",Count:1b}'
+    legend_emerald:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:emerald",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:emerald",Count:32b}'
+    legend_netherite_scrap:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          DataVersion: 4556
+          Value: '{id:"minecraft:netherite_scrap",Count:1b}'
+      Weight: 1.0
+      Rarity: rare
+      Broadcast: false
+      Limits:
+        Enabled: false
+        CooldownType: DAILY
+        GlobalAmount: -1
+        GlobalCooldown: 0
+        PlayerAmount: -1
+        PlayerCooldown: 0
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: false
+      Placeholder_Apply: false
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            DataVersion: 4556
+            Value: '{id:"minecraft:netherite_scrap",Count:4b}'
+Milestones:
+  Repeatable: true
+  List: {}
+_dataver: 600

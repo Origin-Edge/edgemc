@@ -1,0 +1,246 @@
+# ============================================================
+#  EdgeShop v5.0 - Kategorili Magaza + Sat + Siparis + Kasalar
+# ============================================================
+categories:
+  genel:
+    name: "&aGenel"
+    material: CHEST
+    description:
+    - "&7Genel esyalar"
+  pvp:
+    name: "&cPvP"
+    material: DIAMOND_SWORD
+    description:
+    - "&7PvP icin gerekli esyalar"
+
+  spawner:
+    name: "&eSpawner'lar"
+    material: SPAWNER
+    description:
+    - "&7EdgePuan ile spawner satin al"
+
+  kasalar:
+    name: "&dKasalar"
+    material: NETHER_STAR
+    description:
+    - "&7Kasa anahtarlari"
+
+products:
+  altinelma:
+    category: genel
+    name: "&6Altin Elma"
+    material: GOLDEN_APPLE
+    amount: 1
+    price-money: 100
+    lore:
+    - "Lezzetli bir altin elma."
+  enderpearl:
+    category: genel
+    name: "&5Ender Incisi"
+    material: ENDER_PEARL
+    amount: 8
+    price-money: 150
+  enderchest:
+    category: genel
+    name: "&1Ender Sandigi"
+    material: ENDER_CHEST
+    amount: 1
+    price-money: 300
+  shulkerbox:
+    category: genel
+    name: "&dShulker Kutusu"
+    material: SHULKER_BOX
+    amount: 1
+    price-money: 400
+  gapple:
+    category: genel
+    name: "&dBuyulu Altin Elma (Puan)"
+    material: ENCHANTED_GOLDEN_APPLE
+    amount: 1
+    price-points: 150
+  endkristali:
+    category: pvp
+    name: "&5End Kristali"
+    material: END_CRYSTAL
+    amount: 1
+    price-money: 75
+    lore:
+    - "&7Dragon yeniden dogurmak veya"
+    - "&7patlama icin kullanilir."
+  totem:
+    category: pvp
+    name: "&6Olumsuzluk Totemi"
+    material: TOTEM_OF_UNDYING
+    amount: 1
+    price-money: 150
+    lore:
+    - "Oldugunde seni hayata dondurur."
+  pearl:
+    category: pvp
+    name: "&5Ender Incisi"
+    material: ENDER_PEARL
+    amount: 16
+    price-money: 200
+  obsidyen:
+    category: pvp
+    name: "&5Obsidyen"
+    material: OBSIDIAN
+    amount: 32
+    price-money: 150
+  ok:
+    category: pvp
+    name: "&fOk"
+    material: ARROW
+    amount: 64
+    price-money: 100
+  yay:
+    category: pvp
+    name: "&6Yay"
+    material: BOW
+    amount: 1
+    price-money: 120
+    lore:
+    - "&7Guzel bir yay."
+
+  spawner-iskelet:
+    category: spawner
+    name: "&eIskelet Spawneri"
+    material: SPAWNER
+    amount: 1
+    spawner-type: SKELETON
+    price-points: 150
+    lore:
+    - "&7Puan ile sonsuz iskelet dogurur"
+  spawner-zombi:
+    category: spawner
+    name: "&aZombi Spawneri"
+    material: SPAWNER
+    amount: 1
+    spawner-type: ZOMBIE
+    price-points: 150
+  spawner-creeper:
+    category: spawner
+    name: "&2Creeper Spawneri"
+    material: SPAWNER
+    amount: 1
+    spawner-type: CREEPER
+    price-points: 200
+  spawner-orumcek:
+    category: spawner
+    name: "&fOrumcek Spawneri"
+    material: SPAWNER
+    amount: 1
+    spawner-type: SPIDER
+    price-points: 150
+  spawner-slime:
+    category: spawner
+    name: "&aSlime Spawneri"
+    material: SPAWNER
+    amount: 1
+    spawner-type: SLIME
+    price-points: 200
+  spawner-blaze:
+    category: spawner
+    name: "&6Blaze Spawneri"
+    material: SPAWNER
+    amount: 1
+    spawner-type: BLAZE
+    price-points: 250
+  spawner-cadi:
+    category: spawner
+    name: "&5Cadi Spawneri"
+    material: SPAWNER
+    amount: 1
+    spawner-type: WITCH
+    price-points: 300
+  spawner-demirgolem:
+    category: spawner
+    name: "&7Demir Golem Spawneri"
+    material: SPAWNER
+    amount: 1
+    spawner-type: IRON_GOLEM
+    price-points: 500
+
+  kasa-gunluk:
+    category: kasalar
+    name: "&6&lGünlük Kasa Anahtarı"
+    material: TRIAL_KEY
+    amount: 1
+    crate-key: daily
+    price-points: 500
+    lore:
+    - "&7&oRarity: &6GÜNLÜK"
+    - "&7Günlük Kasayı açmak için kullanılır."
+  kasa-ortak:
+    category: kasalar
+    name: "&a&lOrtak Kasa Anahtarı"
+    material: GOLD_NUGGET
+    amount: 1
+    crate-key: common
+    price-money: 2000
+    lore:
+    - "&7&oRarity: &aORTAK"
+    - "&7Ortak Kasayı açmak için kullanılır."
+  kasa-nadir:
+    category: kasalar
+    name: "&b&lNadir Kasa Anahtarı"
+    material: EMERALD
+    amount: 1
+    crate-key: rare
+    price-money: 5000
+    lore:
+    - "&7&oRarity: &bNADİR"
+    - "&7Nadir Kasayı açmak için kullanılır."
+  kasa-efsanevi:
+    category: kasalar
+    name: "&d&lEfsanevi Kasa Anahtarı"
+    material: NETHER_STAR
+    amount: 1
+    crate-key: legendary
+    price-money: 10000
+    lore:
+    - "&7&oRarity: &dEFSANEVİ"
+    - "&7Efsanevi Kasayı açmak için kullanılır."
+
+# Akıllı siparis GUI'de gosterilen itemlar (worth > 0 olanlar fiyatli)
+smart-items:
+  - DIAMOND
+  - IRON_INGOT
+  - GOLD_INGOT
+  - BAMBOO
+  - OAK_LOG
+  - NETHERITE_INGOT
+  - EMERALD
+  - REDSTONE
+  - COAL
+  - GUNPOWDER
+  - STRING
+  - SLIME_BALL
+  - ENDER_PEARL
+  - BLAZE_ROD
+  - NETHER_STAR
+  - GOLDEN_APPLE
+  - HEART_OF_THE_SEA
+  - TOTEM_OF_UNDYING
+  - ANCIENT_DEBRIS
+  - NETHERITE_SCRAP
+  - DIAMOND_BLOCK
+  - GOLD_BLOCK
+  - IRON_BLOCK
+  - EMERALD_BLOCK
+  - NETHERITE_BLOCK
+  - ENDER_EYE
+  - EXPERIENCE_BOTTLE
+  - PHANTOM_MEMBRANE
+  - PRISMARINE_CRYSTALS
+  - NAUTILUS_SHELL
+  - AMETHYST_SHARD
+  - QUARTZ
+  - LAPIS_LAZULI
+  - RAW_IRON
+  - RAW_GOLD
+  - RAW_COPPER
+  - COPPER_INGOT
+  - NETHERITE_UPGRADE_SMITHING_TEMPLATE
+  - SHULKER_SHELL
+  - SHULKER_BOX

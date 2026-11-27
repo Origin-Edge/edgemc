@@ -1,0 +1,32 @@
+# FoOrders - Otantik Türkçe Yapılandırma
+max-order-per-player: 10
+order-menu-refresh-cooldown-ms: 50
+order-tax:
+  percentage: 0
+file-logging: false
+native-dialogs:
+  enabled: true
+  item-selection: true
+  warn-on-fallback: true
+announce-created-orders-in-chat: false
+history:
+  enabled: true
+  players-can-view-own: true
+  admins-can-view-any: true
+  max-entries-per-type: 100
+discord-webhook:
+  enabled: true
+  webhook-url: ''
+  username: ''
+  avatar-url: ''
+  log-failures: true
+  events:
+    creating-orders: true
+    cancelling-orders: true
+    delivering-orders: false
+    claiming-orders: false
+    admin-cancelling-or-deleting: true
+blacklist-items:
+- barrier
+blacklist-names:
+- test_blacklisted_name

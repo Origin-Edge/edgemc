@@ -1,0 +1,4 @@
+# baslat.sh bu dosyayi ram.conf adiyla bulursa varsayilan RAM degerlerinin yerine bunlari kullanir.
+# Asagidaki ornek ~4 GB'lik bir makine icindir.
+SERVER_XMS=([velocity]=256M [lobby]=512M  [smp]=1024M [kitpvp]=512M)
+SERVER_XMX=([velocity]=384M [lobby]=768M  [smp]=1792M [kitpvp]=768M)

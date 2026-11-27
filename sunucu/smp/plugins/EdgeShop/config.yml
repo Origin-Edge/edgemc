@@ -1,0 +1,1096 @@
+categories:
+  blok:
+    description:
+    - '&7Yapi bloklari'
+    material: COBBLESTONE
+    name: '&3Blok'
+  dekor:
+    description:
+    - '&7Renkli betonlar, sırlar, camlar,'
+    - '&7yünler, ışıklar ve mobilyalar'
+    material: PAINTING
+    name: '&d&lDekorasyon & Renkli Bloklar'
+  eglence:
+    description:
+    - '&7Eglence cesitleri'
+    material: FIREWORK_ROCKET
+    name: '&cEglence'
+  ekipman:
+    description:
+    - '&7Zirh ve silah'
+    material: IRON_CHESTPLATE
+    name: '&bEkipman'
+  genel:
+    description:
+    - '&7Genel esyalar'
+    material: CHEST
+    name: '&aGenel'
+  kasalar:
+    description:
+    - '&7Kasa anahtarlari'
+    material: NETHER_STAR
+    name: '&dKasalar'
+  madencilik:
+    description:
+    - '&7Maden aletleri'
+    material: IRON_PICKAXE
+    name: '&6Madencilik'
+  mob:
+    description:
+    - '&7Mob itemleri'
+    material: BONE
+    name: '&5Mob Dusmeleri'
+  pvp:
+    description:
+    - '&7PvP icin gerekli esyalar'
+    material: DIAMOND_SWORD
+    name: '&cPvP'
+  spawner:
+    description:
+    - '&7EdgePuan ile spawner satin al'
+    material: SPAWNER
+    name: '&eSpawner''lar'
+  yiyecek:
+    description:
+    - '&7Yiyecek cesitleri'
+    material: COOKED_BEEF
+    name: '&2Yiyecek'
+  zirh:
+    description:
+    - '&7Ozel zirh setleri'
+    material: LEATHER_CHESTPLATE
+    name: '&6Zirh Setleri'
+items:
+  amethyst-cluster:
+    amount: 8
+    category: dekor
+    material: AMETHYST_CLUSTER
+    name: '&d&lAmetist Kumesi'
+    price-money: 120
+  beton-black:
+    amount: 32
+    category: dekor
+    material: BLACK_CONCRETE
+    name: '&f&lSiyah Beton'
+    price-money: 15
+  beton-blue:
+    amount: 32
+    category: dekor
+    material: BLUE_CONCRETE
+    name: '&f&lMavi Beton'
+    price-money: 15
+  beton-brown:
+    amount: 32
+    category: dekor
+    material: BROWN_CONCRETE
+    name: '&f&lKahverengi Beton'
+    price-money: 15
+  beton-cyan:
+    amount: 32
+    category: dekor
+    material: CYAN_CONCRETE
+    name: '&f&lCamgobegi Beton'
+    price-money: 15
+  beton-gray:
+    amount: 32
+    category: dekor
+    material: GRAY_CONCRETE
+    name: '&f&lGri Beton'
+    price-money: 15
+  beton-green:
+    amount: 32
+    category: dekor
+    material: GREEN_CONCRETE
+    name: '&f&lYesil Beton'
+    price-money: 15
+  beton-light_blue:
+    amount: 32
+    category: dekor
+    material: LIGHT_BLUE_CONCRETE
+    name: '&f&lAcik Mavi Beton'
+    price-money: 15
+  beton-light_gray:
+    amount: 32
+    category: dekor
+    material: LIGHT_GRAY_CONCRETE
+    name: '&f&lAcik Gri Beton'
+    price-money: 15
+  beton-lime:
+    amount: 32
+    category: dekor
+    material: LIME_CONCRETE
+    name: '&f&lAcik Yesil Beton'
+    price-money: 15
+  beton-magenta:
+    amount: 32
+    category: dekor
+    material: MAGENTA_CONCRETE
+    name: '&f&lEflatun Beton'
+    price-money: 15
+  beton-orange:
+    amount: 32
+    category: dekor
+    material: ORANGE_CONCRETE
+    name: '&f&lTuruncu Beton'
+    price-money: 15
+  beton-pink:
+    amount: 32
+    category: dekor
+    material: PINK_CONCRETE
+    name: '&f&lPembe Beton'
+    price-money: 15
+  beton-purple:
+    amount: 32
+    category: dekor
+    material: PURPLE_CONCRETE
+    name: '&f&lMor Beton'
+    price-money: 15
+  beton-red:
+    amount: 32
+    category: dekor
+    material: RED_CONCRETE
+    name: '&f&lKirmizi Beton'
+    price-money: 15
+  beton-white:
+    amount: 32
+    category: dekor
+    material: WHITE_CONCRETE
+    name: '&f&lBeyaz Beton'
+    price-money: 15
+  beton-yellow:
+    amount: 32
+    category: dekor
+    material: YELLOW_CONCRETE
+    name: '&f&lSari Beton'
+    price-money: 15
+  cam-black:
+    amount: 32
+    category: dekor
+    material: BLACK_STAINED_GLASS
+    name: '&b&lSiyah Boyali Cam'
+    price-money: 15
+  cam-blok-gray: &id001
+    amount: 32
+    category: blok
+    material: GRAY_STAINED_GLASS
+    name: '&7&lGri Boyali Cam'
+    price-money: 15
+  cam-blok-light_gray: &id002
+    amount: 32
+    category: blok
+    material: LIGHT_GRAY_STAINED_GLASS
+    name: '&f&lAcik Gri Boyali Cam'
+    price-money: 15
+  cam-blok-pane-gray: &id003
+    amount: 32
+    category: blok
+    material: GRAY_STAINED_GLASS_PANE
+    name: '&7&lGri Ince Cam Levha'
+    price-money: 10
+  cam-blok-pane-light_gray: &id004
+    amount: 32
+    category: blok
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    name: '&f&lAcik Gri Ince Cam Levha'
+    price-money: 10
+  cam-blue:
+    amount: 32
+    category: dekor
+    material: BLUE_STAINED_GLASS
+    name: '&b&lMavi Boyali Cam'
+    price-money: 15
+  cam-brown:
+    amount: 32
+    category: dekor
+    material: BROWN_STAINED_GLASS
+    name: '&b&lKahverengi Boyali Cam'
+    price-money: 15
+  cam-cyan:
+    amount: 32
+    category: dekor
+    material: CYAN_STAINED_GLASS
+    name: '&b&lCamgobegi Boyali Cam'
+    price-money: 15
+  cam-gray: &id005
+    amount: 32
+    category: dekor
+    material: GRAY_STAINED_GLASS
+    name: '&7&lGri Boyali Cam'
+    price-money: 15
+  cam-green:
+    amount: 32
+    category: dekor
+    material: GREEN_STAINED_GLASS
+    name: '&b&lYesil Boyali Cam'
+    price-money: 15
+  cam-light_blue:
+    amount: 32
+    category: dekor
+    material: LIGHT_BLUE_STAINED_GLASS
+    name: '&b&lAcik Mavi Boyali Cam'
+    price-money: 15
+  cam-light_gray: &id006
+    amount: 32
+    category: dekor
+    material: LIGHT_GRAY_STAINED_GLASS
+    name: '&f&lAcik Gri Boyali Cam'
+    price-money: 15
+  cam-lime:
+    amount: 32
+    category: dekor
+    material: LIME_STAINED_GLASS
+    name: '&b&lAcik Yesil Boyali Cam'
+    price-money: 15
+  cam-magenta:
+    amount: 32
+    category: dekor
+    material: MAGENTA_STAINED_GLASS
+    name: '&b&lEflatun Boyali Cam'
+    price-money: 15
+  cam-orange:
+    amount: 32
+    category: dekor
+    material: ORANGE_STAINED_GLASS
+    name: '&b&lTuruncu Boyali Cam'
+    price-money: 15
+  cam-pane-gray: &id007
+    amount: 32
+    category: dekor
+    material: GRAY_STAINED_GLASS_PANE
+    name: '&7&lGri Ince Cam Levha'
+    price-money: 10
+  cam-pane-light_gray: &id008
+    amount: 32
+    category: dekor
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+    name: '&f&lAcik Gri Ince Cam Levha'
+    price-money: 10
+  cam-pink:
+    amount: 32
+    category: dekor
+    material: PINK_STAINED_GLASS
+    name: '&b&lPembe Boyali Cam'
+    price-money: 15
+  cam-purple:
+    amount: 32
+    category: dekor
+    material: PURPLE_STAINED_GLASS
+    name: '&b&lMor Boyali Cam'
+    price-money: 15
+  cam-red:
+    amount: 32
+    category: dekor
+    material: RED_STAINED_GLASS
+    name: '&b&lKirmizi Boyali Cam'
+    price-money: 15
+  cam-tinted: &id009
+    amount: 32
+    category: dekor
+    material: TINTED_GLASS
+    name: '&8&lKarartilmis Cam'
+    price-money: 25
+  cam-white:
+    amount: 32
+    category: dekor
+    material: WHITE_STAINED_GLASS
+    name: '&b&lBeyaz Boyali Cam'
+    price-money: 15
+  cam-yellow:
+    amount: 32
+    category: dekor
+    material: YELLOW_STAINED_GLASS
+    name: '&b&lSari Boyali Cam'
+    price-money: 15
+  camp-fire:
+    amount: 4
+    category: dekor
+    material: CAMPFIRE
+    name: '&e&lKamp Atesi'
+    price-money: 30
+  chiseled-bookshelf:
+    amount: 8
+    category: dekor
+    material: CHISELED_BOOKSHELF
+    name: '&6&lOymali Kitaplik'
+    price-money: 40
+  crying-obsidian:
+    amount: 8
+    category: dekor
+    material: CRYING_OBSIDIAN
+    name: '&5&lAglayan Obsidyen'
+    price-money: 150
+  end-rod:
+    amount: 16
+    category: dekor
+    material: END_ROD
+    name: '&f&lEnd Cubugu'
+    price-money: 60
+  glow-frame:
+    amount: 8
+    category: dekor
+    material: GLOW_ITEM_FRAME
+    name: '&e&lParildayan Cerceve'
+    price-money: 50
+  ochre-froglight:
+    amount: 8
+    category: dekor
+    material: OCHRE_FROGLIGHT
+    name: '&6&lToprak Kurbaga Isigi'
+    price-money: 100
+  pearlescent-froglight:
+    amount: 8
+    category: dekor
+    material: PEARLESCENT_FROGLIGHT
+    name: '&d&lInci Kurbaga Isigi'
+    price-money: 100
+  sea-lantern:
+    amount: 16
+    category: dekor
+    material: SEA_LANTERN
+    name: '&b&lDeniz Feneri (Sea Lantern)'
+    price-money: 80
+  sir-black:
+    amount: 16
+    category: dekor
+    material: BLACK_GLAZED_TERRACOTTA
+    name: '&6&lSiyah Sirli Terrakota'
+    price-money: 20
+  sir-blue:
+    amount: 16
+    category: dekor
+    material: BLUE_GLAZED_TERRACOTTA
+    name: '&6&lMavi Sirli Terrakota'
+    price-money: 20
+  sir-brown:
+    amount: 16
+    category: dekor
+    material: BROWN_GLAZED_TERRACOTTA
+    name: '&6&lKahverengi Sirli Terrakota'
+    price-money: 20
+  sir-cyan:
+    amount: 16
+    category: dekor
+    material: CYAN_GLAZED_TERRACOTTA
+    name: '&6&lCamgobegi Sirli Terrakota'
+    price-money: 20
+  sir-gray:
+    amount: 16
+    category: dekor
+    material: GRAY_GLAZED_TERRACOTTA
+    name: '&6&lGri Sirli Terrakota'
+    price-money: 20
+  sir-green:
+    amount: 16
+    category: dekor
+    material: GREEN_GLAZED_TERRACOTTA
+    name: '&6&lYesil Sirli Terrakota'
+    price-money: 20
+  sir-light_blue:
+    amount: 16
+    category: dekor
+    material: LIGHT_BLUE_GLAZED_TERRACOTTA
+    name: '&6&lAcik Mavi Sirli Terrakota'
+    price-money: 20
+  sir-light_gray:
+    amount: 16
+    category: dekor
+    material: LIGHT_GRAY_GLAZED_TERRACOTTA
+    name: '&6&lAcik Gri Sirli Terrakota'
+    price-money: 20
+  sir-lime:
+    amount: 16
+    category: dekor
+    material: LIME_GLAZED_TERRACOTTA
+    name: '&6&lAcik Yesil Sirli Terrakota'
+    price-money: 20
+  sir-magenta:
+    amount: 16
+    category: dekor
+    material: MAGENTA_GLAZED_TERRACOTTA
+    name: '&6&lEflatun Sirli Terrakota'
+    price-money: 20
+  sir-orange:
+    amount: 16
+    category: dekor
+    material: ORANGE_GLAZED_TERRACOTTA
+    name: '&6&lTuruncu Sirli Terrakota'
+    price-money: 20
+  sir-pink:
+    amount: 16
+    category: dekor
+    material: PINK_GLAZED_TERRACOTTA
+    name: '&6&lPembe Sirli Terrakota'
+    price-money: 20
+  sir-purple:
+    amount: 16
+    category: dekor
+    material: PURPLE_GLAZED_TERRACOTTA
+    name: '&6&lMor Sirli Terrakota'
+    price-money: 20
+  sir-red:
+    amount: 16
+    category: dekor
+    material: RED_GLAZED_TERRACOTTA
+    name: '&6&lKirmizi Sirli Terrakota'
+    price-money: 20
+  sir-white:
+    amount: 16
+    category: dekor
+    material: WHITE_GLAZED_TERRACOTTA
+    name: '&6&lBeyaz Sirli Terrakota'
+    price-money: 20
+  sir-yellow:
+    amount: 16
+    category: dekor
+    material: YELLOW_GLAZED_TERRACOTTA
+    name: '&6&lSari Sirli Terrakota'
+    price-money: 20
+  soul-campfire:
+    amount: 4
+    category: dekor
+    material: SOUL_CAMPFIRE
+    name: '&b&lRuh Kamp Atesi'
+    price-money: 40
+  soul-lantern:
+    amount: 8
+    category: dekor
+    material: SOUL_LANTERN
+    name: '&b&lRuh Feneri'
+    price-money: 40
+  verdant-froglight:
+    amount: 8
+    category: dekor
+    material: VERDANT_FROGLIGHT
+    name: '&a&lYesil Kurbaga Isigi'
+    price-money: 100
+  yun-black:
+    amount: 32
+    category: dekor
+    material: BLACK_WOOL
+    name: '&e&lSiyah Yun'
+    price-money: 12
+  yun-blue:
+    amount: 32
+    category: dekor
+    material: BLUE_WOOL
+    name: '&e&lMavi Yun'
+    price-money: 12
+  yun-brown:
+    amount: 32
+    category: dekor
+    material: BROWN_WOOL
+    name: '&e&lKahverengi Yun'
+    price-money: 12
+  yun-cyan:
+    amount: 32
+    category: dekor
+    material: CYAN_WOOL
+    name: '&e&lCamgobegi Yun'
+    price-money: 12
+  yun-gray:
+    amount: 32
+    category: dekor
+    material: GRAY_WOOL
+    name: '&e&lGri Yun'
+    price-money: 12
+  yun-green:
+    amount: 32
+    category: dekor
+    material: GREEN_WOOL
+    name: '&e&lYesil Yun'
+    price-money: 12
+  yun-light_blue:
+    amount: 32
+    category: dekor
+    material: LIGHT_BLUE_WOOL
+    name: '&e&lAcik Mavi Yun'
+    price-money: 12
+  yun-light_gray:
+    amount: 32
+    category: dekor
+    material: LIGHT_GRAY_WOOL
+    name: '&e&lAcik Gri Yun'
+    price-money: 12
+  yun-lime:
+    amount: 32
+    category: dekor
+    material: LIME_WOOL
+    name: '&e&lAcik Yesil Yun'
+    price-money: 12
+  yun-magenta:
+    amount: 32
+    category: dekor
+    material: MAGENTA_WOOL
+    name: '&e&lEflatun Yun'
+    price-money: 12
+  yun-orange:
+    amount: 32
+    category: dekor
+    material: ORANGE_WOOL
+    name: '&e&lTuruncu Yun'
+    price-money: 12
+  yun-pink:
+    amount: 32
+    category: dekor
+    material: PINK_WOOL
+    name: '&e&lPembe Yun'
+    price-money: 12
+  yun-purple:
+    amount: 32
+    category: dekor
+    material: PURPLE_WOOL
+    name: '&e&lMor Yun'
+    price-money: 12
+  yun-red:
+    amount: 32
+    category: dekor
+    material: RED_WOOL
+    name: '&e&lKirmizi Yun'
+    price-money: 12
+  yun-white:
+    amount: 32
+    category: dekor
+    material: WHITE_WOOL
+    name: '&e&lBeyaz Yun'
+    price-money: 12
+  yun-yellow:
+    amount: 32
+    category: dekor
+    material: YELLOW_WOOL
+    name: '&e&lSari Yun'
+    price-money: 12
+products:
+  altinelma:
+    amount: 1
+    category: genel
+    material: GOLDEN_APPLE
+    name: '&6Altin Elma'
+    price-money: 100
+  balcik:
+    amount: 8
+    category: mob
+    material: SLIME_BALL
+    name: '&2Balcik'
+    price-money: 40
+  bayrak:
+    amount: 8
+    category: eglence
+    material: WHITE_BANNER
+    name: '&cBayrak'
+    price-money: 20
+  blaze-cubugu:
+    amount: 8
+    category: mob
+    material: BLAZE_ROD
+    name: '&6Blaze Cubugu'
+    price-money: 60
+  boyali-yun:
+    amount: 32
+    category: dekor
+    material: WHITE_WOOL
+    name: '&dBoyali Yun'
+    price-money: 15
+  cam:
+    amount: 32
+    category: blok
+    material: GLASS
+    name: '&bCam'
+    price-money: 20
+  cam-blok-gray: *id001
+  cam-blok-light_gray: *id002
+  cam-blok-pane-gray: *id003
+  cam-blok-pane-light_gray: *id004
+  cam-gray: *id005
+  cam-light_gray: *id006
+  cam-pane-gray: *id007
+  cam-pane-light_gray: *id008
+  cam-tinted: *id009
+  cicek:
+    amount: 16
+    category: dekor
+    material: POPPY
+    name: '&cCicek'
+    price-money: 10
+  cookie:
+    amount: 32
+    category: yiyecek
+    material: COOKIE
+    name: '&6Kurabiye'
+    price-money: 30
+  creeper-mob:
+    amount: 32
+    category: mob
+    material: GUNPOWDER
+    name: '&2Barut'
+    price-money: 30
+  demir-blok:
+    amount: 1
+    category: blok
+    material: IRON_BLOCK
+    name: '&7Demir Blok'
+    price-money: 400
+  demir-kazma:
+    amount: 1
+    category: madencilik
+    material: IRON_PICKAXE
+    name: '&7Demir Kazma'
+    price-money: 40
+  demir-kilic:
+    amount: 1
+    category: ekipman
+    material: IRON_SWORD
+    name: '&7Demir Kilic'
+    price-money: 50
+  deri:
+    amount: 16
+    category: mob
+    material: LEATHER
+    name: '&6Deri'
+    price-money: 30
+  ekmek:
+    amount: 32
+    category: yiyecek
+    material: BREAD
+    name: '&6Ekmek'
+    price-money: 20
+  elmapi:
+    amount: 16
+    category: yiyecek
+    material: APPLE
+    name: '&6Elma Pisi'
+    price-money: 25
+  elmas-balta:
+    amount: 1
+    category: madencilik
+    material: DIAMOND_AXE
+    name: '&bElmas Balta'
+    price-money: 120
+  elmas-blok:
+    amount: 1
+    category: blok
+    material: DIAMOND_BLOCK
+    name: '&bElmas Blok'
+    price-money: 1500
+  elmas-kazma:
+    amount: 1
+    category: madencilik
+    material: DIAMOND_PICKAXE
+    name: '&bElmas Kazma'
+    price-money: 150
+  elmas-kilic:
+    amount: 1
+    category: ekipman
+    material: DIAMOND_SWORD
+    name: '&bElmas Kilic'
+    price-money: 200
+  elmas-kurek:
+    amount: 1
+    category: madencilik
+    material: DIAMOND_SHOVEL
+    name: '&bElmas Kurek'
+    price-money: 80
+  elmas-zirh:
+    amount: 1
+    category: ekipman
+    material: DIAMOND_CHESTPLATE
+    name: '&bElmas Zirh Seti'
+    price-money: 800
+  ender-pearl-mob:
+    amount: 4
+    category: mob
+    material: ENDER_PEARL
+    name: '&5Ender Incisi'
+    price-money: 50
+  enderchest:
+    amount: 1
+    category: genel
+    material: ENDER_CHEST
+    name: '&1Ender Sandigi'
+    price-money: 300
+  enderpearl:
+    amount: 8
+    category: genel
+    material: ENDER_PEARL
+    name: '&5Ender Incisi'
+    price-money: 150
+  endkristali:
+    amount: 1
+    category: pvp
+    material: END_CRYSTAL
+    name: '&5End Kristali'
+    price-money: 75
+  fener:
+    amount: 8
+    category: dekor
+    material: LANTERN
+    name: '&6Fener'
+    price-money: 30
+  fener-pcak:
+    amount: 32
+    category: eglence
+    material: FIREWORK_ROCKET
+    name: '&6Fener Pcak'
+    price-money: 40
+  gapple:
+    amount: 1
+    category: genel
+    material: ENCHANTED_GOLDEN_APPLE
+    name: '&dBuyulu Altin Elma (Puan)'
+    price-points: 150
+  gold-elma:
+    amount: 4
+    category: yiyecek
+    material: GOLDEN_APPLE
+    name: '&6Altin Elma'
+    price-money: 100
+  harita:
+    amount: 4
+    category: dekor
+    material: EMPTY_MAP
+    name: '&aHarita'
+    price-money: 50
+  havai-fisek:
+    amount: 16
+    category: eglence
+    material: FIREWORK_ROCKET
+    name: '&cHavai Fisek'
+    price-money: 25
+  havai-fisek-2:
+    amount: 8
+    category: eglence
+    material: FIREWORK_ROCKET
+    name: '&6Buyuk Havai Fisek'
+    price-money: 50
+  isik-tasi:
+    amount: 16
+    category: blok
+    material: GLOWSTONE
+    name: '&e&lIşıldayan Taş (Işıktaşı)'
+    price-money: 150
+  isik-tozu:
+    amount: 32
+    category: blok
+    material: GLOWSTONE_DUST
+    name: '&e&lIşık Tozu'
+    price-money: 75
+  kafa:
+    amount: 1
+    category: eglence
+    material: PLAYER_HEAD
+    name: '&eKafa'
+    price-money: 200
+  kalkan:
+    amount: 1
+    category: pvp
+    material: SHIELD
+    name: '&7Kalkan'
+    price-money: 80
+  kasa-efsanevi:
+    amount: 1
+    category: kasalar
+    crate-key: legendary
+    lore:
+    - '&7&oRarity: &dEFSANEVI'
+    - '&7Efsanevi Kasayi acmak icin kullanilir.'
+    material: NETHER_STAR
+    name: '&d&lEfsanevi Kasa Anahtari'
+    price-money: 10000
+  kasa-gunluk:
+    amount: 1
+    category: kasalar
+    crate-key: daily
+    lore:
+    - '&7&oRarity: &6GUNLUK'
+    - '&7Gunluk Kasayi acmak icin kullanilir.'
+    material: TRIAL_KEY
+    name: '&6&lGunluk Kana Anahtari'
+    price-points: 500
+  kasa-nadir:
+    amount: 1
+    category: kasalar
+    crate-key: rare
+    lore:
+    - '&7&oRarity: &bNADIR'
+    - '&7Nadir Kasayi acmak icin kullanilir.'
+    material: EMERALD
+    name: '&b&lNadir Kasa Anahtari'
+    price-money: 5000
+  kasa-ortak:
+    amount: 1
+    category: kasalar
+    crate-key: common
+    lore:
+    - '&7&oRarity: &aORTAK'
+    - '&7Ortak Kasayi acmak icin kullanilir.'
+    material: GOLD_NUGGET
+    name: '&a&lOrtak Kasa Anahtari'
+    price-money: 2000
+  kasa-set:
+    amount: 1
+    category: kasalar
+    crate-key: set
+    lore:
+    - '&7&oRarity: &5SET'
+    - '&7Set Kasasini acmak icin kullanilir.'
+    - '&7Icerisinde Full Netherite PvP seti barindirir.'
+    material: PRISMARINE_SHARD
+    name: '&5&lSet Kasa Anahtari'
+    price-money: 25000
+    price-points: 750
+  kavun:
+    amount: 32
+    category: yiyecek
+    material: MELON_SLICE
+    name: '&6Kavun'
+    price-money: 20
+  kemik:
+    amount: 32
+    category: mob
+    material: BONE
+    name: '&fKemik'
+    price-money: 20
+  kerpic:
+    amount: 64
+    category: blok
+    material: BRICK
+    name: '&6Kerpirc'
+    price-money: 25
+  kitap:
+    amount: 16
+    category: dekor
+    material: BOOK
+    name: '&5Kitap'
+    price-money: 20
+  mobilya:
+    amount: 32
+    category: dekor
+    material: OAK_STAIRS
+    name: '&6Mobilya'
+    price-money: 15
+  obsidyen:
+    amount: 32
+    category: pvp
+    material: OBSIDIAN
+    name: '&5Obsidyen'
+    price-money: 150
+  obsidyen-blok:
+    amount: 16
+    category: blok
+    material: OBSIDIAN
+    name: '&5Obsidyen'
+    price-money: 100
+  ok:
+    amount: 64
+    category: pvp
+    material: ARROW
+    name: '&fOk'
+    price-money: 100
+  otc:
+    amount: 16
+    category: mob
+    material: STRING
+    name: '&6Otu Yagi'
+    price-money: 25
+  oyun:
+    amount: 16
+    category: eglence
+    material: PAPER
+    name: '&dOyun Kagiidi'
+    price-money: 15
+  pearl-pvp:
+    amount: 16
+    category: pvp
+    material: ENDER_PEARL
+    name: '&5Ender Incisi'
+    price-money: 200
+  pisirilmis-et:
+    amount: 32
+    category: yiyecek
+    material: COOKED_BEEF
+    name: '&6Pisirilmis Et'
+    price-money: 30
+  respawn-anchor:
+    amount: 4
+    category: blok
+    material: RESPAWN_ANCHOR
+    name: '&d&lYeniden Doğuş Çapası'
+    price-money: 1000
+  seker:
+    amount: 32
+    category: yiyecek
+    material: SUGAR
+    name: '&dSeker'
+    price-money: 15
+  shulker:
+    amount: 1
+    category: genel
+    material: SHULKER_BOX
+    name: '&dShulker Kutusu'
+    price-money: 400
+  spawner-blaze:
+    amount: 1
+    category: spawner
+    material: SPAWNER
+    name: '&6Blaze Spawneri'
+    price-points: 250
+    spawner-type: BLAZE
+  spawner-cadi:
+    amount: 1
+    category: spawner
+    material: SPAWNER
+    name: '&5Cadi Spawneri'
+    price-points: 300
+    spawner-type: WITCH
+  spawner-creeper:
+    amount: 1
+    category: spawner
+    material: SPAWNER
+    name: '&2Creeper Spawneri'
+    price-points: 200
+    spawner-type: CREEPER
+  spawner-demirgolem:
+    amount: 1
+    category: spawner
+    material: SPAWNER
+    name: '&7Demir Golem Spawneri'
+    price-points: 500
+    spawner-type: IRON_GOLEM
+  spawner-iskelet:
+    amount: 1
+    category: spawner
+    material: SPAWNER
+    name: '&eIskelet Spawneri'
+    price-points: 150
+    spawner-type: SKELETON
+  spawner-orumcek:
+    amount: 1
+    category: spawner
+    material: SPAWNER
+    name: '&fOrumcek Spawneri'
+    price-points: 150
+    spawner-type: SPIDER
+  spawner-slime:
+    amount: 1
+    category: spawner
+    material: SPAWNER
+    name: '&aSlime Spawneri'
+    price-points: 200
+    spawner-type: SLIME
+  spawner-zombi:
+    amount: 1
+    category: spawner
+    material: SPAWNER
+    name: '&aZombi Spawneri'
+    price-points: 150
+    spawner-type: ZOMBIE
+  kiriktas:
+    amount: 64
+    category: blok
+    material: COBBLESTONE
+    name: '&7Kırıktaş'
+    price-money: 10
+  tas:
+    amount: 64
+    category: blok
+    material: STONE
+    name: '&7Taş'
+    price-money: 15
+  totem:
+    amount: 1
+    category: pvp
+    material: TOTEM_OF_UNDYING
+    name: '&6Olumsuzluk Totemi'
+    price-money: 150
+  wither-kafasi:
+    amount: 1
+    category: mob
+    material: WITHER_SKELETON_SKULL
+    name: '&8Wither Kafasi'
+    price-money: 500
+  yay:
+    amount: 1
+    category: pvp
+    material: BOW
+    name: '&6Yay'
+    price-money: 120
+  zirh-bosluk:
+    amount: 1
+    category: zirh
+    lore:
+    - '&7Set bonuslari:'
+    - '&e* FEATHER_FALLING:4'
+    - '&e* Ender Pearl hasarsiz'
+    - '&e* Shift ile SLOW_FALLING (30sn cd)'
+    material: PURPLE_SHULKER_BOX
+    name: '&5&lBosluk Gezgini Seti'
+    price-points: 1000
+  zirh-col:
+    amount: 1
+    category: zirh
+    lore:
+    - '&7Set bonuslari:'
+    - '&e* Kumda SPEED:1'
+    - '&e* FIRE_PROTECTION:3'
+    - '&e* Yakin dovuste %10 BLINDNESS'
+    material: ORANGE_SHULKER_BOX
+    name: '&6&lCol Muhafizi Seti'
+    price-points: 800
+  zirh-derinlik:
+    amount: 1
+    category: zirh
+    lore:
+    - '&7Set bonuslari:'
+    - '&e* Su altinda WATER_BREATHING'
+    - '&e* Su altinda NIGHT_VISION'
+    - '&e* DEPTH_STRIDER:3'
+    material: LIGHT_BLUE_SHULKER_BOX
+    name: '&b&lDerinlik Korkusu Seti'
+    price-points: 900
+  zirh-madenci:
+    amount: 1
+    category: zirh
+    lore:
+    - '&7Set bonuslari:'
+    - '&e* Y<0 otomatik NIGHT_VISION'
+    - '&e* Lava girince FIRE_RESISTANCE:5s'
+    - '&e* Cevher kirmda %5 Haste I'
+    material: GRAY_SHULKER_BOX
+    name: '&8&lMadenci Efendisi Seti'
+    price-points: 1200
+smart-items:
+- DIAMOND
+- IRON_INGOT
+- GOLD_INGOT
+- BAMBOO
+- OAK_LOG
+- EMERALD
+- REDSTONE
+- COAL
+- GUNPOWDER
+- STRING
+- SLIME_BALL
+- ENDER_PEARL
+- BLAZE_ROD
+- NETHER_STAR
+- GOLDEN_APPLE
+- HEART_OF_THE_SEA
+- TOTEM_OF_UNDYING
+- ANCIENT_DEBRIS
+- DIAMOND_BLOCK
+- GOLD_BLOCK
+- IRON_BLOCK
+- EMERALD_BLOCK
+- ENDER_EYE
+- EXPERIENCE_BOTTLE
+- PHANTOM_MEMBRANE
+- PRISMARINE_CRYSTALS
+- NAUTILUS_SHELL
+- AMETHYST_SHARD
+- QUARTZ
+- LAPIS_LAZULI
+- RAW_IRON
+- RAW_GOLD
+- RAW_COPPER
+- COPPER_INGOT
+- SHULKER_SHELL
+- SHULKER_BOX

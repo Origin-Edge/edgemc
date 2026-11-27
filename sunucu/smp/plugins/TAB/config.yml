@@ -1,0 +1,117 @@
+header-footer:
+  enabled: true
+  designs:
+    default:
+      header:
+      - ''
+      - <gradient:#22C55E:#10B981:#F59E0B><bold>🌲 ─── ❖  E D G E S M P  ❖ ─── 🌲</bold></gradient>
+      - ''
+      - '  <gradient:#FF8C00:#FFD700><bold>⚡</bold></gradient> <white>Hoş Geldin,</white>
+        <gradient:#22C55E:#10B981><bold>%player%</bold></gradient> <gradient:#FF8C00:#FFD700><bold>⚡</bold></gradient>  '
+      - ''
+      - '  <gray>●</gray> <color:#22C55E>Çevrim İçi Oyuncular:</color> <gradient:#00FF87:#60EFFF><bold>%online%</bold></gradient>   <color:#475569>│</color>   <gray>●</gray>
+        <color:#22C55E>Çevrim İçi Yetkililer:</color> <gradient:#B224EF:#7579FF><bold>%staffonline%</bold></gradient>  '
+      - '  <gray>●</gray> <color:#22C55E>Tarih & Saat:</color> <color:#FFD700>%date%</color>
+        <dark_gray>•</dark_gray> <color:#FFAA00>%time%</color>  '
+      - ''
+      footer:
+      - ''
+      - '  <gray>●</gray> <color:#22C55E>Gecikme:</color> <gradient:#00FF87:#60EFFF><bold>%ping%
+        ms</bold></gradient>   <color:#475569>│</color>   <gray>●</gray> <color:#22C55E>Sunucu:</color>
+        <gradient:#22C55E:#10B981><bold>EdgeSMP (1.20 - 1.21.x)</bold></gradient>  '
+      - ''
+      - <gradient:#22C55E:#10B981:#F59E0B><bold>🌲 ────────────────────────── 🌲</bold></gradient>
+      - ''
+tablist-name-formatting:
+  enabled: true
+  disable-condition: '%world%=disabledworld'
+scoreboard-teams:
+  enabled: true
+  enable-collision: true
+  invisible-nametags: false
+  sorting-types:
+  - GROUPS:kurucu,yonetici,admin,tester,edgevip,ultravip,vip,default
+  - PLACEHOLDER_A_TO_Z:%player%
+  case-sensitive-sorting: true
+  can-see-friendly-invisibles: false
+  disable-condition: '%world%=disabledworld'
+playerlist-objective:
+  enabled: true
+  value: '%ping%'
+  fancy-value: '&8[&e%ping%ms&8]'
+  title: '&6&lPING'
+  render-type: INTEGER
+  disable-condition: '%world%=disabledworld'
+belowname-objective:
+  enabled: true
+  value: '%health%'
+  fancy-value: '&c❤ %health%'
+  fancy-value-default: '&f❤ %health%'
+  title: '&c❤'
+  disable-condition: '%world%=disabledworld'
+prevent-spectator-effect:
+  enabled: false
+bossbar:
+  enabled: false
+scoreboard:
+  enabled: false
+layout:
+  enabled: false
+ping-spoof:
+  enabled: false
+  value: 0
+global-playerlist:
+  enabled: false
+  update-latency: false
+placeholders:
+  date-format: dd.MM.yyyy
+  time-format: HH:mm
+  time-offset: 3
+  register-tab-expansion: true
+  locale: tr-TR
+placeholder-output-replacements:
+  '%essentials_vanished%':
+    'yes': '&7| Gizli'
+    'no': ''
+conditions:
+  nick:
+    conditions:
+    - '%player%=%essentials_nickname%'
+    true: '%player%'
+    false: ~%essentials_nickname%
+placeholder-refresh-intervals:
+  default-refresh-interval: 500
+  '%server_uptime%': 1000
+  '%server_tps_1_colored%': 1000
+  '%server_unique_joins%': 5000
+  '%player_health%': 200
+  '%player_ping%': 500
+  '%vault_prefix%': 1000
+assign-groups-by-permissions: false
+primary-group-finding-list:
+- kurucu
+- yonetici
+- admin
+- tester
+- edgevip
+- ultravip
+- vip
+- default
+permission-refresh-interval: 1000
+debug: false
+mysql:
+  enabled: false
+proxy-support:
+  enabled: true
+  type: PLUGIN
+  plugin:
+    name: RedisBungee
+components:
+  minimessage-support: true
+  disable-shadow-for-heads: true
+config-version: 6
+per-world-playerlist:
+  enabled: false
+compensate-for-packetevents-bug: false
+use-bukkit-permissions-manager: false
+use-online-uuid-in-tablist: true

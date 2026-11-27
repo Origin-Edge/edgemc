@@ -1,0 +1,45 @@
+bind = "0.0.0.0:25565"
+# What should be the MOTD? This gets displayed when the player adds your server to
+# their server list. Only MiniMessage format is accepted.
+motd = "\\<gradient:#F59E0B:#EAB308>\\<b>EDGEMC NETWORK\\</b>\\</gradient> \\<dark_gray>| \\<green>1.20 - 1.21.x\n\\<yellow>\\<b>⚡ Yeni Nesil Hub & Lobi & SMP\\</b> \\<dark_gray>- \\<white>ornek.com"
+show-max-players = 100
+# =============================================================================
+# Bunu guvenli kilan: plugins/EdgeGuard.jar (ilk giris hep lobiye, /server kapali)
+# ve lobideki AuthMe. EdgeGuard'i kaldirmayin; try ve forced-hosts hep lobiyi gostermeli.
+# =============================================================================
+online-mode = true
+#Should the proxy enforce the new public key security standard? By default, this is on.
+force-key-authentication = false
+player-info-forwarding-mode = "modern"
+#If you are using modern or BungeeGuard IP forwarding, configure a file that contains a unique secret here.
+#The file is expected to be UTF-8 encoded and not empty.
+forwarding-secret-file = "forwarding.secret"
+announce-forge = false
+config-version = "2.7"
+
+[servers]
+	kitpvp = "127.0.0.1:25568"
+	lobby = "127.0.0.1:25567"
+	smp = "127.0.0.1:25566"
+	try = ["lobby"]
+[forced-hosts]
+	"kitpvp.ornek.com" = ["lobby"]
+	"oyna.ornek.com" = ["lobby"]
+	"smp.ornek.com" = ["lobby"]
+	"ornek.com" = ["lobby"]
+[advanced]
+	read-timeout = 30000
+	tcp-fast-open = true
+	compression-level = -1
+	compression-threshold = 256
+	login-ratelimit = 3000
+	connection-timeout = 5000
+	bungee-plugin-message-channel = true
+	show-ping-requests = false
+	#Allows players transferred from other hosts via the
+	#Transfer packet (Minecraft 1.20.5) to be received.
+	accepts-transfers = false
+	failover-on-unexpected-server-disconnect = true
+	announce-proxy-commands = true
+	haproxy-protocol = false
+	log-command-executions = false

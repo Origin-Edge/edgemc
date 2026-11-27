@@ -1,0 +1,63 @@
+kurucu:
+  tabprefix: "<gradient:#FF0844:#FFB199><bold>🔥 ᴋᴜʀᴜᴄᴜ </bold></gradient>"
+  tagprefix: "<gradient:#FF0844:#FFB199><bold>🔥 ᴋᴜʀᴜᴄᴜ </bold></gradient>"
+  customtabname: "<gradient:#FF0844:#FF4E50><bold>%player%</bold></gradient>"
+  tabsuffix: ""
+  tagsuffix: ""
+
+yonetici:
+  tabprefix: "<gradient:#B224EF:#7579FF><bold>⚡ ʏÖɴᴇᴛİᴄİ </bold></gradient>"
+  tagprefix: "<gradient:#B224EF:#7579FF><bold>⚡ ʏÖɴᴇᴛİᴄİ </bold></gradient>"
+  customtabname: "<gradient:#B224EF:#7579FF><bold>%player%</bold></gradient>"
+  tabsuffix: ""
+  tagsuffix: ""
+
+admin:
+  tabprefix: "<gradient:#00F2FE:#4FACFE><bold>🛡 ᴀᴅᴍİɴ </bold></gradient>"
+  tagprefix: "<gradient:#00F2FE:#4FACFE><bold>🛡 ᴀᴅᴍİɴ </bold></gradient>"
+  customtabname: "<gradient:#00F2FE:#4FACFE><bold>%player%</bold></gradient>"
+  tabsuffix: ""
+  tagsuffix: ""
+
+tester:
+  tabprefix: "<gradient:#FF9900:#FF5E62><bold>🧪 ᴛᴇsᴛᴇʀ </bold></gradient>"
+  tagprefix: "<gradient:#FF9900:#FF5E62><bold>🧪 ᴛᴇsᴛᴇʀ </bold></gradient>"
+  customtabname: "<gradient:#FF9900:#FF5E62>%player%</gradient>"
+  tabsuffix: ""
+  tagsuffix: ""
+
+edgevip:
+  tabprefix: "<gradient:#00FF87:#60EFFF><bold>💎 ᴇᴅɢᴇᴠİᴘ </bold></gradient>"
+  tagprefix: "<gradient:#00FF87:#60EFFF><bold>💎 ᴇᴅɢᴇᴠİᴘ </bold></gradient>"
+  customtabname: "<gradient:#00FF87:#60EFFF><bold>%player%</bold></gradient>"
+  tabsuffix: ""
+  tagsuffix: ""
+
+ultravip:
+  tabprefix: "<gradient:#F857A6:#FF5858><bold>✨ ᴜʟᴛʀᴀᴠİᴘ </bold></gradient>"
+  tagprefix: "<gradient:#F857A6:#FF5858><bold>✨ ᴜʟᴛʀᴀᴠİᴘ </bold></gradient>"
+  customtabname: "<gradient:#F857A6:#FF5858><bold>%player%</bold></gradient>"
+  tabsuffix: ""
+  tagsuffix: ""
+
+vip:
+  tabprefix: "<gradient:#FFE000:#799F0C><bold>⭐ ᴠİᴘ </bold></gradient>"
+  tagprefix: "<gradient:#FFE000:#799F0C><bold>⭐ ᴠİᴘ </bold></gradient>"
+  customtabname: "<gradient:#FFE000:#799F0C>%player%</gradient>"
+  tabsuffix: ""
+  tagsuffix: ""
+
+default:
+  tabprefix: "<gradient:#757F9A:#D7DDE8><bold>⚔ ᴏʏᴜɴᴄᴜ </bold></gradient>"
+  tagprefix: "<gradient:#757F9A:#D7DDE8><bold>⚔ ᴏʏᴜɴᴄᴜ </bold></gradient>"
+  customtabname: "<color:#F8FAFC>%player%</color>"
+  tabsuffix: ""
+  tagsuffix: ""
+
+_DEFAULT_:
+  tabprefix: "<gradient:#757F9A:#D7DDE8><bold>⚔ ᴏʏᴜɴᴄᴜ </bold></gradient>"
+  tagprefix: "<gradient:#757F9A:#D7DDE8><bold>⚔ ᴏʏᴜɴᴄᴜ </bold></gradient>"
+  customtabname: "<color:#F8FAFC>%player%</color>"
+  tabsuffix: ""
+  tagsuffix: ""
+

@@ -1,0 +1,12 @@
+#  This is where the plugin stores all the areas and portals.
+#  Be careful when editing this file, it could cause some areas or portals to fail to load!
+
+areas:
+  lobi:
+    name: lobi
+    pos1: world,120,-45,10
+    pos2: world,190,10,80
+    fallpos: world,-1.5,-55.0,57.5,180.0,0.0
+    difficulty: BALANCED
+    max: -1
+

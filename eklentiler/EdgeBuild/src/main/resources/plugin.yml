@@ -1,0 +1,5 @@
+name: EdgeBuild
+version: 1.2.0
+main: com.edge.build.EdgeBuild
+api-version: '1.21'
+description: Spawner koruma - koyan kisi kendi spawnerini kirebilir

@@ -1,0 +1,8 @@
+Name: <gold><b>Günlük Kasa Anahtarı</b></gold>
+Virtual: false
+ItemData:
+  Provider: vanilla
+  Data:
+    Value: '{id:"minecraft:trial_key",count:1}'
+    DataVersion: -1
+ItemStackable: true

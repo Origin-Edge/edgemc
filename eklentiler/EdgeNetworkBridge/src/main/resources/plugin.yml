@@ -1,0 +1,19 @@
+name: EdgeNetworkBridge
+version: 1.2.0
+main: xyz.edgemc.bridge.EdgeNetworkBridge
+api-version: '1.21'
+author: Kefy3
+description: Network Server Switcher & Spawn Bridge
+
+commands:
+  lobi:
+    description: Ana Lobi sunucusuna aktarır.
+    aliases: [lobby, hub, lobiye, anahub, analobi]
+  kitpvp:
+    description: KitPvP sunucusuna aktarır.
+    aliases: [pvp, arena]
+  smp:
+    description: Survival SMP durumu.
+  spawn:
+    description: SMP Lobi / Başlangıç noktasına ışınlar.
+    aliases: [smplobi, smpspawn, baslangic, lobi_smp]

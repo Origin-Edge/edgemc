@@ -1,0 +1,9 @@
+{empty_line}
+&6&m                                        &r
+  &6&lEdgeMC &7| &eSMP &7| &aEkonomi &7| &c&lBoss, Takas, Ticaret!
+{empty_line}
+  &7Hoş geldin, &6&l{PLAYER}&7!
+  &7Çevrimiçi: &f{ONLINE} &7oyuncu
+{empty_line}
+&6&m                                        &r
+{empty_line}

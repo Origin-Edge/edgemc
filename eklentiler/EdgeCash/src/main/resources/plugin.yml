@@ -1,0 +1,13 @@
+name: EdgeCash
+version: 1.0
+main: com.edge.cash.EdgeCash
+api-version: '1.21'
+depend: [Vault]
+description: Nakit para itemi sistemi - bankadan cek, ver, kullan
+commands:
+  nakit:
+    description: Nakit para islemleri
+    aliases: [cash, para]
+  banka:
+    description: Banka bilgisi
+    aliases: [bakiye, balance, bal]

@@ -1,0 +1,20 @@
+# ============================================================
+#  EdgeClean - Yer temizleyici
+#  Yerdeki esya ve blok dusenlerini (Item) temizler.
+#  Tekneler (_BOAT) ve canlilar (mob/oyuncu/hayvan) ASLA kaldirilmaz.
+# ============================================================
+cleanup:
+  # Periyodik temizlik acik mi?
+  enabled: true
+  # Temizlik araligi (saniye). 0 = periyodik kapali
+  interval-seconds: 300
+  # Tek geciste en fazla kaldirilacak esya (0 = sinirsiz)
+  max-clear-per-pass: 0
+  # Yeni dusen esyalara koruma suresi (tick). 20 tick = 1 saniye
+  # Oyuncunun az once attigi esyasi silinmesin diye kisa bir sure beklenir
+  grace-ticks: 40
+  # Her temizlikte loga yaz
+  log: true
+  # Haric tutulacak ekstra esyalar (Material adlari)
+  # Tekneler her zaman haric tutulur, buraya yazmaniza gerek yok
+  excluded-items: []

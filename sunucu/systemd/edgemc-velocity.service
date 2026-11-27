@@ -1,0 +1,57 @@
+# =============================================================================
+#  EdgeMC Network - systemd servisi (TEK sunucu icin ornek)
+#  Bu dosyayi /etc/systemd/system/ kopyalayip asagidaki komutlari calistirin.
+#
+#  Tam kurulum (4 sunucu + otomatik baslatma) icin:
+#     sudo ./systemd/kur.sh
+# =============================================================================
+
+[Unit]
+Description=EdgeMC Network - Velocity Proxy (giris kapisi)
+Documentation=https://github.com/Origin-Edge/edgemc
+After=network-online.target
+Wants=network-online.target
+# Yeniden baslatma rate limiting: 5 dakikada en fazla 4 deneme.
+# StartLimit* anahtarlari [Unit] bolumunde olmalidir, [Service]'ta degil.
+StartLimitIntervalSec=300
+StartLimitBurst=4
+
+[Service]
+Type=simple
+User=minecraft
+Group=minecraft
+WorkingDirectory=/opt/edgemc/velocity
+
+# Tum JVM ayarlari baslat.sh ile ayni
+Environment="JAVA_OPTS=-Xms512M -Xmx1024M"
+
+ExecStart=/usr/bin/java $JAVA_OPTS -jar velocity.jar
+
+# Otomatik yeniden baslatma. Rate limiting: dakikada cok fazla denemeyi engeller.
+Restart=on-failure
+RestartSec=15
+
+# Graceful shutdown: Paper'in dunyayi kaydetmesi icin zaman tani.
+# Stop komutu once SIGTERM gonderir, 90 sn bekler, sonra SIGKILL.
+KillSignal=SIGTERM
+KillMode=mixed
+TimeoutStopSec=90
+
+# Guvenlik sertlestirmeleri
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=false
+
+# Gunluk erisim gunlugu + 30 gun geriye
+StandardOutput=append:/opt/edgemc/velocity/logs/latest.log
+StandardError=append:/opt/edgemc/velocity/logs/latest.log
+
+[Install]
+WantedBy=multi-user.target

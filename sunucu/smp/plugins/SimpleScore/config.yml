@@ -1,0 +1,22 @@
+version: 4
+language: en
+checkForUpdates: false
+worlds:
+  world:
+    - default
+  world_nether:
+    - default
+  world_the_end:
+    - default
+  rtp:
+    - default
+  witp:
+    - default
+  lobby:
+    - lobby
+  afk:
+    - lobby
+  kasalar:
+    - lobby
+  duel:
+    - lobby

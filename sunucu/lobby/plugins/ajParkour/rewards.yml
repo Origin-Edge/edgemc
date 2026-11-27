@@ -1,0 +1,17 @@
+# This is the rewards file.
+# Here is a guide for this: https://wiki.ajg0702.us/ajparkour/configs/Rewards
+
+# Cleaned ajParkour rewards file - All rewards managed by EdgeLobby in EdgeDinar
+intervals: {}
+exceptions: {}
+specials:
+  beat-server-record:
+    message: '&6&l[PARKUR REKORU!] &aTebrikler! Sunucu parkur rekorunu kırdınız!'
+    commands: []
+  start:
+    message: ''
+    commands: []
+  end:
+    message: ''
+    commands: []
+

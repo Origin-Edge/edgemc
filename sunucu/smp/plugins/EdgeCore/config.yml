@@ -1,0 +1,17 @@
+# ============================================================
+#  EdgeCore - Sunucu Cekirdek Ayarlari
+# ============================================================
+motd:
+  line1: "&8» &x&6&3&6&6&F&1&lEDGEMC &8« &e&l[SURVIVAL SMP] &a&lAKTİF! &8[&f1.20 - 1.21.x&8]"
+  line2: "&6&l✦ &a&lRESMİ OLARAK AÇILDI! &8| &boyna.ornek.com &8| &eKasalar &7• &cDüello &7• &dGörevler"
+
+join-message: ""
+
+welcome:
+  title: "&6&lEDGEMC"
+  subtitle: "&7Hoş geldin, &e%player%&7!"
+  first-join: ""
+  lines: []
+
+skin-restore:
+  enabled: true

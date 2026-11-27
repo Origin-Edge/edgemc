@@ -1,0 +1,73 @@
+# Configuración del plugin BountyHunter
+# =====================================
+
+# Configuración de economía
+economy:
+  # Monto mínimo para poner una recompensa
+  minimum-bounty: 100.0
+  # Monto máximo para poner una recompensa (0 = sin límite)
+  maximum-bounty: 1000000.0
+  # Multiplicador para el costo de cancelar una recompensa propia
+  self-remove-multiplier: 1.5
+  # Comisión que se cobra al poner una recompensa (porcentaje)
+  commission-percentage: 5.0
+
+# Configuración de cooldowns (en segundos)
+cooldowns:
+  # Cooldown para poner recompensas
+  place-bounty: 30
+  # Cooldown para cancelar recompensas propias
+  self-remove: 60
+
+# Configuración de límites
+limits:
+  # Máximo número de recompensas activas por jugador
+  max-bounties-per-player: 3
+  # Máximo número de recompensas que puede tener un jugador
+  max-bounties-on-player: 5
+
+# Configuración de notificaciones
+notifications:
+  # Notificar al jugador cuando le ponen una recompensa
+  notify-target: true
+  # Notificar a todos cuando se cobra una recompensa
+  broadcast-claims: true
+  # Notificar a todos cuando se pone una recompensa
+  broadcast-new: true
+  # Notificar cuando alguien paga su propia recompensa
+  broadcast-self-remove: true
+
+# Configuración de la GUI
+gui:
+  # Título de la GUI principal
+  title: "§6§lRecompensas Activas"
+  # Número de filas en la GUI (3-6)
+  rows: 4
+  # Mostrar estadísticas del jugador en la GUI
+  show-statistics: true
+
+# Configuración de mensajes
+messages:
+  prefix: "§6[BountyHunter]§r "
+  no-permission: "§cNo tienes permiso para hacer esto."
+  player-only: "§cSolo los jugadores pueden usar este comando."
+  player-not-found: "§cEl jugador '%player%' no fue encontrado."
+  insufficient-funds: "§cNo tienes suficiente dinero. Necesitas: §6$%amount%"
+  bounty-placed: "§a¡Has puesto una recompensa de §6$%amount%§a por §c%target%§a!"
+  bounty-received: "§e¡%player% ha puesto una recompensa de §6$%amount%§e por tu cabeza!"
+  bounty-claimed: "§a¡Has cobrado una recompensa de §6$%amount%§a por matar a §c%target%§a!"
+  bounty-broadcast: "§e¡%killer% ha cazado a §c%victim%§e y ha cobrado su recompensa de §6$%amount%§e!"
+  cooldown-active: "§cDebes esperar %time% segundos antes de poder hacer esto de nuevo."
+
+# Configuración avanzada
+advanced:
+  # Guardar automáticamente cada X minutos
+  auto-save-interval: 5
+  # Mostrar efectos de partículas al cobrar recompensas
+  particle-effects: true
+  # Sonido al cobrar recompensas
+  claim-sound: "ENTITY_PLAYER_LEVELUP"
+  # Mantener historial de recompensas
+  keep-history: true
+  # Días para mantener el historial (0 = infinito)
+  history-days: 30

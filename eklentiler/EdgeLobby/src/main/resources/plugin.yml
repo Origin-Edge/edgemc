@@ -1,0 +1,49 @@
+name: EdgeLobby
+version: 5.0.0
+main: xyz.oedge.lobby.EdgeLobby
+api-version: '1.21'
+author: OriginEdge
+description: EdgeMC Official Lobby Hub Plugin with EdgeDinar Economy & Cosmetics
+softdepend: [PlaceholderAPI, ajParkour]
+
+commands:
+  smp:
+    description: EdgeSMP sunucusuna aktarır.
+    aliases: [edgesmp, oyna, survival, aktar]
+  kitpvp:
+    description: EdgePVP sunucusuna aktarır.
+    aliases: [edgepvp, pvp]
+  pvp:
+    description: EdgePVP sunucusuna aktarır.
+  site:
+    description: EdgeMC web sitesi ve mağaza bağlantısını gösterir.
+    aliases: [magaza, mağaza, store, web]
+
+  lobi:
+    description: Lobi başlangıç noktasına ışınlar.
+    aliases: [hub, spawn]
+  menu:
+    description: Lobi merkezi yönetim menüsünü ve profilini açar.
+    aliases: [edgemenu, menü, yardim, yardım, help]
+  dinar:
+    description: EdgeDinar bakiyesini gösterir ve yönetir.
+    aliases: [edgedinar, ed, para, bakiye]
+  donustur:
+    description: EdgeDinar'ları SMP veya PvP parasına dönüştürür.
+    aliases: [dönüştür, convert, takas, exchange]
+  gunluk:
+    description: Günlük giriş ödülünü alır.
+    aliases: [günlük, daily, hediye, reward]
+  kozmetik:
+    description: Kozmetik gardırobunu açar.
+    aliases: [kozmetikler, cosmetics, kanat, aura, pet, petler]
+  parkur:
+    description: Lobi parkuruna ışınlar.
+    aliases: [parkour]
+  sandik:
+    description: Gizli sandık yönetim komutu.
+    aliases: [sandık, chests, secretchests]
+  edgelobby:
+    description: EdgeLobby yönetim komutu.
+    aliases: [lobbyadmin, lobby]
+

@@ -1,0 +1,13 @@
+name: EdgeRank
+version: 1.1.0
+main: com.edge.rank.EdgeRank
+api-version: '1.21'
+commands:
+  rank:
+    description: Rank verme komutu
+    usage: /rank <ver|sil> <oyuncu> <rank>
+    permission: edgerank.rank
+permissions:
+  edgerank.rank:
+    description: Rank komutunu kullanma izni
+    default: op

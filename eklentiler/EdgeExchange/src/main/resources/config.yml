@@ -1,0 +1,7 @@
+# EdgeExchange v2.0 Config
+# Puan Sistemi
+
+# Gunluk odul
+daily-reward:
+  points: 50
+  bonus-per-streak: 10

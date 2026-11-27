@@ -1,0 +1,15 @@
+# İsteğe bağlı harici moderasyon (küfür/hakaret) API'si.
+# İstek: POST {"metin": "..."}  Yanıt: {"seviye": "temiz|hafif|kufur|hakaret|tehdit", "onemli_kelimeler": "..."}
+enabled: false
+api-url: ""
+api-key: ""
+
+# Filtreden muaf gruplar
+bypass-groups:
+  - kurucu
+
+# Engellenecek seviyeler
+blocked-levels:
+  - kufur
+  - hakaret
+  - tehdit

@@ -1,0 +1,24 @@
+name: EdgeAFK
+version: "2.0.0"
+main: com.edge.afk.EdgeAFK
+api-version: "1.21"
+author: Edge
+description: AFK sistemi + otomatik ısınlama + /edgepuan komutu
+commands:
+  afk:
+    description: AFK dunyasina isinlan
+    usage: /afk
+  edgepuan:
+    description: Puan ver/kontrol et
+    usage: /edgepuan [oyuncu] [deger]
+    aliases: [epuan]
+permissions:
+  edgeafk.afk:
+    description: AFK dunyasina isinlanma izni
+    default: true
+  edgeafk.earn:
+    description: AFK dunyasinda puan kazanma izni
+    default: true
+  edgeafk.admin:
+    description: Baska oyunculara puan verme
+    default: op

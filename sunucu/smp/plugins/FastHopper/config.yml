@@ -1,0 +1,4 @@
+# FastHopper Config
+# Hunilerin transfer hizi (tick)
+# 1 = her tick (en hizli), 8 = vanilla hizi
+tick-interval: 1

@@ -1,0 +1,8 @@
+name: EdgeCore
+version: 1.0
+main: com.edge.core.EdgeCore
+api-version: '1.21'
+commands:
+  edgecore:
+    description: EdgeCore admin commands
+    aliases: [edge]

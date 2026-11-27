@@ -1,0 +1,19 @@
+name: EdgeTrade
+version: 1.0.0
+main: com.edge.trade.EdgeTrade
+api-version: '1.21'
+description: Oyuncular arasi dogrudan ticaret sistemi
+depend: [Vault]
+commands:
+  takas:
+    description: Takas menusunu ac
+    usage: /takas <oyuncu>
+  takasonayla:
+    description: Takasi onayla
+    usage: /takasonayla
+  takasiptal:
+    description: Takasi iptal et
+    usage: /takasiptal
+permissions:
+  edgetrade.use:
+    default: true

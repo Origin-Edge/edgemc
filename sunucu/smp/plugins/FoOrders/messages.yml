@@ -1,0 +1,71 @@
+prefix: "{theme}Sipariş Ağı &8» #a7b8b0"
+
+tokens:
+  theme: "#03fc88"
+
+general:
+  only-players: "{prefix}Bu komut sadece oyuncular tarafından kullanılabilir."
+  no-permission: "{prefix}&cBu komutu kullanmak için yetkiniz bulunmuyor."
+
+admin:
+  usage: "{prefix}Kullanım: {theme}/{label} <reload|version|editor|history <oyuncu>>"
+  version-usage: "{prefix}Kullanım: {theme}/{label} version"
+  reload-usage: "{prefix}Kullanım: {theme}/{label} reload"
+  editor-usage: "{prefix}Kullanım: {theme}/{label} editor"
+  history-usage: "{prefix}Kullanım: {theme}/{label} history <oyuncu>"
+  version-author: "{prefix}Geliştirici: {theme}{author}"
+  version-number: "{prefix}Sürüm: {theme}{version}"
+  economy-missing: "{prefix}#ff5d73Vault ekonomi eklentisi bulunamadı."
+  reload-success: "{prefix}#3ecf8e{plugin} yapılandırma, mesajlar, diyaloglar ve menüler yenilendi."
+  reload-failed: "{prefix}#ff5d73Yenileme başarısız ({theme}{step}#ff5d73): #a7b8b0{error}"
+  editor-player-only: "{prefix}Editör sadece oyuncular tarafından açılabilir."
+  history-player-only: "{prefix}Geçmiş sadece oyuncular tarafından görüntülenebilir."
+  player-not-found: "{prefix}Oyuncu bulunamadı: {theme}{player}"
+
+chat-input:
+  targets:
+    amount: "Miktar"
+    price: "Fiyat"
+    search: "Arama"
+
+native-dialogs:
+  fallback: "{prefix}#ff5d73Yerel diyalog bu sunucuda desteklenmiyor. #a7b8b0Sohbet giriş moduna geçildi."
+
+actionbar:
+  invalid-amount: "#ff5d73Geçersiz miktar. Tekrar deneyin."
+  not-enough-money: "#ff5d73Yetersiz bakiye! Paranız yetmiyor."
+  economy-error: "#ff5d73Ekonomi sistemi geçici olarak kullanılamıyor."
+  order-cancelled: "#ff5d73Sipariş iptal edildi."
+  order-blacklisted: "#ff5d73Bu eşya için sipariş oluşturulamaz."
+  custom-item-missing: "#ff5d73Bu özel eşya artık mevcut değil."
+  enchant-required: "#ff5d73Büyülü kitaplar için en az bir büyü seçmelisiniz."
+  delivering: "#a7b8b0Teslim ediliyor..."
+
+history:
+  disabled: "{prefix}#ff5d73Sipariş geçmişi devre dışı."
+  disabled-config: "{prefix}#ff5d73Sipariş geçmişi ayarlardan kapatılmıştır."
+  access-denied: "{prefix}#ff5d73Sipariş geçmişini görüntüleme yetkiniz yok."
+  access-denied-player: "{prefix}#ff5d73Bu oyuncunun geçmişini görme yetkiniz yok."
+
+custom-items:
+  in-use: "{prefix}#ff5d73Aktif siparişlerde kullanılan eşyayı kaldıramazsınız."
+  removed: "{prefix}#3ecf8eÖzel eşya kaldırıldı: {theme}{id}#3ecf8e."
+  hold-template: "{prefix}#ff5d73Lütfen önce ana elinizde örnek eşyayı tutun."
+  valid-template-required: "{prefix}#ff5d73Geçerli bir şablon eşya belirleyin."
+  save-failed: "{prefix}#ff5d73Özel eşya kaydedilemedi: #a7b8b0{error}"
+  saved: "{prefix}#3ecf8eÖzel eşya kaydedildi: {theme}{id}#3ecf8e."
+
+orders:
+  max-orders: "{prefix}#ff5d73Aynı anda en fazla {theme}{amount} #ff5d73sipariş açabilirsiniz."
+  delivered: "{prefix}Eşyalar {theme}Teslim Edildi#a7b8b0! Kazancınız: #3ecf8e+{payout} ₺"
+  owner-delivered: "{prefix}{theme}{player} #a7b8b0siparişinize {theme}{amount}x #a7b8b0{item} teslim etti."
+  owner-filled: "{prefix}Your {theme}{item} #a7b8b0siparişiniz başarıyla tamamlandı!"
+  cancelled: "{prefix}#ff5d73Sipariş iptal edildi."
+  deleted-self: "{prefix}{theme}{order} #a7b8b0siparişinizi sildiniz."
+  deleted-other: "{prefix}{theme}{owner}#a7b8b0 adlı oyuncunun {theme}{order} #a7b8b0siparişi silindi."
+  owner-deleted: "{prefix}#ff5d73{theme}{order} #ff5d73siparişiniz yetkili ({theme}{admin}#ff5d73) tarafından silindi."
+  refunded: "{prefix}İade edilen tutar: #3ecf8e+{amount} ₺"
+  cancelled-self-admin: "{prefix}Yetkili olarak {theme}{order} #a7b8b0siparişinizi iptal ettiniz."
+  cancelled-other-admin: "{prefix}{theme}{owner}#a7b8b0 adlı oyuncunun {theme}{order} #a7b8b0siparişi iptal edildi."
+  owner-cancelled-admin: "{prefix}#ff5d73{theme}{order} #ff5d73siparişiniz yetkili ({theme}{admin}#ff5d73) tarafından iptal edildi."
+  created-broadcast: "{prefix}{theme}{player}#a7b8b0, {theme}{amount}x {item} #a7b8b0için adet başına {theme}{price} ₺ #a7b8b0fiyatla yeni sipariş açtı! &7(Toplam: &a{total} ₺&7)"

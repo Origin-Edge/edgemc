@@ -1,0 +1,15 @@
+location: world:-1.5:-50.0:45.5
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+pages:
+- lines:
+  - content: "&6&lEDGEMC NETWORK"
+  - content: "&eLobi Dünyasına Hoş Geldiniz!"
+  - content: "&7&m-------------------------------"
+  - content: "&fAna Sunucumuz: &a&lEdgeSMP &7(1.20 - 1.21.x)"
+  - content: "&ePusulaya sağ tıklayarak &fveya &a/smp &fyazarak katılın!"
+  - content: "&c/pvp &fveya &cEdgePVP NPC'si &file PvP Dünyasına katılın!"
+  - content: "&7&m-------------------------------"
+  - content: "&a&loyna.ornek.com &8| &b&lhttps://ornek.com"

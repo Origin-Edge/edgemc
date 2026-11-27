@@ -1,0 +1,986 @@
+# ==========================================
+#         DGspawners Configuration
+# ==========================================
+
+# General Settings
+settings:
+  currency-symbol: "$"
+  max-level: 10
+  max-range-level: 5
+  max-speed-level: 5
+  base-spawn-delay: 400
+  speed-reduction-per-level: 50
+  base-spawn-range: 4
+  range-increase-per-level: 2
+  base-mob-count: 1
+  extra-mobs-per-level: 1
+  # Distance (in blocks) a player must be within for the spawner to be active.
+  # Vanilla default is 16. Higher values mean spawners run even when players are farther away.
+  required-player-range: 24
+  # When true, DGspawners overrides other plugins that cancel spawner placement,
+  # letting players place spawners anywhere. Set this to FALSE if you run a claims
+  # or protection plugin (GriefPrevention, Lands, WorldGuard, Towny...) so players
+  # can NOT place spawners inside other players' protected areas.
+  # Note: mobs spawning on any surface works either way - that's handled separately.
+  force-placement: false
+  allow-stacking: true
+  max-stack-size: 2147483647
+
+# ==========================================
+#          Spawner Shop - ALL MOBS
+# ==========================================
+# Set enabled: false to hide any mob from the shop.
+#
+# PERMISSIONS:
+# Each spawner auto-generates a permission: dgspawners.spawner.<type>
+# Examples: dgspawners.spawner.zombie, dgspawners.spawner.chicken
+# Override per-spawner with: permission: "my.custom.perm"
+# Wildcard: dgspawners.spawner.* grants access to ALL spawners.
+# Players without the permission will see "No Permission" in the shop.
+
+spawners:
+  # -------- Passive Mobs --------
+  CHICKEN:
+    enabled: true
+    display-name: "&#F5F5F5✦ &#F5F5F5&lC&#F6F4F2&lh&#F7F3EE&li&#F7F2EB&lc&#F8F1E7&lk&#F9F0E4&le&#FAEFE1&ln &#FAEFDD&lS&#FBEEDA&lp&#FCEDD7&la&#FDECD3&lw&#FDEBD0&ln&#FEEACC&le&#FFE9C9&lr"
+    price: 2000
+    sell-price: 1000
+    icon: EGG
+    description:
+      - "&#C9D6D2Feathers, eggs and gentle chaos."
+      - ""
+      - " &#F5F5F5┃ &7Price &f» &#FFD75E$2,000"
+  COW:
+    enabled: true
+    display-name: "&#A8734F✦ &#A8734F&lC&#AD7954&lo&#B27F59&lw &#B7855F&lS&#BC8B64&lp&#C29069&la&#C7966E&lw&#CC9C74&ln&#D1A279&le&#D6A87E&lr"
+    price: 2500
+    sell-price: 1250
+    icon: LEATHER
+    description:
+      - "&#C9D6D2A steady stream of beef and leather."
+      - ""
+      - " &#A8734F┃ &7Price &f» &#FFD75E$2,500"
+  PIG:
+    enabled: true
+    display-name: "&#FFA8C0✦ &#FFA8C0&lP&#FFACC3&li&#FFB1C7&lg &#FFB5CA&lS&#FFBACD&lp&#FFBED1&la&#FFC3D4&lw&#FFC7D7&ln&#FFCCDB&le&#FFD0DE&lr"
+    price: 2000
+    sell-price: 1000
+    icon: PORKCHOP
+    description:
+      - "&#C9D6D2Pork chops on standby."
+      - ""
+      - " &#FFA8C0┃ &7Price &f» &#FFD75E$2,000"
+  SHEEP:
+    enabled: true
+    display-name: "&#F5F5F5✦ &#F5F5F5&lS&#F6F2F4&lh&#F7F0F3&le&#F8EDF1&le&#F9EAF0&lp &#FAE8EF&lS&#FAE5EE&lp&#FBE3ED&la&#FCE0EC&lw&#FDDDEA&ln&#FEDBE9&le&#FFD8E8&lr"
+    price: 2000
+    sell-price: 1000
+    icon: WHITE_WOOL
+    description:
+      - "&#C9D6D2Wool and mutton, endlessly."
+      - ""
+      - " &#F5F5F5┃ &7Price &f» &#FFD75E$2,000"
+  RABBIT:
+    enabled: true
+    display-name: "&#D8C8B0✦ &#D8C8B0&lR&#DACBB3&la&#DCCDB7&lb&#DED0BA&lb&#E0D3BD&li&#E2D5C1&lt &#E4D8C4&lS&#E6DBC7&lp&#E8DDCB&la&#EAE0CE&lw&#ECE3D1&ln&#EEE5D5&le&#F0E8D8&lr"
+    price: 1500
+    sell-price: 750
+    icon: RABBIT_FOOT
+    description:
+      - "&#C9D6D2Hops, hides, and the occasional foot."
+      - ""
+      - " &#D8C8B0┃ &7Price &f» &#FFD75E$1,500"
+  MOOSHROOM:
+    enabled: true
+    display-name: "&#E85F5F✦ &#E85F5F&lM&#EA6464&lo&#EB6969&lo&#ED6E6E&ls&#EE7272&lh&#F07777&lr&#F17C7C&lo&#F38181&lo&#F48686&lm &#F68B8B&lS&#F79090&lp&#F99595&la&#FA9999&lw&#FC9E9E&ln&#FDA3A3&le&#FFA8A8&lr"
+    price: 5000
+    sell-price: 2500
+    icon: RED_MUSHROOM
+    description:
+      - "&#C9D6D2The cow that grew mushrooms."
+      - ""
+      - " &#E85F5F┃ &7Price &f» &#FFD75E$5,000"
+  HORSE:
+    enabled: true
+    display-name: "&#C89A6B✦ &#C89A6B&lH&#CB9E70&lo&#CEA375&lr&#D1A77A&ls&#D4AC7F&le &#D7B084&lS&#D9B589&lp&#DCB98E&la&#DFBE93&lw&#E2C298&ln&#E5C79D&le&#E8CBA2&lr"
+    price: 5000
+    sell-price: 2500
+    icon: SADDLE
+    description:
+      - "&#C9D6D2Leather on four elegant legs."
+      - ""
+      - " &#C89A6B┃ &7Price &f» &#FFD75E$5,000"
+  DONKEY:
+    enabled: true
+    display-name: "&#B08A62✦ &#B08A62&lD&#B38E66&lo&#B7926B&ln&#BA966F&lk&#BD9B73&le&#C19F78&ly &#C4A37C&lS&#C7A780&lp&#CBAB85&la&#CEB089&lw&#D1B48D&ln&#D5B892&le&#D8BC96&lr"
+    price: 4000
+    sell-price: 2000
+    icon: CHEST
+    description:
+      - "&#C9D6D2Stubborn but reliable cargo power."
+      - ""
+      - " &#B08A62┃ &7Price &f» &#FFD75E$4,000"
+  MULE:
+    enabled: true
+    display-name: "&#A8825A✦ &#A8825A&lM&#AC875F&lu&#B08B63&ll&#B49068&le &#B8946C&lS&#BC9971&lp&#C09E76&la&#C4A27A&lw&#C8A77F&ln&#CCAB83&le&#D0B088&lr"
+    price: 4500
+    sell-price: 2250
+    icon: LEAD
+    description:
+      - "&#C9D6D2Half horse, all business."
+      - ""
+      - " &#A8825A┃ &7Price &f» &#FFD75E$4,500"
+  SKELETON_HORSE:
+    enabled: true
+    display-name: "&#D8D8D8✦ &#D8D8D8&lS&#D5D6D7&lk&#D3D5D5&le&#D0D3D4&ll&#CED1D3&le&#CBD0D2&lt&#C9CED0&lo&#C6CCCF&ln &#C4CBCE&lH&#C1C9CD&lo&#BFC7CB&lr&#BCC5CA&ls&#BAC4C9&le &#B7C2C8&lS&#B5C0C6&lp&#B2BFC5&la&#B0BDC4&lw&#ADBBC3&ln&#ABBAC1&le&#A8B8C0&lr"
+    price: 15000
+    sell-price: 7500
+    icon: BONE_BLOCK
+    description:
+      - "&#C9D6D2Spooky, scary, and rideable."
+      - ""
+      - " &#D8D8D8┃ &7Price &f» &#FFD75E$15,000"
+  ZOMBIE_HORSE:
+    enabled: true
+    display-name: "&#8FBF8F✦ &#8FBF8F&lZ&#92C191&lo&#95C394&lm&#98C596&lb&#9BC799&li&#9DC99B&le &#A0CB9D&lH&#A3CDA0&lo&#A6CFA2&lr&#A9D0A5&ls&#ACD2A7&le &#AFD4AA&lS&#B2D6AC&lp&#B4D8AE&la&#B7DAB1&lw&#BADCB3&ln&#BDDEB6&le&#C0E0B8&lr"
+    price: 15000
+    sell-price: 7500
+    icon: LEATHER_HORSE_ARMOR
+    description:
+      - "&#C9D6D2Neigh from beyond the grave."
+      - ""
+      - " &#8FBF8F┃ &7Price &f» &#FFD75E$15,000"
+  CAT:
+    enabled: true
+    display-name: "&#FFB86B✦ &#FFB86B&lC&#FFBC73&la&#FFC17B&lt &#FFC583&lS&#FFCA8B&lp&#FFCE93&la&#FFD39B&lw&#FFD7A3&ln&#FFDCAB&le&#FFE0B3&lr"
+    price: 3000
+    sell-price: 1500
+    icon: STRING
+    description:
+      - "&#C9D6D2Creepers hate this one simple mob."
+      - ""
+      - " &#FFB86B┃ &7Price &f» &#FFD75E$3,000"
+  OCELOT:
+    enabled: true
+    display-name: "&#FFC44D✦ &#FFC44D&lO&#FFC755&lc&#FFCA5C&le&#FFCD64&ll&#FFD06B&lo&#FFD373&lt &#FFD67A&lS&#FFD982&lp&#FFDC8A&la&#FFDF91&lw&#FFE299&ln&#FFE5A0&le&#FFE8A8&lr"
+    price: 3500
+    sell-price: 1750
+    icon: COD
+    description:
+      - "&#C9D6D2The jungle's fastest introvert."
+      - ""
+      - " &#FFC44D┃ &7Price &f» &#FFD75E$3,500"
+  PARROT:
+    enabled: true
+    display-name: "&#FF6C6C✦ &#FF6C6C&lP&#FF756B&la&#FF7E6A&lr&#FF8768&lr&#FF9067&lo&#FF9966&lt &#FFA265&lS&#FFAA64&lp&#FFB363&la&#FFBC62&lw&#FFC560&ln&#FFCE5F&le&#FFD75E&lr"
+    price: 4000
+    sell-price: 2000
+    icon: FEATHER
+    description:
+      - "&#C9D6D2Repeats everything, drops feathers."
+      - ""
+      - " &#FF6C6C┃ &7Price &f» &#FFD75E$4,000"
+  TURTLE:
+    enabled: true
+    display-name: "&#6BC86B✦ &#6BC86B&lT&#70CB6F&lu&#75CD74&lr&#7AD078&lt&#7FD37D&ll&#84D581&le &#8AD886&lS&#8FDB8A&lp&#94DD8E&la&#99E093&lw&#9EE397&ln&#A3E59C&le&#A8E8A0&lr"
+    price: 4000
+    sell-price: 2000
+    icon: TURTLE_EGG
+    description:
+      - "&#C9D6D2Slow, steady, seagrass-powered."
+      - ""
+      - " &#6BC86B┃ &7Price &f» &#FFD75E$4,000"
+  BAT:
+    enabled: true
+    display-name: "&#9A8878✦ &#9A8878&lB&#9F8E7D&la&#A59383&lt &#AA9988&lS&#B09F8D&lp&#B5A493&la&#BBAA98&lw&#C0B09D&ln&#C6B5A3&le&#CBBBA8&lr"
+    price: 1000
+    sell-price: 500
+    icon: COAL
+    description:
+      - "&#C9D6D2Squeaky cave ambience, endless XP."
+      - ""
+      - " &#9A8878┃ &7Price &f» &#FFD75E$1,000"
+  FROG:
+    enabled: true
+    display-name: "&#8FD86B✦ &#8FD86B&lF&#95DA71&lr&#9ADD77&lo&#A0DF7D&lg &#A6E283&lS&#ACE48A&lp&#B1E690&la&#B7E996&lw&#BDEB9C&ln&#C2EEA2&le&#C8F0A8&lr"
+    price: 2500
+    sell-price: 1250
+    icon: SLIME_BALL
+    description:
+      - "&#C9D6D2Ribbits included at no extra cost."
+      - ""
+      - " &#8FD86B┃ &7Price &f» &#FFD75E$2,500"
+  TADPOLE:
+    enabled: true
+    display-name: "&#8FBF8F✦ &#8FBF8F&lT&#93C293&la&#98C597&ld&#9CC89A&lp&#A1CC9E&lo&#A5CFA2&ll&#A9D2A6&le &#AED5A9&lS&#B2D8AD&lp&#B6DBB1&la&#BBDFB5&lw&#BFE2B8&ln&#C4E5BC&le&#C8E8C0&lr"
+    price: 1500
+    sell-price: 750
+    icon: LILY_PAD
+    description:
+      - "&#C9D6D2A frog in the making."
+      - ""
+      - " &#8FBF8F┃ &7Price &f» &#FFD75E$1,500"
+  SNIFFER:
+    enabled: true
+    display-name: "&#B85F4F✦ &#B85F4F&lS&#BC6453&ln&#BF6957&li&#C36E5A&lf&#C7735E&lf&#CA7862&le&#CE7D66&lr &#D28169&lS&#D6866D&lp&#D98B71&la&#DD9075&lw&#E19578&ln&#E49A7C&le&#E89F80&lr"
+    price: 8000
+    sell-price: 4000
+    icon: TORCHFLOWER_SEEDS
+    description:
+      - "&#C9D6D2Sniffs the past, finds the seeds."
+      - ""
+      - " &#B85F4F┃ &7Price &f» &#FFD75E$8,000"
+  ARMADILLO:
+    enabled: true
+    display-name: "&#E0A96D✦ &#E0A96D&lA&#E1AC71&lr&#E3AF75&lm&#E4B179&la&#E6B47D&ld&#E7B781&li&#E8BA85&ll&#EABD89&ll&#EBBF8C&lo &#EDC290&lS&#EEC594&lp&#EFC898&la&#F1CB9C&lw&#F2CDA0&ln&#F4D0A4&le&#F5D3A8&lr"
+    price: 3000
+    sell-price: 1500
+    icon: ARMADILLO_SCUTE
+    description:
+      - "&#C9D6D2Rolls up at the first sign of danger."
+      - ""
+      - " &#E0A96D┃ &7Price &f» &#FFD75E$3,000"
+  CAMEL:
+    enabled: true
+    display-name: "&#E8C98F✦ &#E8C98F&lC&#E9CB93&la&#EBCE98&lm&#ECD09C&le&#EDD2A0&ll &#EFD5A4&lS&#F0D7A9&lp&#F2DAAD&la&#F3DCB1&lw&#F4DEB5&ln&#F6E1BA&le&#F7E3BE&lr"
+    price: 6000
+    sell-price: 3000
+    icon: SAND
+    description:
+      - "&#C9D6D2Two seats, zero hurry."
+      - ""
+      - " &#E8C98F┃ &7Price &f» &#FFD75E$6,000"
+
+  # -------- Aquatic Mobs --------
+  COD:
+    enabled: true
+    display-name: "&#A8794F✦ &#A8794F&lC&#AD7F55&lo&#B3865B&ld &#B88C61&lS&#BD9367&lp&#C3996C&la&#C8A072&lw&#CDA678&ln&#D3AD7E&le&#D8B384&lr"
+    price: 1500
+    sell-price: 750
+    icon: COD
+    description:
+      - "&#C9D6D2The ocean's most dependable snack."
+      - ""
+      - " &#A8794F┃ &7Price &f» &#FFD75E$1,500"
+  SALMON:
+    enabled: true
+    display-name: "&#FF8F7A✦ &#FF8F7A&lS&#FF937E&la&#FF9783&ll&#FF9B88&lm&#FF9F8C&lo&#FFA390&ln &#FFA895&lS&#FFAC9A&lp&#FFB09E&la&#FFB4A2&lw&#FFB8A7&ln&#FFBCAC&le&#FFC0B0&lr"
+    price: 1500
+    sell-price: 750
+    icon: SALMON
+    description:
+      - "&#C9D6D2Swims upstream into your storage."
+      - ""
+      - " &#FF8F7A┃ &7Price &f» &#FFD75E$1,500"
+  TROPICAL_FISH:
+    enabled: true
+    display-name: "&#FF8F42✦ &#FF8F42&lT&#F4934C&lr&#EA9757&lo&#E09B62&lp&#D59F6C&li&#CAA376&lc&#C0A781&la&#B6AB8C&ll &#ABAF96&lF&#A0B4A0&li&#96B8AB&ls&#8CBCB6&lh &#81C0C0&lS&#76C4CA&lp&#6CC8D5&la&#62CCE0&lw&#57D0EA&ln&#4CD4F4&le&#42D8FF&lr"
+    price: 2000
+    sell-price: 1000
+    icon: TROPICAL_FISH
+    description:
+      - "&#C9D6D2The reef's full color palette."
+      - ""
+      - " &#FF8F42┃ &7Price &f» &#FFD75E$2,000"
+  PUFFERFISH:
+    enabled: true
+    display-name: "&#FFE94D✦ &#FFE94D&lP&#FFE74D&lu&#FFE44D&lf&#FFE24D&lf&#FFE04D&le&#FFDD4D&lr&#FFDB4D&lf&#FFD94D&li&#FFD64D&ls&#FFD44D&lh &#FFD24D&lS&#FFD04D&lp&#FFCD4D&la&#FFCB4D&lw&#FFC94D&ln&#FFC64D&le&#FFC44D&lr"
+    price: 3000
+    sell-price: 1500
+    icon: PUFFERFISH
+    description:
+      - "&#C9D6D2Do not touch. Seriously."
+      - ""
+      - " &#FFE94D┃ &7Price &f» &#FFD75E$3,000"
+  SQUID:
+    enabled: true
+    display-name: "&#5F6BB0✦ &#5F6BB0&lS&#6470B4&lq&#6A76B9&lu&#6F7BBD&li&#7480C1&ld &#7A85C6&lS&#7F8BCA&lp&#8590CF&la&#8A95D3&lw&#8F9AD7&ln&#95A0DC&le&#9AA5E0&lr"
+    price: 2000
+    sell-price: 1000
+    icon: INK_SAC
+    description:
+      - "&#C9D6D2Ink on demand."
+      - ""
+      - " &#5F6BB0┃ &7Price &f» &#FFD75E$2,000"
+  GLOW_SQUID:
+    enabled: true
+    display-name: "&#4FE8D8✦ &#4FE8D8&lG&#55EADA&ll&#5BEBDB&lo&#61EDDD&lw &#67EEDF&lS&#6DF0E1&lq&#73F1E2&lu&#79F3E4&li&#7EF4E6&ld &#84F6E8&lS&#8AF7E9&lp&#90F9EB&la&#96FAED&lw&#9CFCEF&ln&#A2FDF0&le&#A8FFF2&lr"
+    price: 3500
+    sell-price: 1750
+    icon: GLOW_INK_SAC
+    description:
+      - "&#C9D6D2Ambient lighting with tentacles."
+      - ""
+      - " &#4FE8D8┃ &7Price &f» &#FFD75E$3,500"
+  DOLPHIN:
+    enabled: true
+    display-name: "&#7FB8E8✦ &#7FB8E8&lD&#83BBE9&lo&#88BEEB&ll&#8CC1EC&lp&#91C4EE&lh&#95C7EF&li&#99CAF0&ln &#9ECCF2&lS&#A2CFF3&lp&#A6D2F4&la&#ABD5F6&lw&#AFD8F7&ln&#B4DBF9&le&#B8DEFA&lr"
+    price: 6000
+    sell-price: 3000
+    icon: HEART_OF_THE_SEA
+    description:
+      - "&#C9D6D2Fast, friendly, faintly fishy."
+      - ""
+      - " &#7FB8E8┃ &7Price &f» &#FFD75E$6,000"
+  AXOLOTL:
+    enabled: true
+    display-name: "&#FF9FD6✦ &#FF9FD6&lA&#FFA3D8&lx&#FFA7D9&lo&#FFABDB&ll&#FFAEDD&lo&#FFB2DE&lt&#FFB6E0&ll &#FFBAE2&lS&#FFBEE4&lp&#FFC2E5&la&#FFC5E7&lw&#FFC9E9&ln&#FFCDEA&le&#FFD1EC&lr"
+    price: 5000
+    sell-price: 2500
+    icon: AXOLOTL_BUCKET
+    description:
+      - "&#C9D6D2The bubbly darling of every ocean base."
+      - ""
+      - " &#FF9FD6┃ &7Price &f» &#FFD75E$5,000"
+
+  # -------- Neutral Mobs --------
+  WOLF:
+    enabled: true
+    display-name: "&#C8C8C8✦ &#C8C8C8&lW&#CCCCCC&lo&#D0D0D0&ll&#D4D4D4&lf &#D8D8D8&lS&#DCDCDC&lp&#E0E0E0&la&#E4E4E4&lw&#E8E8E8&ln&#ECECEC&le&#F0F0F0&lr"
+    price: 4000
+    sell-price: 2000
+    icon: BONE
+    description:
+      - "&#C9D6D2Loyal, fluffy, bone-hungry."
+      - ""
+      - " &#C8C8C8┃ &7Price &f» &#FFD75E$4,000"
+  BEE:
+    enabled: true
+    display-name: "&#FFD75E✦ &#FFD75E&lB&#FFD354&le&#FFCF4A&le &#FFCB3F&lS&#FFC735&lp&#FFC32B&la&#FFBF21&lw&#FFBB16&ln&#FFB70C&le&#FFB302&lr"
+    price: 5000
+    sell-price: 2500
+    icon: HONEYCOMB
+    description:
+      - "&#C9D6D2Buzzes with pollen and mild fury."
+      - ""
+      - " &#FFD75E┃ &7Price &f» &#FFD75E$5,000"
+  LLAMA:
+    enabled: true
+    display-name: "&#E8D0A8✦ &#E8D0A8&lL&#E9D3AC&ll&#EBD5AF&la&#ECD8B3&lm&#EEDAB7&la &#EFDDBA&lS&#F1DFBE&lp&#F2E2C1&la&#F4E4C5&lw&#F5E7C9&ln&#F7E9CC&le&#F8ECD0&lr"
+    price: 3500
+    sell-price: 1750
+    icon: WHITE_CARPET
+    description:
+      - "&#C9D6D2Spits first, delivers leather later."
+      - ""
+      - " &#E8D0A8┃ &7Price &f» &#FFD75E$3,500"
+  TRADER_LLAMA:
+    enabled: true
+    display-name: "&#7FB8E8✦ &#7FB8E8&lT&#83BAE9&lr&#87BDEA&la&#8ABFEB&ld&#8EC1EC&le&#92C4ED&lr &#96C6EE&lL&#9AC8EF&ll&#9ECBF0&la&#A1CDF0&lm&#A5D0F1&la &#A9D2F2&lS&#ADD4F3&lp&#B1D7F4&la&#B5D9F5&lw&#B8DBF6&ln&#BCDEF7&le&#C0E0F8&lr"
+    price: 5000
+    sell-price: 2500
+    icon: BLUE_CARPET
+    description:
+      - "&#C9D6D2A llama with a work permit."
+      - ""
+      - " &#7FB8E8┃ &7Price &f» &#FFD75E$5,000"
+  POLAR_BEAR:
+    enabled: true
+    display-name: "&#F0F5F8✦ &#F0F5F8&lP&#EEF3F7&lo&#ECF2F6&ll&#EAF0F5&la&#E7EFF4&lr &#E5EDF3&lB&#E3ECF2&le&#E1EAF1&la&#DFE9EF&lr &#DDE7EE&lS&#DBE6ED&lp&#D9E4EC&la&#D6E3EB&lw&#D4E1EA&ln&#D2E0E9&le&#D0DEE8&lr"
+    price: 6000
+    sell-price: 3000
+    icon: SNOW_BLOCK
+    description:
+      - "&#C9D6D2Fluffy, fishy, ferocious."
+      - ""
+      - " &#F0F5F8┃ &7Price &f» &#FFD75E$6,000"
+  PANDA:
+    enabled: true
+    display-name: "&#F5F5F5✦ &#F5F5F5&lP&#F2F2F2&la&#EEEEEE&ln&#EBEBEB&ld&#E8E8E8&la &#E4E4E4&lS&#E1E1E1&lp&#DDDDDD&la&#DADADA&lw&#D7D7D7&ln&#D3D3D3&le&#D0D0D0&lr"
+    price: 7000
+    sell-price: 3500
+    icon: BAMBOO
+    description:
+      - "&#C9D6D2Bamboo in, bamboo out."
+      - ""
+      - " &#F5F5F5┃ &7Price &f» &#FFD75E$7,000"
+  FOX:
+    enabled: true
+    display-name: "&#FF9C42✦ &#FF9C42&lF&#FFA24C&lo&#FFA756&lx &#FFAD61&lS&#FFB26B&lp&#FFB875&la&#FFBD7F&lw&#FFC38A&ln&#FFC894&le&#FFCE9E&lr"
+    price: 4000
+    sell-price: 2000
+    icon: SWEET_BERRIES
+    description:
+      - "&#C9D6D2Sly, orange, always up to something."
+      - ""
+      - " &#FF9C42┃ &7Price &f» &#FFD75E$4,000"
+  GOAT:
+    enabled: true
+    display-name: "&#D8D0C0✦ &#D8D0C0&lG&#DAD3C2&lo&#DDD5C5&la&#DFD8C7&lt &#E2DACA&lS&#E4DDCC&lp&#E6E0CE&la&#E9E2D1&lw&#EBE5D3&ln&#EEE7D6&le&#F0EAD8&lr"
+    price: 3500
+    sell-price: 1750
+    icon: WHEAT
+    description:
+      - "&#C9D6D2Rams first, asks questions never."
+      - ""
+      - " &#D8D0C0┃ &7Price &f» &#FFD75E$3,500"
+  IRON_GOLEM:
+    enabled: true
+    display-name: "&#D8D8D8✦ &#D8D8D8&lI&#DADADA&lr&#DCDCDC&lo&#DEDEDE&ln &#E0E0E0&lG&#E2E2E2&lo&#E4E4E4&ll&#E6E6E6&le&#E7E7E7&lm &#E9E9E9&lS&#EBEBEB&lp&#EDEDED&la&#EFEFEF&lw&#F1F1F1&ln&#F3F3F3&le&#F5F5F5&lr"
+    price: 50000
+    sell-price: 25000
+    icon: IRON_BLOCK
+    description:
+      - "&#C9D6D2An iron farm in a single block."
+      - ""
+      - " &#D8D8D8┃ &7Price &f» &#FFD75E$50,000"
+  SNOW_GOLEM:
+    enabled: true
+    display-name: "&#E8F5FF✦ &#E8F5FF&lS&#EAF6FF&ln&#EBF6FF&lo&#EDF7FF&lw &#EEF8FF&lG&#F0F8FF&lo&#F1F9FF&ll&#F3FAFF&le&#F4FAFF&lm &#F6FBFF&lS&#F7FCFF&lp&#F9FCFF&la&#FAFDFF&lw&#FCFEFF&ln&#FDFEFF&le&#FFFFFF&lr"
+    price: 8000
+    sell-price: 4000
+    icon: CARVED_PUMPKIN
+    description:
+      - "&#C9D6D2A snowball fight that never ends."
+      - ""
+      - " &#E8F5FF┃ &7Price &f» &#FFD75E$8,000"
+  STRIDER:
+    enabled: true
+    display-name: "&#FF7A6B✦ &#FF7A6B&lS&#FF7E6F&lt&#FF8273&lr&#FF8677&li&#FF8B7B&ld&#FF8F7F&le&#FF9383&lr &#FF9788&lS&#FF9B8C&lp&#FF9F90&la&#FFA494&lw&#FFA898&ln&#FFAC9C&le&#FFB0A0&lr"
+    price: 6000
+    sell-price: 3000
+    icon: WARPED_FUNGUS
+    description:
+      - "&#C9D6D2Walks on lava so you don't have to."
+      - ""
+      - " &#FF7A6B┃ &7Price &f» &#FFD75E$6,000"
+  ALLAY:
+    enabled: true
+    display-name: "&#7FD9FF✦ &#7FD9FF&lA&#86DBFF&ll&#8CDDFF&ll&#93DFFF&la&#9AE1FF&ly &#A0E3FF&lS&#A7E5FF&lp&#ADE7FF&la&#B4E9FF&lw&#BBEBFF&ln&#C1EDFF&le&#C8EFFF&lr"
+    price: 10000
+    sell-price: 5000
+    icon: AMETHYST_SHARD
+    description:
+      - "&#C9D6D2A helpful little spirit of song."
+      - ""
+      - " &#7FD9FF┃ &7Price &f» &#FFD75E$10,000"
+  ZOMBIFIED_PIGLIN:
+    enabled: true
+    display-name: "&#E8A8B0✦ &#E8A8B0&lZ&#E9AAB2&lo&#EAACB3&lm&#EBAEB5&lb&#ECB0B6&li&#EDB2B8&lf&#EFB3B9&li&#F0B5BB&le&#F1B7BC&ld &#F2B9BE&lP&#F3BBBF&li&#F4BDC1&lg&#F5BFC2&ll&#F6C1C4&li&#F7C3C5&ln &#F8C5C7&lS&#FAC6C8&lp&#FBC8CA&la&#FCCACB&lw&#FDCCCD&ln&#FECECE&le&#FFD0D0&lr"
+    price: 7000
+    sell-price: 3500
+    icon: GOLD_NUGGET
+    description:
+      - "&#C9D6D2Gold farm royalty."
+      - ""
+      - " &#E8A8B0┃ &7Price &f» &#FFD75E$7,000"
+
+  # -------- Hostile - Common --------
+  ZOMBIE:
+    enabled: true
+    display-name: "&#55C15A✦ &#55C15A&lZ&#5AC45C&lo&#5FC85E&lm&#64CB60&lb&#68CE62&li&#6DD164&le &#72D466&lS&#77D869&lp&#7CDB6B&la&#80DE6D&lw&#85E26F&ln&#8AE571&le&#8FE873&lr"
+    price: 5000
+    sell-price: 2500
+    icon: ZOMBIE_HEAD
+    description:
+      - "&#C9D6D2The classic groaning shambler."
+      - ""
+      - " &#55C15A┃ &7Price &f» &#FFD75E$5,000"
+  SKELETON:
+    enabled: true
+    display-name: "&#E8E8E8✦ &#E8E8E8&lS&#E5E5E5&lk&#E2E2E2&le&#DFDFDF&ll&#DCDCDC&le&#D9D9D9&lt&#D6D6D6&lo&#D4D4D4&ln &#D1D1D1&lS&#CECECE&lp&#CBCBCB&la&#C8C8C8&lw&#C5C5C5&ln&#C2C2C2&le&#BFBFBF&lr"
+    price: 6000
+    sell-price: 3000
+    icon: SKELETON_SKULL
+    description:
+      - "&#C9D6D2Bones and arrows, on tap."
+      - ""
+      - " &#E8E8E8┃ &7Price &f» &#FFD75E$6,000"
+  SPIDER:
+    enabled: true
+    display-name: "&#8F6B5F✦ &#8F6B5F&lS&#936F62&lp&#977366&li&#9B7769&ld&#9F7B6D&le&#A37F70&lr &#A88274&lS&#AC8677&lp&#B08A7A&la&#B48E7E&lw&#B89281&ln&#BC9685&le&#C09A88&lr"
+    price: 5500
+    sell-price: 2750
+    icon: COBWEB
+    description:
+      - "&#C9D6D2String and eyes, freshly spun."
+      - ""
+      - " &#8F6B5F┃ &7Price &f» &#FFD75E$5,500"
+  CAVE_SPIDER:
+    enabled: true
+    display-name: "&#4FC1A6✦ &#4FC1A6&lC&#53C3A9&la&#57C6AB&lv&#5BC8AE&le &#5FCBB0&lS&#63CDB3&lp&#67D0B6&li&#6BD2B8&ld&#6FD4BB&le&#73D7BE&lr &#77D9C0&lS&#7BDCC3&lp&#7FDEC6&la&#83E1C8&lw&#87E3CB&ln&#8BE6CD&le&#8FE8D0&lr"
+    price: 7000
+    sell-price: 3500
+    icon: FERMENTED_SPIDER_EYE
+    description:
+      - "&#C9D6D2Small, fast, and slightly venomous."
+      - ""
+      - " &#4FC1A6┃ &7Price &f» &#FFD75E$7,000"
+  CREEPER:
+    enabled: true
+    display-name: "&#58D858✦ &#58D858&lC&#5EDA5E&lr&#64DC64&le&#6ADE6A&le&#70DF70&lp&#76E176&le&#7CE37C&lr &#81E581&lS&#87E787&lp&#8DE98D&la&#93EA93&lw&#99EC99&ln&#9FEE9F&le&#A5F0A5&lr"
+    price: 8000
+    sell-price: 4000
+    icon: CREEPER_HEAD
+    description:
+      - "&#C9D6D2Handle with care. Explosively good loot."
+      - ""
+      - " &#58D858┃ &7Price &f» &#FFD75E$8,000"
+  SLIME:
+    enabled: true
+    display-name: "&#6BD86B✦ &#6BD86B&lS&#71DA71&ll&#76DC76&li&#7CDF7C&lm&#81E181&le &#87E387&lS&#8CE58C&lp&#92E792&la&#97E997&lw&#9DEC9D&ln&#A2EEA2&le&#A8F0A8&lr"
+    price: 4500
+    sell-price: 2250
+    icon: SLIME_BLOCK
+    description:
+      - "&#C9D6D2Bounces straight into your wallet."
+      - ""
+      - " &#6BD86B┃ &7Price &f» &#FFD75E$4,500"
+  SILVERFISH:
+    enabled: true
+    display-name: "&#9FA8B0✦ &#9FA8B0&lS&#A2ABB3&li&#A5AEB6&ll&#A8B1B9&lv&#ABB4BC&le&#AEB7BF&lr&#B1BAC2&lf&#B4BDC5&li&#B8C0C8&ls&#BBC3CB&lh &#BEC6CE&lS&#C1C9D1&lp&#C4CCD4&la&#C7CFD7&lw&#CAD2DA&ln&#CDD5DD&le&#D0D8E0&lr"
+    price: 3000
+    sell-price: 1500
+    icon: STONE_BRICKS
+    description:
+      - "&#C9D6D2The reason you hate stone bricks."
+      - ""
+      - " &#9FA8B0┃ &7Price &f» &#FFD75E$3,000"
+  ENDERMITE:
+    enabled: true
+    display-name: "&#8F5FD6✦ &#8F5FD6&lE&#9363D9&ln&#9668DB&ld&#9A6CDE&le&#9E70E1&lr&#A274E4&lm&#A579E6&li&#A97DE9&lt&#AD81EC&le &#B185EF&lS&#B48AF1&lp&#B88EF4&la&#BC92F7&lw&#C096FA&ln&#C39BFC&le&#C79FFF&lr"
+    price: 4000
+    sell-price: 2000
+    icon: ENDER_EYE
+    description:
+      - "&#C9D6D2Tiny, angry, occasionally pearly."
+      - ""
+      - " &#8F5FD6┃ &7Price &f» &#FFD75E$4,000"
+  DROWNED:
+    enabled: true
+    display-name: "&#3FA9A2✦ &#3FA9A2&lD&#44ADA5&lr&#49B0A9&lo&#4EB4AC&lw&#53B7B0&ln&#58BBB3&le&#5DBFB7&ld &#61C2BA&lS&#66C6BE&lp&#6BCAC1&la&#70CDC5&lw&#75D1C8&ln&#7AD4CC&le&#7FD8CF&lr"
+    price: 7000
+    sell-price: 3500
+    icon: TRIDENT
+    description:
+      - "&#C9D6D2What the sea gives back."
+      - ""
+      - " &#3FA9A2┃ &7Price &f» &#FFD75E$7,000"
+  HUSK:
+    enabled: true
+    display-name: "&#D8C08F✦ &#D8C08F&lH&#DAC393&lu&#DDC697&ls&#DFCA9B&lk &#E2CD9F&lS&#E4D0A4&lp&#E6D3A8&la&#E9D6AC&lw&#EBDAB0&ln&#EEDDB4&le&#F0E0B8&lr"
+    price: 6000
+    sell-price: 3000
+    icon: SANDSTONE
+    description:
+      - "&#C9D6D2A zombie with a desert tan."
+      - ""
+      - " &#D8C08F┃ &7Price &f» &#FFD75E$6,000"
+  STRAY:
+    enabled: true
+    display-name: "&#9FD8E8✦ &#9FD8E8&lS&#A3DAE9&lt&#A8DCEB&lr&#ACDFEC&la&#B1E1EE&ly &#B5E3EF&lS&#BAE5F1&lp&#BEE7F2&la&#C3E9F4&lw&#C7ECF5&ln&#CCEEF7&le&#D0F0F8&lr"
+    price: 6500
+    sell-price: 3250
+    icon: ARROW
+    description:
+      - "&#C9D6D2A skeleton with frostbite and aim."
+      - ""
+      - " &#9FD8E8┃ &7Price &f» &#FFD75E$6,500"
+  PHANTOM:
+    enabled: true
+    display-name: "&#7A9FD6✦ &#7A9FD6&lP&#7EA2D8&lh&#82A6DA&la&#86A9DC&ln&#8BADDE&lt&#8FB0E0&lo&#93B3E2&lm &#97B7E4&lS&#9BBAE6&lp&#9FBDE8&la&#A4C1EA&lw&#A8C4EC&ln&#ACC8EE&le&#B0CBF0&lr"
+    price: 8000
+    sell-price: 4000
+    icon: PHANTOM_MEMBRANE
+    description:
+      - "&#C9D6D2Insomnia's winged revenge."
+      - ""
+      - " &#7A9FD6┃ &7Price &f» &#FFD75E$8,000"
+  ZOMBIE_VILLAGER:
+    enabled: true
+    display-name: "&#7FC86B✦ &#7FC86B&lZ&#82CA6E&lo&#85CB70&lm&#88CD73&lb&#8ACE76&li&#8DD078&le &#90D27B&lV&#93D37E&li&#96D580&ll&#99D683&ll&#9CD886&la&#9EDA88&lg&#A1DB8B&le&#A4DD8D&lr &#A7DE90&lS&#AAE093&lp&#ADE295&la&#AFE398&lw&#B2E59B&ln&#B5E69D&le&#B8E8A0&lr"
+    price: 6000
+    sell-price: 3000
+    icon: GOLDEN_APPLE
+    description:
+      - "&#C9D6D2Half trade deal, half bite risk."
+      - ""
+      - " &#7FC86B┃ &7Price &f» &#FFD75E$6,000"
+  BOGGED:
+    enabled: true
+    display-name: "&#8FBF6B✦ &#8FBF6B&lB&#93C26F&lo&#98C573&lg&#9CC877&lg&#A0CB7B&le&#A4CE7F&ld &#A8D183&lS&#ADD487&lp&#B1D78B&la&#B5DA8F&lw&#BADD93&ln&#BEE097&le&#C2E39B&lr"
+    price: 7000
+    sell-price: 3500
+    icon: BROWN_MUSHROOM
+    description:
+      - "&#C9D6D2A mossy archer with a poison habit."
+      - ""
+      - " &#8FBF6B┃ &7Price &f» &#FFD75E$7,000"
+
+  # -------- Hostile - Valuable --------
+  ENDERMAN:
+    enabled: true
+    display-name: "&#B57CFF✦ &#B57CFF&lE&#B880FF&ln&#BB83FF&ld&#BE87FF&le&#C18BFF&lr&#C48EFF&lm&#C792FF&la&#CA96FF&ln &#CE99FF&lS&#D19DFF&lp&#D4A0FF&la&#D7A4FF&lw&#DAA8FF&ln&#DDABFF&le&#E0AFFF&lr"
+    price: 15000
+    sell-price: 7500
+    icon: ENDER_PEARL
+    description:
+      - "&#C9D6D2Don't stare. Just collect the pearls."
+      - ""
+      - " &#B57CFF┃ &7Price &f» &#FFD75E$15,000"
+  BLAZE:
+    enabled: true
+    display-name: "&#FFB302✦ &#FFB302&lB&#FFAC06&ll&#FFA609&la&#FF9F0D&lz&#FF9811&le &#FF9215&lS&#FF8B18&lp&#FF851C&la&#FF7E20&lw&#FF7724&ln&#FF7127&le&#FF6A2B&lr"
+    price: 12000
+    sell-price: 6000
+    icon: BLAZE_ROD
+    description:
+      - "&#C9D6D2Pure nether fire, bottled per rod."
+      - ""
+      - " &#FFB302┃ &7Price &f» &#FFD75E$12,000"
+  WITCH:
+    enabled: true
+    display-name: "&#B57CD6✦ &#B57CD6&lW&#B981D8&li&#BC85DB&lt&#C08ADD&lc&#C38FDF&lh &#C794E2&lS&#CA98E4&lp&#CE9DE7&la&#D1A2E9&lw&#D5A7EB&ln&#D8ABEE&le&#DCB0F0&lr"
+    price: 10000
+    sell-price: 5000
+    icon: BREWING_STAND
+    description:
+      - "&#C9D6D2Potions brewed, grudges held."
+      - ""
+      - " &#B57CD6┃ &7Price &f» &#FFD75E$10,000"
+  GHAST:
+    enabled: true
+    display-name: "&#F0F0F0✦ &#F0F0F0&lG&#F1EDED&lh&#F3EAEA&la&#F4E7E7&ls&#F5E4E4&lt &#F7E1E1&lS&#F8DFDF&lp&#FADCDC&la&#FBD9D9&lw&#FCD6D6&ln&#FED3D3&le&#FFD0D0&lr"
+    price: 15000
+    sell-price: 7500
+    icon: GHAST_TEAR
+    description:
+      - "&#C9D6D2Tears of the nether, freshly cried."
+      - ""
+      - " &#F0F0F0┃ &7Price &f» &#FFD75E$15,000"
+  MAGMA_CUBE:
+    enabled: true
+    display-name: "&#FF7A2B✦ &#FF7A2B&lM&#FF7E28&la&#FF8226&lg&#FF8523&lm&#FF8920&la &#FF8D1D&lC&#FF911B&lu&#FF9518&lb&#FF9815&le &#FF9C12&lS&#FFA010&lp&#FFA40D&la&#FFA80A&lw&#FFAB07&ln&#FFAF05&le&#FFB302&lr"
+    price: 8000
+    sell-price: 4000
+    icon: MAGMA_CREAM
+    description:
+      - "&#C9D6D2Bouncy lava with cream filling."
+      - ""
+      - " &#FF7A2B┃ &7Price &f» &#FFD75E$8,000"
+  GUARDIAN:
+    enabled: true
+    display-name: "&#5FBFB0✦ &#5FBFB0&lG&#64C2B3&lu&#68C5B6&la&#6DC8B9&lr&#71CBBC&ld&#76CEBF&li&#7AD1C2&la&#7FD4C5&ln &#84D6C8&lS&#88D9CB&lp&#8DDCCE&la&#91DFD1&lw&#96E2D4&ln&#9AE5D7&le&#9FE8DA&lr"
+    price: 12000
+    sell-price: 6000
+    icon: PRISMARINE_SHARD
+    description:
+      - "&#C9D6D2Prismarine with a laser problem."
+      - ""
+      - " &#5FBFB0┃ &7Price &f» &#FFD75E$12,000"
+  PIGLIN:
+    enabled: true
+    display-name: "&#FFD75E✦ &#FFD75E&lP&#FFD964&li&#FFDB69&lg&#FFDD6E&ll&#FFDF74&li&#FFE17A&ln &#FFE37F&lS&#FFE584&lp&#FFE78A&la&#FFE990&lw&#FFEB95&ln&#FFED9A&le&#FFEFA0&lr"
+    price: 8000
+    sell-price: 4000
+    icon: GOLD_INGOT
+    description:
+      - "&#C9D6D2Gold-obsessed and proud of it."
+      - ""
+      - " &#FFD75E┃ &7Price &f» &#FFD75E$8,000"
+  HOGLIN:
+    enabled: true
+    display-name: "&#FF9C7A✦ &#FF9C7A&lH&#FFA07E&lo&#FFA383&lg&#FFA788&ll&#FFAB8C&li&#FFAE90&ln &#FFB295&lS&#FFB69A&lp&#FFB99E&la&#FFBDA2&lw&#FFC1A7&ln&#FFC4AC&le&#FFC8B0&lr"
+    price: 10000
+    sell-price: 5000
+    icon: CRIMSON_FUNGUS
+    description:
+      - "&#C9D6D2Nether pork, aggressively fresh."
+      - ""
+      - " &#FF9C7A┃ &7Price &f» &#FFD75E$10,000"
+  BREEZE:
+    enabled: true
+    display-name: "&#9FD8E8✦ &#9FD8E8&lB&#A4DAEA&lr&#A8DDEB&le&#ADDFEC&le&#B2E1EE&lz&#B7E4F0&le &#BCE6F1&lS&#C0E8F2&lp&#C5EBF4&la&#CAEDF6&lw&#CEEFF7&ln&#D3F2F8&le&#D8F4FA&lr"
+    price: 18000
+    sell-price: 9000
+    icon: WIND_CHARGE
+    description:
+      - "&#C9D6D2A whirlwind with an attitude."
+      - ""
+      - " &#9FD8E8┃ &7Price &f» &#FFD75E$18,000"
+
+  # -------- Hostile - Dangerous --------
+  WITHER_SKELETON:
+    enabled: true
+    display-name: "&#787884✦ &#787884&lW&#7B7B87&li&#7E7E8A&lt&#80808C&lh&#83838F&le&#868692&lr &#898995&lS&#8C8C98&lk&#8E8E9A&le&#91919D&ll&#9494A0&le&#9797A3&lt&#9A9AA6&lo&#9C9CA8&ln &#9F9FAB&lS&#A2A2AE&lp&#A5A5B1&la&#A8A8B4&lw&#AAAAB6&ln&#ADADB9&le&#B0B0BC&lr"
+    price: 20000
+    sell-price: 10000
+    icon: WITHER_SKELETON_SKULL
+    description:
+      - "&#C9D6D2The nether's tall dark stranger."
+      - ""
+      - " &#787884┃ &7Price &f» &#FFD75E$20,000"
+  PILLAGER:
+    enabled: true
+    display-name: "&#8F9AA8✦ &#8F9AA8&lP&#929DAB&li&#96A1AE&ll&#9AA4B1&ll&#9DA7B5&la&#A0ABB8&lg&#A4AEBB&le&#A8B2BE&lr &#ABB5C1&lS&#AEB8C4&lp&#B2BCC7&la&#B6BFCB&lw&#B9C2CE&ln&#BCC6D1&le&#C0C9D4&lr"
+    price: 10000
+    sell-price: 5000
+    icon: CROSSBOW
+    description:
+      - "&#C9D6D2Crossbows and bad intentions."
+      - ""
+      - " &#8F9AA8┃ &7Price &f» &#FFD75E$10,000"
+  VINDICATOR:
+    enabled: true
+    display-name: "&#8F9AA8✦ &#8F9AA8&lV&#939DAB&li&#96A1AE&ln&#9AA4B1&ld&#9DA8B4&li&#A1ABB7&lc&#A4AEBA&la&#A8B2BD&lt&#ACB5C0&lo&#AFB8C3&lr &#B3BCC6&lS&#B6BFC9&lp&#BAC2CC&la&#BDC6CF&lw&#C1C9D2&ln&#C4CDD5&le&#C8D0D8&lr"
+    price: 15000
+    sell-price: 7500
+    icon: IRON_AXE
+    description:
+      - "&#C9D6D2Johnny sends his regards."
+      - ""
+      - " &#8F9AA8┃ &7Price &f» &#FFD75E$15,000"
+  EVOKER:
+    enabled: true
+    display-name: "&#B0B8C0✦ &#B0B8C0&lE&#B4BCC4&lv&#B8C0C7&lo&#BCC4CB&lk&#C0C7CF&le&#C4CBD2&lr &#C8CFD6&lS&#CCD3DA&lp&#D0D7DD&la&#D4DAE1&lw&#D8DEE5&ln&#DCE2E8&le&#E0E6EC&lr"
+    price: 25000
+    sell-price: 12500
+    icon: TOTEM_OF_UNDYING
+    description:
+      - "&#C9D6D2Totems, delivered with attitude."
+      - ""
+      - " &#B0B8C0┃ &7Price &f» &#FFD75E$25,000"
+  VEX:
+    enabled: true
+    display-name: "&#8FA8E8✦ &#8FA8E8&lV&#95ADEA&le&#9CB3EC&lx &#A2B8ED&lS&#A8BDEF&lp&#AFC3F1&la&#B5C8F3&lw&#BBCDF4&ln&#C2D3F6&le&#C8D8F8&lr"
+    price: 12000
+    sell-price: 6000
+    icon: IRON_SWORD
+    description:
+      - "&#C9D6D2A small nightmare with wings."
+      - ""
+      - " &#8FA8E8┃ &7Price &f» &#FFD75E$12,000"
+  RAVAGER:
+    enabled: true
+    display-name: "&#8F8F9A✦ &#8F8F9A&lR&#93939E&la&#9797A2&lv&#9B9BA6&la&#9F9FAB&lg&#A3A3AF&le&#A7A7B3&lr &#ACACB7&lS&#B0B0BB&lp&#B4B4BF&la&#B8B8C4&lw&#BCBCC8&ln&#C0C0CC&le&#C4C4D0&lr"
+    price: 35000
+    sell-price: 17500
+    icon: SHIELD
+    description:
+      - "&#C9D6D2A siege engine with hooves."
+      - ""
+      - " &#8F8F9A┃ &7Price &f» &#FFD75E$35,000"
+  SHULKER:
+    enabled: true
+    display-name: "&#C8B5D8✦ &#C8B5D8&lS&#CAB8DA&lh&#CDBBDC&lu&#CFBEDE&ll&#D2C1DF&lk&#D4C4E1&le&#D7C7E3&lr &#D9CAE5&lS&#DCCDE7&lp&#DED0E9&la&#E1D3EA&lw&#E3D6EC&ln&#E6D9EE&le&#E8DCF0&lr"
+    price: 30000
+    sell-price: 15000
+    icon: SHULKER_SHELL
+    description:
+      - "&#C9D6D2The end's finest packaging."
+      - ""
+      - " &#C8B5D8┃ &7Price &f» &#FFD75E$30,000"
+  ELDER_GUARDIAN:
+    enabled: true
+    display-name: "&#9FB8B0✦ &#9FB8B0&lE&#A2BAB2&ll&#A4BCB4&ld&#A7BEB7&le&#A9C0B9&lr &#ACC3BB&lG&#AEC5BD&lu&#B1C7BF&la&#B4C9C2&lr&#B6CBC4&ld&#B9CDC6&li&#BBCFC8&la&#BED1CB&ln &#C1D3CD&lS&#C3D5CF&lp&#C6D8D1&la&#C8DAD3&lw&#CBDCD6&ln&#CDDED8&le&#D0E0DA&lr"
+    price: 40000
+    sell-price: 20000
+    icon: SEA_LANTERN
+    description:
+      - "&#C9D6D2The temple's grumpy landlord."
+      - ""
+      - " &#9FB8B0┃ &7Price &f» &#FFD75E$40,000"
+  PIGLIN_BRUTE:
+    enabled: true
+    display-name: "&#FFB302✦ &#FFB302&lP&#FFB104&li&#FFAE07&lg&#FFAC09&ll&#FFA90C&li&#FFA70E&ln &#FFA510&lB&#FFA213&lr&#FFA015&lu&#FF9D18&lt&#FF9B1A&le &#FF981D&lS&#FF961F&lp&#FF9421&la&#FF9124&lw&#FF8F26&ln&#FF8C29&le&#FF8A2B&lr"
+    price: 20000
+    sell-price: 10000
+    icon: GOLDEN_AXE
+    description:
+      - "&#C9D6D2No trades. Just violence."
+      - ""
+      - " &#FFB302┃ &7Price &f» &#FFD75E$20,000"
+  ZOGLIN:
+    enabled: true
+    display-name: "&#E88F9A✦ &#E88F9A&lZ&#EA939E&lo&#EC97A2&lg&#EE9BA6&ll&#F09FA9&li&#F2A3AD&ln &#F4A8B1&lS&#F5ACB5&lp&#F7B0B9&la&#F9B4BC&lw&#FBB8C0&ln&#FDBCC4&le&#FFC0C8&lr"
+    price: 15000
+    sell-price: 7500
+    icon: ROTTEN_FLESH
+    description:
+      - "&#C9D6D2A hoglin that lost its mind."
+      - ""
+      - " &#E88F9A┃ &7Price &f» &#FFD75E$15,000"
+
+  # -------- Special / NPC --------
+  VILLAGER:
+    enabled: true
+    display-name: "&#C8A878✦ &#C8A878&lV&#CAAB7B&li&#CDAE7F&ll&#CFB182&ll&#D1B386&la&#D3B689&lg&#D6B98D&le&#D8BC90&lr &#DABF93&lS&#DDC297&lp&#DFC59A&la&#E1C79E&lw&#E3CAA1&ln&#E6CDA5&le&#E8D0A8&lr"
+    price: 15000
+    sell-price: 7500
+    icon: EMERALD
+    description:
+      - "&#C9D6D2Hmm. Hmmmm. HMMM."
+      - ""
+      - " &#C8A878┃ &7Price &f» &#FFD75E$15,000"
+  WANDERING_TRADER:
+    enabled: true
+    display-name: "&#4F8FD6✦ &#4F8FD6&lW&#5291D7&la&#5594D8&ln&#5896DA&ld&#5B98DB&le&#5E9BDC&lr&#619DDD&li&#649FDF&ln&#67A2E0&lg &#6AA4E1&lT&#6DA6E2&lr&#71A9E4&la&#74ABE5&ld&#77ADE6&le&#7AB0E7&lr &#7DB2E9&lS&#80B4EA&lp&#83B7EB&la&#86B9EC&lw&#89BBEE&ln&#8CBEEF&le&#8FC0F0&lr"
+    price: 20000
+    sell-price: 10000
+    icon: MAP
+    description:
+      - "&#C9D6D2Mystery deals, questionable prices."
+      - ""
+      - " &#4F8FD6┃ &7Price &f» &#FFD75E$20,000"
+  WARDEN:
+    enabled: true
+    display-name: "&#0FD8C8✦ &#0FD8C8&lW&#16DACA&la&#1CDDCC&lr&#23DFCE&ld&#2AE2D0&le&#30E4D2&ln &#37E6D4&lS&#3EE9D6&lp&#44EBD8&la&#4BEEDA&lw&#52F0DC&ln&#58F3DE&le&#5FF5E0&lr"
+    price: 100000
+    sell-price: 50000
+    icon: SCULK
+    description:
+      - "&#C9D6D2The deep dark made flesh."
+      - "&#FF6C6C⚠ &#FFB0B0Dangerous mob"
+      - ""
+      - " &#0FD8C8┃ &7Price &f» &#FFD75E$100,000"
+
+  # -------- Bosses --------
+  WITHER:
+    enabled: true
+    display-name: "&#6B6B78✦ &#6B6B78&lW&#70707D&li&#757583&lt&#7A7A88&lh&#7F7F8D&le&#848493&lr &#8A8A98&lS&#8F8F9D&lp&#9494A3&la&#9999A8&lw&#9E9EAD&ln&#A3A3B3&le&#A8A8B8&lr"
+    price: 250000
+    sell-price: 125000
+    icon: NETHER_STAR
+    description:
+      - "&#C9D6D2Three heads, zero mercy."
+      - "&#FF6C6C⚠ &#FFB0B0Boss mob » extreme danger"
+      - ""
+      - " &#6B6B78┃ &7Price &f» &#FFD75E$250,000"
+  ENDER_DRAGON:
+    enabled: true
+    display-name: "&#A855F7✦ &#A855F7&lE&#AB59F7&ln&#AF5EF8&ld&#B262F8&le&#B566F9&lr &#B96BF9&lD&#BC6FFA&lr&#BF73FA&la&#C378FB&lg&#C67CFB&lo&#CA81FC&ln &#CD85FC&lS&#D089FD&lp&#D48EFD&la&#D792FE&lw&#DA96FE&ln&#DE9BFF&le&#E19FFF&lr"
+    price: 500000
+    sell-price: 250000
+    icon: DRAGON_HEAD
+    description:
+      - "&#C9D6D2The end boss, on a schedule."
+      - "&#FF6C6C⚠ &#FFB0B0Boss mob » extreme danger"
+      - ""
+      - " &#A855F7┃ &7Price &f» &#FFD75E$500,000"
+
+# Upgrade costs (multiplied by current level)
+upgrades:
+  mob-count:
+    base-cost: 0
+    cost-multiplier: 1.5
+  spawn-range:
+    base-cost: 0
+    cost-multiplier: 1.3
+  spawn-speed:
+    base-cost: 0
+    cost-multiplier: 1.8
+  storage:
+    base-cost: 0
+    cost-multiplier: 1.6
+    # How many slots at level 1
+    base-slots: 5
+    # How many extra slots per level
+    slots-per-level: 5
+    # Max level (at lvl 10 = 5 + 9*5 = 50 slots)
+    max-level: 10
+  xp-storage:
+    # Cost to unlock XP storage per spawner
+    unlock-cost: 0
+    # Upgrade cost for XP capacity
+    base-cost: 0
+    cost-multiplier: 1.5
+    # XP capacity at level 1
+    base-capacity: 1000
+    # Extra XP capacity per level
+    capacity-per-level: 1000
+    # Max level (at lvl 10 = 1000 + 9*1000 = 10,000 XP)
+    max-level: 10
+
+# ==========================================
+#           Auto-Collect System
+# ==========================================
+# When enabled, mobs from this spawner are killed instantly
+# and their drops go to a virtual storage accessible from the GUI.
+auto-collect:
+  # Cost to unlock auto-collect per spawner
+  unlock-cost: 0
+
+# ==========================================
+#       Empty Spawner Conversion
+# ==========================================
+# When a player obtains an empty spawner via silk touch on a vanilla spawner,
+# they can place it and right-click to open a GUI for choosing a mob type.
+# The conversion price is a percentage of the shop price (default 50% = half off).
+# Example: zombie shop price 5000, percent 50 → conversion costs 2500.
+convert:
+  # Percent of shop price to charge for conversion (0 = free, 100 = full price)
+  price-percent: 0.0
+
+# ==========================================
+#             Hologram Settings
+# ==========================================
+holograms:
+  # Enable floating text above spawners
+  enabled: true
+
+# ==========================================
+#         Silk Touch Spawner Mining
+# ==========================================
+# Allow players to mine vanilla world spawners with Silk Touch.
+# Requires a pickaxe with Silk Touch + permission.
+# Permission: dgspawners.silkspawner.<chance>
+# Example: dgspawners.silkspawner.40 = 40% chance to get the spawner
+# Available chances: 5, 10, 20, 40, 60, 80, 100
+# Player gets the highest chance they have permission for.
+silk-touch:
+  enabled: true
+
+# ==========================================
+#             Spawner Limits
+# ==========================================
+# Limit how many spawners each player can place.
+spawner-limits:
+  enabled: true
+  # Default limit for players without a specific permission
+  default-limit: 50
+  # Permission-based limits (player gets the highest they qualify for)
+  permissions:
+    vip:
+      permission: "dgspawners.limit.25"
+      limit: 25
+    mvp:
+      permission: "dgspawners.limit.50"
+      limit: 50
+    elite:
+      permission: "dgspawners.limit.100"
+      limit: 100
+    unlimited:
+      permission: "dgspawners.limit.bypass"
+      limit: 999999
+
+# ==========================================
+#         Custom Loot Tables (Optional)
+# ==========================================
+# Override the default loot for any mob type.
+# If a mob is not listed here, built-in defaults are used.
+# Format:
+# loot-tables:
+#   ZOMBIE:
+#     - material: ROTTEN_FLESH
+#       min: 1
+#       max: 3
+#       chance: 100.0
+#     - material: IRON_INGOT
+#       min: 1
+#       max: 1
+#       chance: 3.0
+
+# ==========================================
+#     Custom XP Per Mob (Optional)
+# ==========================================
+# Override default XP drops per mob type.
+# If not listed, built-in defaults are used (e.g. 5 for most hostiles, 3 for passives).
+# Format:
+# xp-per-mob:
+#   ZOMBIE: 5
+#   IRON_GOLEM: 10
+#   ENDER_DRAGON: 500
+
+# Messages
+# NOTE: Chat messages have moved to messages.yml and GUI text to gui.yml.
+# Edit those files instead. This section is no longer read by the plugin.

@@ -1,0 +1,48 @@
+default:
+  titles:
+    - frames:
+        - text: "&#22C55E&lᴇᴅɢᴇ&#10B981&lꜱᴍᴘ"
+          visibleFor: 30
+        - text: "&#F59E0B&lᴇᴅɢᴇ&#22C55E&lꜱᴍᴘ"
+          visibleFor: 30
+        - text: "&#3EC6FF&lᴇᴅɢᴇ&#22C55E&lꜱᴍᴘ"
+          visibleFor: 30
+  scores:
+    14: "&7&m                                "
+    13: " &#FFD700&lᴏʏᴜɴᴄᴜ &8» %edgeteams_name%"
+    12: " &#FFD700&lʀᴀɴᴋ &8» %luckperms_prefix%"
+    11: " &#FFD700&lᴛᴀᴋıᴍ &8» &e%edgeteams_team%"
+    10: " &#FFD700&lᴀʀᴀᴢı &8» &f%edgemenu_arazi%"
+    9:  " &6&l ᴇᴅɢᴇᴘᴀʀᴀ"
+    8:  "   &7▪ &e%edgefmt_balance%"
+    7:  ""
+    6:  " &a&l ᴇᴅɢᴇᴘᴜᴀɴ"
+    5:  "   &7▪ &a%edgefmt_points%"
+    4:  ""
+    3:  " &7öʟᴅüʀüʟᴇɴ/öʟüᴍ&8: &c%statistic_player_kills%&8/&b%statistic_deaths%"
+    2:  " &7çᴇᴠʀıᴍıᴄı&8: &f%server_online%&8/&f%server_maxplayers%"
+    1:  " &7ᴘıɴɢ&8: &f%player_ping%ms"
+    0:  "   &#22C55E&lᴇᴅɢᴇ&#10B981&lꜱᴍᴘ"
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  conditions: []
+
+lobby:
+  titles:
+    - frames:
+        - text: "&#22C55E&lᴇᴅɢᴇ&#10B981&lꜱᴍᴘ"
+          visibleFor: 30
+  scores:
+    10: "&7&m                                "
+    9:  " &#FFD700&lᴏʏᴜɴᴄᴜ &8» %edgeteams_name%"
+    8:  " &#FFD700&lʀᴀɴᴋ &8» %luckperms_prefix%"
+    7:  " &#FFD700&lᴛᴀᴋıᴍ &8» &e%edgeteams_team%"
+    6:  " &6&l ᴇᴅɢᴇᴘᴀʀᴀ &8» &e%edgefmt_balance%"
+    5:  " &a&l ᴇᴅɢᴇᴘᴜᴀɴ &8» &a%edgefmt_points%"
+    4:  ""
+    3:  " &7çᴇᴠʀıᴍıᴄı&8: &f%server_online%"
+    2:  " &7ᴘıɴɢ&8: &f%player_ping%ms"
+    1:  "   &#22C55E&lᴇᴅɢᴇ&#10B981&lꜱᴍᴘ"
+  defaultHideNumber: true
+  defaultRenderEvery: 20
+  conditions: []

@@ -1,0 +1,21 @@
+# EdgeBan v2.0
+kick-message: |
+  &4&lEdge SMP
+  &7&m------------------------
+  &cBu hesap sunucudan banlanmistir.
+  &7Sebep: &f%reason%
+  &7Bitis: &f%expires%
+  &7&m------------------------
+  &8Bu ban yalnizca sunucu sahibi tarafindan kaldirilabilir.
+
+# GrimAC gibi otomatik sistemler /edgeban <oyuncu> <sure> [AUTO] <sebep> ile ban attiginda
+# lag korumasi uygulanir: sunucu TPS'i dusukse (restart/lag spike) ban ATILMAZ,
+# atlanan ban kaydedilir ve adminlere bildirilir. Boylece EXTASlS/UziElChavo gibi
+# lag kaynakli false-positive'ler yanlis ban yaratmaz.
+auto-ban-lag-protection: true
+lag-tps-threshold: 17.0
+lag-window-seconds: 15
+
+# STRICT banlari kaldirmak icin: /edgeunban <oyuncu> --force
+# (konsol veya edgeban.admin iznine sahip oyuncular kullanabilir)
+force-unban-enabled: true

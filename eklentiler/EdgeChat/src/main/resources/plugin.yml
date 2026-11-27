@@ -1,0 +1,16 @@
+name: EdgeChat
+version: '2.0'
+main: com.edge.chat.EdgeChat
+api-version: '1.21'
+description: EdgeSMP Chat - Rank prefix + group colors + kufur filtresi
+
+commands:
+  girismesaj:
+    description: VIP+ giris mesaji ayarlama
+    usage: /girismesaj <mesaj>
+    permission: edgechat.girismesaj
+
+permissions:
+  edgechat.girismesaj:
+    description: Girismesaj komutunu kullanma izni
+    default: false

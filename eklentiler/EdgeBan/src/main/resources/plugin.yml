@@ -1,0 +1,23 @@
+name: EdgeBan
+version: 2.0
+main: com.edge.ban.EdgeBan
+api-version: '1.21'
+commands:
+  edgeban:
+    description: Oyuncuyu banla (admin kaldirabilir). Otomatik banlar icin sebebe [AUTO] eklenir.
+    usage: /edgeban <oyuncu> <sure> [sebep]
+    permission: edgeban.admin
+  edgeban-strict:
+    description: Oyuncuyu adminlerin kaldiramayacagi sekilde banla
+    usage: /edgeban-strict <oyuncu> <sure> [sebep]
+    permission: edgeban.admin
+  edgeunban:
+    description: Ban kaldir (strict banlar --force ile kaldirilir)
+    usage: /edgeunban <oyuncu> [--force]
+    permission: edgeban.admin
+  edgebanlist:
+    description: Aktif ban listesi
+    permission: edgeban.admin
+permissions:
+  edgeban.admin:
+    default: op

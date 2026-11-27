@@ -1,0 +1,113 @@
+name: EdgeMenu
+version: '10.0'
+main: com.edge.menu.EdgeMenu
+api-version: 1.20
+depend: [Vault, PlaceholderAPI]
+softdepend: [LuckPerms, PlayerPoints, DecentHolograms, WorldEdit, WorldGuard, BlockLocker]
+commands:
+  ayarlar:
+    description: Oyuncu Ayarları ve Tercihler Menüsü
+    aliases: [settings, options, tercihler, ayar]
+  engel:
+    description: Oyuncu Engelleme Sistemi
+    aliases: [engelle, ignore, block, unignore]
+  engelliler:
+    description: Engellenen Oyuncular Listesi
+    aliases: [blocklist, engellistesi, blocked]
+  tpaayar:
+    description: TPA ve Işınlanma Ayarları
+    aliases: [tpasettings, tpamode]
+  kisayol:
+    description: Menü Açılış Kısayol Tuşu Ayarı
+    aliases: [shortcut, menutus, menukisayol]
+  oyuncular:
+    description: Çevrimiçi oyuncuları ve profillerini listeler
+    aliases: [players, aktif, online, listegui, liste]
+  mute:
+    description: Oyuncuyu susturur
+    aliases: [sustur, tempmute]
+  unmute:
+    description: Oyuncunun susturmasını kaldırır
+    aliases: [susturmakaldir, unmutep]
+  edgemenu:
+    description: Merkezi EdgeMC Menüsü
+    aliases: [menu, emenu]
+  takim:
+    description: Takım ve Klan Yönetim Paneli
+    aliases: [team, takimlar, teams, klan]
+  nv:
+    description: Ultra Parlak Fullbright Gece Görüşü
+    aliases: [fullbright, fb, gecegorus, parlaklik, nightvision]
+  karanlik:
+    description: Karanlık ve Aydınlık Tema Geçişi
+    aliases: [koyumod, darkmode, tema, theme]
+  duel:
+    description: Netherite Crystal PvP Ödüllü Düello
+    aliases: [duello, pvp, 1v1]
+  claim:
+    description: Arazi Claim Sistemi
+    aliases: [arsa, chunkclaim, c]
+  unclaim:
+    description: Claim Silme
+    aliases: [claimsil, arsayisil]
+  profil:
+    description: Gelismis Oyuncu Profili
+    aliases: [profile, p, oyuncu, oyuncubilgi]
+  claims:
+    description: Claim Yonetim Paneli
+    aliases: [claimayarlar, claimayar, araziler]
+  grimautoban:
+    description: GrimAC AutoBan
+    permission: edgemenu.admin
+  gunluk:
+    description: Gunluk Odul
+    aliases: [daily, rewards, odul, gunlukkasa, dailykey, gunlukodul, gunlukal]
+  kasalar:
+    description: Kasalar Alani
+    aliases: [kasa, crates, crate]
+  afk:
+    description: AFK Havuzuna Isinlanma ve Puan Kazanma
+    aliases: [afkhavuzu, afkbilgi, afkalan]
+  airdrop:
+    description: Airdrop ve İkmal Sandığı
+    aliases: [havayardimi, drop, supplydrop, ikmal, ikmalsandigi]
+  gorevler:
+    description: Gorevler ve Ilerleme Paneli
+    aliases: [quests, quest, gorev, gorevpanel]
+  pet:
+    description: Savas Petleri
+    aliases: [petler, pets, yoldas]
+  kozmetik:
+    description: Kozmetikler ve Efsanevi Kanatlar
+    aliases: [efekt, kozmetikler, kanat, kanatlar, wings]
+  balik:
+    description: Ozel Balikcilik Pazari
+    aliases: [balikpazari, balikci, fishing]
+  esle:
+    description: Java ve Bedrock Hesap Eslestirme
+    aliases: [link, hesap, linkaccount, hesapesle]
+  kit:
+    description: Sunucu Kitleri
+    aliases: [kitler, kits, vipkit]
+  baslat:
+    description: Sunucuyu Resmi Olarak Baslat ve Whitelist Kaldir
+    aliases: [start, acilis, serverstart, lansman]
+  site:
+    description: Resmi Web Sitesi ve Magaza
+    aliases: [web, website, portal, magaza, webmagaza]
+  rehber:
+    description: Nasil Oynanir Rehber Kitabi
+    aliases: [nasiloynanir, guide, rehberkitabi, bilgi]
+  ihale:
+    description: Oyuncu Pazari ve Ihale Evi
+    aliases: [pazar, acikartirma, ihaleyap]
+  ulasim:
+    description: Hızlı Ulaşım ve Geçiş Menüsü
+    aliases: [hizligecis, warps, warp, isinlanma]
+  lobi:
+    description: Ana Lobi Sunucusuna Geçiş
+    aliases: [hub, lobby]
+  kitpvp:
+    description: KitPvP Sunucusuna Geçiş
+    aliases: [pvp]
+

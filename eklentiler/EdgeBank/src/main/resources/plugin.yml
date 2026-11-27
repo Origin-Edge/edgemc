@@ -1,0 +1,24 @@
+name: EdgeBank
+version: 1.0.0
+main: com.edge.bank.EdgeBank
+api-version: '1.21'
+description: Banka sistemi - kredi, yatirim, depozit faizi
+commands:
+  banka:
+    description: Banka menusunu ac
+    usage: /banka
+  yatir:
+    description: Bankaya para yatir
+    usage: /yatir <miktar>
+  cek:
+    description: Bankadan para cek
+    usage: /cek <miktar>
+  kredi:
+    description: Kredi islemleri
+    usage: /kredi [al/ode/bilgi]
+  yatirim:
+    description: Yatirim islemleri
+    usage: /yatirim [al/sat/bilgi]
+dependencies:
+  - Vault
+  - LuckPerms

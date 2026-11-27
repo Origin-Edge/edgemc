@@ -1,0 +1,8 @@
+Name: <gold><b>Set Kasa Anahtarı</b></gold>
+Virtual: false
+ItemData:
+  Provider: vanilla
+  Data:
+    Value: '{id:"minecraft:prismarine_shard",count:1}'
+    DataVersion: -1
+ItemStackable: true

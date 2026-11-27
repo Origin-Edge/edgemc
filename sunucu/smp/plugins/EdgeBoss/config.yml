@@ -1,0 +1,6 @@
+# EdgeBoss Config
+# Boss arenasi ayarlari
+boss:
+  health: 500
+  win-reward: 3000
+  lose-penalty: 2500

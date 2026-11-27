@@ -1,0 +1,148 @@
+kurucuTag:
+  change-interval: 100
+  texts:
+    - "<#FFFFFF><bold>K</bold><#AA0000><bold>URUCU</bold>"
+    - "<#AA0000><bold>K</bold><#FFFFFF><bold>U</bold><#AA0000><bold>RUCU</bold>"
+    - "<#AA0000><bold>KU</bold><#FFFFFF><bold>R</bold><#AA0000><bold>UCU</bold>"
+    - "<#AA0000><bold>KUR</bold><#FFFFFF><bold>U</bold><#AA0000><bold>CU</bold>"
+    - "<#AA0000><bold>KURU</bold><#FFFFFF><bold>C</bold><#AA0000><bold>U</bold>"
+    - "<#AA0000><bold>KURUC</bold><#FFFFFF><bold>U</bold>"
+    - "<#AA0000><bold>KURUCU</bold>"
+    - "<#FF5555><bold>KURUCU</bold>"
+yoneticiTag:
+  change-interval: 100
+  texts:
+    - "<#FFFFFF><bold>Y</bold><#7A00CC><bold>ÖNETİCİ</bold>"
+    - "<#7A00CC><bold>Y</bold><#FFFFFF><bold>Ö</bold><#7A00CC><bold>NETİCİ</bold>"
+    - "<#7A00CC><bold>YÖ</bold><#FFFFFF><bold>N</bold><#7A00CC><bold>ETİCİ</bold>"
+    - "<#7A00CC><bold>YÖN</bold><#FFFFFF><bold>E</bold><#7A00CC><bold>TİCİ</bold>"
+    - "<#7A00CC><bold>YÖNE</bold><#FFFFFF><bold>T</bold><#7A00CC><bold>İCİ</bold>"
+    - "<#7A00CC><bold>YÖNET</bold><#FFFFFF><bold>İ</bold><#7A00CC><bold>Cİ</bold>"
+    - "<#7A00CC><bold>YÖNETİ</bold><#FFFFFF><bold>C</bold><#7A00CC><bold>İ</bold>"
+    - "<#7A00CC><bold>YÖNETİC</bold><#FFFFFF><bold>İ</bold>"
+    - "<#C400FF><bold>YÖNETİCİ</bold>"
+adminTag:
+  change-interval: 100
+  texts:
+    - "<#FFFFFF><bold>A</bold><#0066FF><bold>DMİN</bold>"
+    - "<#0066FF><bold>A</bold><#FFFFFF><bold>D</bold><#0066FF><bold>MİN</bold>"
+    - "<#0066FF><bold>AD</bold><#FFFFFF><bold>M</bold><#0066FF><bold>İN</bold>"
+    - "<#0066FF><bold>ADM</bold><#FFFFFF><bold>İ</bold><#0066FF><bold>N</bold>"
+    - "<#0066FF><bold>ADMİ</bold><#FFFFFF><bold>N</bold>"
+    - "<#00BFFF><bold>ADMİN</bold>"
+testerTag:
+  change-interval: 100
+  texts:
+    - "<#FFFFFF><bold>T</bold><#FF8800><bold>ESTER</bold>"
+    - "<#FF8800><bold>T</bold><#FFFFFF><bold>E</bold><#FF8800><bold>STER</bold>"
+    - "<#FF8800><bold>TE</bold><#FFFFFF><bold>S</bold><#FF8800><bold>TER</bold>"
+    - "<#FF8800><bold>TES</bold><#FFFFFF><bold>T</bold><#FF8800><bold>ER</bold>"
+    - "<#FF8800><bold>TEST</bold><#FFFFFF><bold>E</bold><#FF8800><bold>R</bold>"
+    - "<#FF8800><bold>TESTE</bold><#FFFFFF><bold>R</bold>"
+    - "<#FFDD00><bold>TESTER</bold>"
+edgevipTag:
+  change-interval: 100
+  texts:
+    - "<#FFFFFF><bold>E</bold><#FF4500><bold>DGE VIP</bold>"
+    - "<#FF4500><bold>E</bold><#FFFFFF><bold>D</bold><#FF4500><bold>GE VIP</bold>"
+    - "<#FF4500><bold>ED</bold><#FFFFFF><bold>G</bold><#FF4500><bold>E VIP</bold>"
+    - "<#FF4500><bold>EDG</bold><#FFFFFF><bold>E</bold><#FF4500><bold> VIP</bold>"
+    - "<#FF4500><bold>EDGE</bold><#FFFFFF><bold> </bold><#FF4500><bold>VIP</bold>"
+    - "<#FF4500><bold>EDGE </bold><#FFFFFF><bold>V</bold><#FF4500><bold>IP</bold>"
+    - "<#FF4500><bold>EDGE V</bold><#FFFFFF><bold>I</bold><#FF4500><bold>P</bold>"
+    - "<#FF4500><bold>EDGE VI</bold><#FFFFFF><bold>P</bold>"
+    - "<#FF8C00><bold>EDGE VIP</bold>"
+ultravipTag:
+  change-interval: 100
+  texts:
+    - "<#FFFFFF><bold>U</bold><#FF00FF><bold>LTRA VIP</bold>"
+    - "<#FF00FF><bold>U</bold><#FFFFFF><bold>L</bold><#FF00FF><bold>TRA VIP</bold>"
+    - "<#FF00FF><bold>UL</bold><#FFFFFF><bold>T</bold><#FF00FF><bold>RA VIP</bold>"
+    - "<#FF00FF><bold>ULT</bold><#FFFFFF><bold>R</bold><#FF00FF><bold>A VIP</bold>"
+    - "<#FF00FF><bold>ULTR</bold><#FFFFFF><bold>A</bold><#FF00FF><bold> VIP</bold>"
+    - "<#FF00FF><bold>ULTRA</bold><#FFFFFF><bold> </bold><#FF00FF><bold>VIP</bold>"
+    - "<#FF00FF><bold>ULTRA </bold><#FFFFFF><bold>V</bold><#FF00FF><bold>IP</bold>"
+    - "<#FF00FF><bold>ULTRA V</bold><#FFFFFF><bold>I</bold><#FF00FF><bold>P</bold>"
+    - "<#FF69B4><bold>ULTRA VIP</bold>"
+vipTag:
+  change-interval: 100
+  texts:
+    - "<#FFFFFF><bold>V</bold><#FFA500><bold>IP</bold>"
+    - "<#FFA500><bold>V</bold><#FFFFFF><bold>I</bold><#FFA500><bold>P</bold>"
+    - "<#FFA500><bold>VI</bold><#FFFFFF><bold>P</bold>"
+    - "<#FFD700><bold>VIP</bold>"
+kurucuName:
+  change-interval: 100
+  texts:
+    - "<#FF5555><bold>%player%</bold>"
+    - "<#FF3333><bold>%player%</bold>"
+    - "<#AA0000><bold>%player%</bold>"
+    - "<#FF6666><bold>%player%</bold>"
+    - "<#FF5555><bold>%player%</bold>"
+    - "<#FFFFFF><bold>%player%</bold>"
+yoneticiName:
+  change-interval: 100
+  texts:
+    - "<#C400FF><bold>%player%</bold>"
+    - "<#AA00FF><bold>%player%</bold>"
+    - "<#7A00CC><bold>%player%</bold>"
+    - "<#E080FF><bold>%player%</bold>"
+    - "<#C400FF><bold>%player%</bold>"
+    - "<#FFFFFF><bold>%player%</bold>"
+adminName:
+  change-interval: 100
+  texts:
+    - "<#00BFFF><bold>%player%</bold>"
+    - "<#0080FF><bold>%player%</bold>"
+    - "<#0066FF><bold>%player%</bold>"
+    - "<#66D0FF><bold>%player%</bold>"
+    - "<#00BFFF><bold>%player%</bold>"
+    - "<#FFFFFF><bold>%player%</bold>"
+testerName:
+  change-interval: 100
+  texts:
+    - "<#FFDD00><bold>%player%</bold>"
+    - "<#FFAA00><bold>%player%</bold>"
+    - "<#FF8800><bold>%player%</bold>"
+    - "<#FFFF66><bold>%player%</bold>"
+    - "<#FFDD00><bold>%player%</bold>"
+    - "<#FFFFFF><bold>%player%</bold>"
+edgevipName:
+  change-interval: 100
+  texts:
+    - "<#FF8C00><bold>%player%</bold>"
+    - "<#FF6600><bold>%player%</bold>"
+    - "<#FF4500><bold>%player%</bold>"
+    - "<#FFB066><bold>%player%</bold>"
+    - "<#FF8C00><bold>%player%</bold>"
+    - "<#FFFFFF><bold>%player%</bold>"
+ultravipName:
+  change-interval: 100
+  texts:
+    - "<#FF69B4><bold>%player%</bold>"
+    - "<#FF33CC><bold>%player%</bold>"
+    - "<#FF00FF><bold>%player%</bold>"
+    - "<#FFB0FF><bold>%player%</bold>"
+    - "<#FF69B4><bold>%player%</bold>"
+    - "<#FFFFFF><bold>%player%</bold>"
+vipName:
+  change-interval: 100
+  texts:
+    - "<#FFD700><bold>%player%</bold>"
+    - "<#FFC000><bold>%player%</bold>"
+    - "<#FFA500><bold>%player%</bold>"
+    - "<#FFFF66><bold>%player%</bold>"
+    - "<#FFD700><bold>%player%</bold>"
+    - "<#FFFFFF><bold>%player%</bold>"
+time:
+  change-interval: 3000
+  texts:
+    - "&7Saat &b%time%"
+    - "&7Tarih &b%date%"
+barcolors:
+  change-interval: 1000
+  texts:
+    - RED
+    - BLUE
+    - GREEN
+    - YELLOW

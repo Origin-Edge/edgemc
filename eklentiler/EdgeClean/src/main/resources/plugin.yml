@@ -1,0 +1,16 @@
+name: EdgeClean
+version: "1.0"
+main: com.edge.clean.EdgeClean
+api-version: "1.21"
+description: Yerdeki esya ve blok dusenlerini temizler (tekneler ve canlilar hariç)
+authors: [EdgeSMP]
+
+commands:
+  edgeclean:
+    description: Yer temizligi yapar
+    usage: /edgeclean [info|toggle]
+    permission: edgeclean.use
+
+permissions:
+  edgeclean.use:
+    default: op

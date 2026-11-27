@@ -1,0 +1,6 @@
+{
+  "spawn": {"world": "world", "x": -1.5, "y": -55.0, "z": 57.5, "yaw": 180.0, "pitch": 0.0},
+  "parkourStart": {"world": "world", "x": -1.5, "y": -55.0, "z": 57.5, "yaw": 180.0, "pitch": 0.0},
+  "parkourEnd": {"world": "world", "x": -1.5, "y": -55.0, "z": 57.5, "yaw": 180.0, "pitch": 0.0},
+  "chests": []
+}

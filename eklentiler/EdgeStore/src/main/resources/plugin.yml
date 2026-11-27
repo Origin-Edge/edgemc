@@ -1,0 +1,16 @@
+name: EdgeStore
+version: 1.0.1
+main: com.edge.store.EdgeStore
+api-version: "1.21"
+description: Oyuncu magazasi sistemi
+depend: [Vault]
+commands:
+  dukkan:
+    description: Dukkanini ac
+    usage: /dukkan
+  dukkansat:
+    description: Eshya sat
+    usage: /dukkansat <fiyat>
+permissions:
+  edgestore.use:
+    default: true

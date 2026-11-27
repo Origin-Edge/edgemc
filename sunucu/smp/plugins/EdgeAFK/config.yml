@@ -1,0 +1,13 @@
+# AFK dünyasının adı
+world: afk
+# Kaç saniye hareketsiz kalınca ödül verilsin
+seconds: 30
+# Ödül komutu (%player% = oyuncu adı)
+points-command: "points give %player% 10 -s"
+# /afk komutu ile ışınlanınca gösterilecek mesaj
+message-afk-teleport: "&aAFK dünyasına ışınlandın! 30 saniye hareketsiz durarak 10 puan kazan!"
+# /afk ile ışınlanılacak platform koordinatları
+platform:
+  x: 0
+  y: 92
+  z: 0
